@@ -60,6 +60,10 @@ Turn application features on or off.
 | **Display add-ins** | Lets users download optional add-ins, such as the infoRouter Client Application and the Word add-in, from **Tools** > **Add-ins**. |
 | **Reroute redirected tasks** | Lets an existing task redirection be pointed at another user, including by the user the tasks are redirected to. Setting and removing a redirection are not affected. |
 | **Send usage report** | Sends a daily status report to crm.inforouter.com: the licensed company, machine name, version, operating system, database type and name, and counts of documents, folders, libraries, users and workflows. No document content or user names are sent. |
+| **Inherit property sets** | A new folder, and a document added to a folder, take the parent folder's property sets with them. |
+| **Folder panel limit** | The most items under one folder the folders panel lists, from 1 to 100,000. A folder holding more cannot be opened in the folders panel. |
+| **Maintenance runs every** | Minutes between runs of the maintenance job (queued email, scheduled jobs, recycle bin purging), from 1 to 60. |
+| **Keep error logs for** | Days the error logs are kept, from 0 to 3,650. 0 keeps them forever. |
 
 ## Recycle bin
 
@@ -87,7 +91,7 @@ Earlier versions asked for these periods in days. If a saved value is over 36, t
 Used for business-day calculations in workflows and due dates.
 
 - **Working days**: tick the days of the week that are working days (**Mon** to **Sun**).
-- **Holiday list**: holidays when workflow deadlines are paused. Enter one per line, the date first, then optionally `|` and a description:
+- **Holiday list**: holidays when workflow deadlines are paused. Enter one per line, the date first, then optionally `|` and a description. A date in the year 2000 repeats every year, for example `2000-12-25`:
 
 ```text
 2026-01-01 | New Year's Day
