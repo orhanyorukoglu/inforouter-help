@@ -34,7 +34,7 @@ The **Portal Management** page lists every portal.
 
 The buttons at the top:
 
-- **Refresh** reloads the list.
+- The refresh button (the circular arrows) reloads the list.
 - **View default portal** opens the default portal.
 - **Legacy Portals** opens the **Legacy Portal Browser** (see [Import a legacy portal](#import-a-legacy-portal)).
 - **Create portal** creates a new one.

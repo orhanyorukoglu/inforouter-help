@@ -18,7 +18,7 @@ To open it you need the **Administrator** or the **Audit Manager** role.
 
 <!-- screenshot: admin-warehouse | Control Panel Warehouse page with the four summary cards, Disk status showing one drive, and the Warehouse paths table with several rows -->
 
-The page reads the figures when it opens and keeps them for a minute. **Last updated** shows when they were read. Click **Refresh** to read them again.
+The page reads the figures when it opens and keeps them for a minute. **Last updated** shows when they were read. Click the refresh button (the circular arrows) to read them again.
 
 ## Summary
 

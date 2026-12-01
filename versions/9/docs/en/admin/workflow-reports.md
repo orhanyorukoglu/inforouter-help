@@ -18,7 +18,7 @@ Above the report, beside the tabs:
 
 - **Library**: one library, or **All libraries** (administrators only). A library manager starts on the first library they manage.
 - **Period**: **Last 7 days**, **Last 30 days**, **Last 90 days** or **Last 365 days**. The default is the last 30 days.
-- **Refresh** (the circular arrow) reads the figures again.
+- The refresh button (the circular arrows) reads the figures again.
 
 The tile and grid titles below use 30 days as an example; they follow the period you choose.
 
