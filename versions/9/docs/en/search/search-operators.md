@@ -51,9 +51,18 @@ To find budget documents that mention either a report or a plan, run two searche
 
 ## Searching by name
 
-The search box in **By name** mode, and the **Named** field of **Advanced search**, find documents whose name contains the text you type. Upper and lower case don't matter: `annual` also finds a document named "Annual Review.docx".
+The search box in **By name** mode, and the **Named** field of **Advanced search**, match the text you type against document names. Upper and lower case don't matter.
 
-The text is matched as it is typed. **AND**, **OR**, **NOT**, quotes and wildcards are not read as operators.
+| Search | What it finds |
+|---|---|
+| `annual report` | Names that contain "annual report" anywhere, such as "Wyoming Annual Report.email". |
+| `Annual*` | Names that start with "Annual". |
+| `*.pdf` | Names that end in ".pdf". |
+| `*report*` | Names that contain "report" anywhere. |
+
+Text without `*` is found anywhere in the name. Once you add a `*`, the pattern must match the whole name: `report*` finds names that start with "report", not names that only contain it.
+
+**AND**, **OR**, **NOT**, quotes and `?` are not read as operators in a name search.
 
 ## Comparing numbers and dates
 
