@@ -11,7 +11,7 @@ Writes into site/:
     versions.json    -> drives the Material version selector
     sitemap.xml      -> sitemap index pointing at the public versions' sitemaps
     robots.txt
-    404.html         -> catch-all for /en/ and /8/en/ URLs with no page or stub
+    404.html         -> catch-all for /en/ and /<version>/en/ URLs with no page or stub
     en/...           -> legacy redirect layer (old /en/ URLs -> /8/en/)
     files from root-static/ (e.g. Google Search Console verification)
 
@@ -43,6 +43,7 @@ PUBLIC_VERSIONS = [
 ]
 
 LEGACY_VERSION = "8"  # where old /en/ URLs go, permanently
+BUILT_VERSIONS = ("8", "9")  # every version built under site/<v>/
 
 STUB = """<!doctype html>
 <html lang="en">
@@ -82,7 +83,7 @@ def legacy_target(url):
 
 
 def main():
-    for v in ("8", "9"):
+    for v in BUILT_VERSIONS:
         if not os.path.isdir(os.path.join(SITE, v)):
             raise SystemExit(f"site/{v} missing - build the versions first")
 
@@ -126,11 +127,15 @@ def main():
             if stub(f"en/{name}/index.html", f"/{LEGACY_VERSION}/en/{name}/"):
                 n_pages += 1
 
-    # 5. 404 fallback for legacy URLs with no stub (case variants, unknown .aspx)
+    # 5. 404 fallback for URLs with no page or stub: /en/X and /<version>/en/X
+    #    (case variants, unknown .aspx, renamed pages)
     name_map = dict(re.findall(r"'([\w-]+)'\s*:\s*'([\w-]+)'",
                                open("legacy/redirects.js", encoding="utf-8").read()))
-    pages = sorted(n for n in os.listdir(v8_en)
-                   if os.path.isfile(os.path.join(v8_en, n, "index.html")))
+    pages = {}
+    for v in BUILT_VERSIONS:
+        en = os.path.join(SITE, v, "en")
+        pages[v] = sorted(n for n in os.listdir(en)
+                          if os.path.isfile(os.path.join(en, n, "index.html")))
     write(os.path.join(SITE, "404.html"), NOT_FOUND.replace(
         "__NAME_MAP__", json.dumps(name_map)).replace(
         "__PAGES__", json.dumps(pages)).replace(
@@ -153,22 +158,27 @@ NOT_FOUND = """<!doctype html>
 <script>
 (function () {
   var map = __NAME_MAP__;            // lowercase old name -> v8 page name
-  var pages = __PAGES__;             // real v8 page names
-  var byLower = {};
-  pages.forEach(function (p) { byLower[p.toLowerCase()] = p; });
+  var pages = __PAGES__;             // version -> its real page names
+
+  // Find a page name in one version: the rename map first (only when that
+  // version has the page it names), then the name itself in any case.
+  function find(v, key) {
+    var byLower = {};
+    pages[v].forEach(function (p) { byLower[p.toLowerCase()] = p; });
+    return (map[key] && byLower[map[key].toLowerCase()]) || byLower[key];
+  }
 
   var path = location.pathname;
-  // Old /en/ URLs, and dead or miscased ones inside the v8 site (/8/en/...).
-  var m = path.match(/^\\/(?:__V__\\/)?en\\/([^\\/]+?)(?:\\.(?:aspx|asp|htm|html))?\\/?$/i);
-  if (m) {
-    var key = m[1].toLowerCase();
-    var target = map[key] || byLower[key];
-    var dest = target ? "/__V__/en/" + target + "/" : "/__V__/";
-    // A target that itself 404s would land here again: stop on this page.
-    if (dest !== path) location.replace(dest + location.hash);
-    return;
-  }
-  if (/^\\/(?:__V__\\/)?en\\/?$/i.test(path)) { location.replace("/__V__/"); return; }
+  // Old /en/ URLs (they go to v8), and dead or miscased ones inside a
+  // version (/8/en/..., /9/en/...), which stay in that version.
+  var m = path.match(/^\\/(?:(\\d+)\\/)?en(?:\\/([^\\/]+?)(?:\\.(?:aspx|asp|htm|html))?)?\\/?$/i);
+  if (!m) return;
+  var v = m[1] || "__V__";
+  if (!pages[v]) return;             // not a version we build
+  var target = m[2] && find(v, m[2].toLowerCase());
+  var dest = target ? "/" + v + "/en/" + target + "/" : "/" + v + "/";
+  // A target that itself 404s would land here again: stop on this page.
+  if (dest !== path) location.replace(dest + location.hash);
 })();
 </script>
 <style>
