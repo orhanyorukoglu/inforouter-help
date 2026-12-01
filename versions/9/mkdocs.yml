@@ -116,16 +116,15 @@ nav:
     - Introduction: en/Documents.md
     - Viewing Documents: en/ViewDocument.md
     - Editing Documents: en/EditingDocuments.md
-    - Check In: en/CheckIn.md
-    - Check Out: en/CheckOut.md
+    - Checking Out and In: en/documents/check-out-and-check-in.md
     - Copying Documents: en/CopyingDocuments.md
     - Moving Documents: en/MovingDocuments.md
     - Deleting Documents: en/DeletingDocuments.md
     - Document Properties: en/DocumentProperties.md
     - Document Comments: en/DocumentComments.md
     - Document Auditing: en/DocumentAuditing.md
-    - Document Versions: en/DocumentVersions.md
-    - Uploading Documents: en/UploadingDocuments.md
+    - Document Versions: en/documents/versions.md
+    - Uploading Documents: en/documents/uploading.md
   - Working with Folders:
     - Creating Folders: en/CreatingFolders.md
     - Renaming Folders: en/RenamingFolders.md

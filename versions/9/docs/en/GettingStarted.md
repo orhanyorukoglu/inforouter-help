@@ -46,9 +46,9 @@ Familiarize yourself with the infoRouter work area, including:
 | Task | Description | Learn More |
 |------|-------------|------------|
 | **View Documents** | Open and read documents | [Viewing Documents](ViewDocument.md) |
-| **Upload Files** | Add new documents | [Uploading Documents](UploadingDocuments.md) |
+| **Upload Files** | Add new documents | [Uploading Documents](documents/uploading.md) |
 | **Search** | Find documents quickly | [Advanced Search](AdvancedSearch.md) |
-| **Check Out/In** | Edit documents safely | [Check In](CheckIn.md) / [Check Out](CheckOut.md) |
+| **Check Out/In** | Edit documents safely | [Check In](documents/check-out-and-check-in.md) / [Check Out](documents/check-out-and-check-in.md) |
 
 ## Need Help?
 

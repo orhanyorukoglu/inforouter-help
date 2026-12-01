@@ -48,4 +48,4 @@ The Scan Station tool can be downloaded from within infoRouter:
 
 - [Hot Folders](HotFolders.md)
 - [Import/Export Tool](ImportExport.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)

@@ -12,7 +12,7 @@ There are several ways to create documents in infoRouter, from uploading existin
 
 | Method | Description | Best For |
 |--------|-------------|----------|
-| :material-upload: **[Upload](UploadingDocuments.md)** | Upload files from your computer | Existing documents |
+| :material-upload: **[Upload](documents/uploading.md)** | Upload files from your computer | Existing documents |
 | :material-file-document-edit: **[Form Templates](UsingFormTemplates.md)** | Create from predefined templates | Standardized forms |
 | :material-language-html5: **HTML Editor** | Create using built-in editor | Simple web content |
 | :material-microsoft-office: **[Office Add-in](OfficeAddin.md)** | Save directly from Office apps | Office documents |
@@ -30,7 +30,7 @@ The most common way to add documents:
 4. Set properties (optional)
 5. Click **Upload**
 
-:material-arrow-right: [Uploading Documents](UploadingDocuments.md)
+:material-arrow-right: [Uploading Documents](documents/uploading.md)
 
 ---
 
@@ -72,7 +72,7 @@ Use the built-in editor for simple content:
 
 ## See Also
 
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)
 - [Form Templates](FormTemplates.md)
 - [Office Add-in](OfficeAddin.md)
 - [Working with Documents](Documents.md)

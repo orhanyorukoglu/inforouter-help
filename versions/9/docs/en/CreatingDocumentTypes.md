@@ -79,4 +79,4 @@ Document types are used throughout infoRouter:
 
 - [Custom Property Sets](CustomPropertySets.md)
 - [Library Policies](LibraryPolicies.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)

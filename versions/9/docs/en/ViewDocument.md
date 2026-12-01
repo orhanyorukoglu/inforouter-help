@@ -57,6 +57,6 @@ To download several documents at once:
 ## See Also
 
 - [Working with Documents](Documents.md)
-- [Check Out Documents](CheckOut.md)
-- [Document Versions](DocumentVersions.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Check Out Documents](documents/check-out-and-check-in.md)
+- [Document Versions](documents/versions.md)
+- [Uploading Documents](documents/uploading.md)

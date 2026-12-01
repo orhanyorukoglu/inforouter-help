@@ -74,5 +74,5 @@ Version comments are different from document comments — they're attached to sp
 ## See Also
 
 - [Document Properties](DocumentProperties.md)
-- [Check In Documents](CheckIn.md)
-- [Document Versions](DocumentVersions.md)
+- [Check In Documents](documents/check-out-and-check-in.md)
+- [Document Versions](documents/versions.md)

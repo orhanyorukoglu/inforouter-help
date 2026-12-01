@@ -77,4 +77,4 @@ Shows all classification tags applied to documents.
 - [The Menu System](TheMenuSystem.md)
 - [Select Columns](SelColumns.md)
 - [Document Comments](DocumentComments.md)
-- [Document Versions](DocumentVersions.md)
+- [Document Versions](documents/versions.md)

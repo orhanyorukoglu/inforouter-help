@@ -81,4 +81,4 @@ Form templates are HTML files created using standard HTML editors. See [Creating
 - [Creating Form Templates](CreatingFormTemplates.md)
 - [Form Template Fields](FormTemplateFields.md)
 - [Form Template Validation](FormTemplateValidation.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)

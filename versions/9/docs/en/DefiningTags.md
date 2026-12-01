@@ -64,6 +64,6 @@ After tags are defined, users can apply them to documents:
 
 ## See Also
 
-- [Document Versions](DocumentVersions.md)
+- [Document Versions](documents/versions.md)
 - [Document Properties](DocumentProperties.md)
 - [Administrative Functions](AdminFunctions.md)

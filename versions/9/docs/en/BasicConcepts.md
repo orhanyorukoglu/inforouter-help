@@ -144,7 +144,7 @@ graph LR
 !!! success "Never Lose Work"
     All versions are retained until explicitly cleaned up by an authorized user. You can always revert to a previous version if needed.
 
-:material-arrow-right: Learn more: [Document Versions](DocumentVersions.md)
+:material-arrow-right: Learn more: [Document Versions](documents/versions.md)
 
 ---
 

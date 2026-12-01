@@ -60,6 +60,6 @@ Common document and folder operations for copying, moving, and managing content.
 ## See Also
 
 - [The Menu System](TheMenuSystem.md)
-- [Check Out Documents](CheckOut.md)
+- [Check Out Documents](documents/check-out-and-check-in.md)
 - [Subscriptions](Subscriptions.md)
 - [My Favorites](MyFavorites.md)

@@ -55,6 +55,6 @@ Using the add-in, you can:
 ## See Also
 
 - [Working with Documents](Documents.md)
-- [Check Out Documents](CheckOut.md)
-- [Check In Documents](CheckIn.md)
+- [Check Out Documents](documents/check-out-and-check-in.md)
+- [Check In Documents](documents/check-out-and-check-in.md)
 - [WebDAV Interface](WebdavIntro.md)

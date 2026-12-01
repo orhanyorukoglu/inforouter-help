@@ -86,5 +86,5 @@ Advanced document and records management operations.
 
 - [The Menu System](TheMenuSystem.md)
 - [Document Retention](DocumentRetention.md)
-- [Document Versions](DocumentVersions.md)
+- [Document Versions](documents/versions.md)
 - [Workflows Introduction](WorkflowsIntro.md)

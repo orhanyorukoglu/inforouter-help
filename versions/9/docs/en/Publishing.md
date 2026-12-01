@@ -67,6 +67,6 @@ Library policies can control publishing behavior:
 
 ## See Also
 
-- [Document Versions](DocumentVersions.md)
+- [Document Versions](documents/versions.md)
 - [Library Policies](LibraryPolicies.md)
 - [Introduction to Workflows](WorkflowsIntro.md)

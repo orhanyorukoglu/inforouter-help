@@ -38,7 +38,7 @@ To edit a document in infoRouter, you must first check it out. This locks the do
 
 ### Step 3: Check In the Document
 
-After editing, [check in](CheckIn.md) the document to:
+After editing, [check in](documents/check-out-and-check-in.md) the document to:
 
 - Release the document lock
 - Create a new version with your changes
@@ -72,7 +72,7 @@ After editing, [check in](CheckIn.md) the document to:
 
 ## See Also
 
-- [Check Out Documents](CheckOut.md)
-- [Check In Documents](CheckIn.md)
+- [Check Out Documents](documents/check-out-and-check-in.md)
+- [Check In Documents](documents/check-out-and-check-in.md)
 - [Document Security](DocumentSecurity.md)
-- [Document Versions](DocumentVersions.md)
+- [Document Versions](documents/versions.md)

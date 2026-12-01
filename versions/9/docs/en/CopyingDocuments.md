@@ -66,6 +66,6 @@ You can copy documents between libraries if you have:
 ## See Also
 
 - [Moving Documents](MovingDocuments.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)
 - [Document Properties](DocumentProperties.md)
 - [Document Security](DocumentSecurity.md)

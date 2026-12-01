@@ -88,6 +88,6 @@ You can register emails in infoRouter through two methods:
 ## See Also
 
 - [Viewing Documents](ViewDocument.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)
 - [Office Add-in](OfficeAddin.md)
-- [Check In](CheckIn.md) / [Check Out](CheckOut.md)
+- [Check In](documents/check-out-and-check-in.md) / [Check Out](documents/check-out-and-check-in.md)

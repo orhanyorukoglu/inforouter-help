@@ -63,5 +63,5 @@ This tool provides a graphical interface for:
 ## See Also
 
 - [Import/Export Overview](ImportExport.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)
 - [Hot Folders](HotFolders.md)

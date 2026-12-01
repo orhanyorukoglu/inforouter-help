@@ -55,4 +55,4 @@ graph LR
 
 - [Import/Export Tool](ImportExport.md)
 - [Scan Station](ScanStation.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)

@@ -55,4 +55,4 @@ The Import/Export Tool can be downloaded from within infoRouter:
 - [Hot Folders](HotFolders.md)
 - [Scan Station](ScanStation.md)
 - [WebDAV Interface](WebdavIntro.md)
-- [Uploading Documents](UploadingDocuments.md)
+- [Uploading Documents](documents/uploading.md)

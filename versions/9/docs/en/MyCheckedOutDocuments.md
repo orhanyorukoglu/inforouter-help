@@ -53,7 +53,7 @@ From this view you can:
 
 ## See Also
 
-- [Check Out Documents](CheckOut.md)
-- [Check In Documents](CheckIn.md)
+- [Check Out Documents](documents/check-out-and-check-in.md)
+- [Check In Documents](documents/check-out-and-check-in.md)
 - [Editing Documents](EditingDocuments.md)
 - [Personal Dashboard](PersonalDashboard.md)

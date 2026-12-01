@@ -187,12 +187,14 @@ pages:
   sources: inforouter-doclib/src/components/ui/drop-upload-modal.tsx, folder-upload-modal.tsx, upload-batch-modal.tsx, documents-pane/dropUpload.ts,
     pasteUpload.ts
   note: Drag and drop, folder upload, paste, large-batch limits
+  gen: drafted
 - v8: UsingZipUpload
   status: merge
   v9: documents/uploading
   help_id: documents.uploading
   audience: user
   sources: inforouter-doclib/src/components/ui/zip-drop-choice-modal.tsx
+  gen: drafted
 - v8: ViewDocument
   status: rewrite
   v9: documents/viewing
@@ -213,12 +215,14 @@ pages:
   audience: user
   sources: inforouter-doclib/src/components/ui/checkout-modal.tsx
   note: Includes Undo checkout
+  gen: drafted
 - v8: CheckIn
   status: merge
   v9: documents/check-out-and-check-in
   help_id: documents.check-out-and-check-in
   audience: user
   sources: inforouter-doclib/src/components/ui/check-in-upload-modal.tsx
+  gen: drafted
 - v8: DocumentVersions
   status: rewrite
   v9: documents/versions
@@ -227,6 +231,7 @@ pages:
   sources: inforouter-doclib/src/components/ui/version-detail-modal.tsx, edit-version-comment-modal.tsx, prune-versions-modal.tsx,
     library/PruneFolderVersionsModal.tsx
   note: Add prune versions
+  gen: drafted
 - v8: CopyingDocuments
   status: rewrite
   v9: documents/copy-and-move
