@@ -342,17 +342,17 @@ pages:
   sources: inforouter-doclib/src/components/advanced-search/
   note: Range operators, date presets, property set fields
 - v8: SearchOperators
-  status: confirm
+  status: concept
   v9: search/search-operators
   help_id: search.search-operators
   audience: user
-  note: No query-syntax code in the Document Library; syntax is the server's. Check with Utku what V9 supports
+  note: 'Unchanged in V9: carry the v8 content over (Orhan, 2026-12-01)'
 - v8: IgnoredKeywords
-  status: confirm
-  v9: admin/ignored-keywords
-  help_id: admin.ignored-keywords
-  audience: administrator
-  note: No stop-word handling found in the Document Library; Control Panel or gone?
+  status: concept
+  v9: search/ignored-keywords
+  help_id: search.ignored-keywords
+  audience: user
+  note: Still exists, handled by the backend (is, the, and…); carry the v8 content over (Orhan, 2026-12-01)
 - v8: CreatingSavedSearches
   status: rewrite
   v9: search/saved-searches
@@ -920,7 +920,7 @@ new_pages:
   help_id: documents.ai-summary-and-text
   audience: user
   sources: inforouter-doclib/src/components/viewer-pane/DocumentSummarySection.tsx, DocumentAbstractSection.tsx, DocumentTextSection.tsx
-  note: Summary, abstract, extracted text, Enhancing status. Licensed add-on? Confirmed (Orhan, 2026-12-01)
+  note: 'Summary, abstract, extracted text, Enhancing status. Licensed separately: the page says so (Orhan, 2026-12-01)'
 - v8: null
   status: new
   v9: metadata/document-types-and-tags
@@ -957,4 +957,5 @@ new_pages:
   audience: user
   sources: inforouter-doclib/src/components/ui/connect-profile-modal.tsx, connect-result-modal.tsx, viewer-pane/FolderConnectSettingsTab.tsx,
     library/FolderConnectIndicator.tsx
-  note: Licensed add-on Confirmed (Orhan, 2026-12-01)
+  note: Licensed separately; Connect gets its own documentation. Keep this as a short pointer page so the app's Connect dialogs
+    have a help target (Orhan, 2026-12-01)
