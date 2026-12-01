@@ -27,7 +27,7 @@ accessible directory in this session, stop and tell Orhan to start Claude Code w
 
 Typical requests:
 - "Document check-in/check-out" → find the v9 pages for it (`CheckIn.md`, `CheckOut.md`),
-  verify against the source, rewrite, mark verified.
+  verify against the source, rewrite, mark drafted.
 - "Document the new <feature>" → new page per the help repo's rule 7.
 - "What help pages are left?" → run the status grep from the help repo's CLAUDE.md and
   group the remaining pages by nav section.
