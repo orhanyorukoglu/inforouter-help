@@ -77,8 +77,8 @@ To change them, click **Edit**, as above.
 ## Change your password
 
 1. In the **User properties** window, choose **Change password**.
-2. Enter your **Current Password**.
-3. Enter the **New Password**, and again in **Confirm Password**. The eye button beside each field shows what you typed.
+2. Enter your **Current password**.
+3. Enter the **New password**, and again in **Confirm password**. The eye button beside each field shows what you typed.
 4. Click **Change password**.
 
 Above the button, **A new password needs:** lists your installation's password rules, and a line says whether your password expires and after how many days. A rule your new password does not meet yet is shown in red. The button is available once all three fields are filled in, the new passwords match and the rules are met. infoRouter still checks the list of commonly used passwords when you click. If they don't, **Passwords do not match** is shown. If infoRouter refuses the new password, its reason is shown under the button.

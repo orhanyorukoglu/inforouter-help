@@ -43,7 +43,7 @@ The template decides which fields you see and what kind they are:
 
 Fields that belong together are kept together. A first and last name sit side by side, and the parts of an address (street, city, state, postal code, country) are grouped in a box of their own.
 
-A field marked with a red asterisk (**\***) is required.
+Every field is required unless its label says **(optional)**.
 
 If the template has no fields, the window says **This template has no fields to fill in.** You can still save the document.
 

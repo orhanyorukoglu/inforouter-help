@@ -44,7 +44,7 @@ The work runs in the background. A message says **Enhancing in the background**,
 While Connect works on a document:
 
 - Its row in the list is tinted and its **Status** column shows **Enhancing**.
-- Its **Summary** card says **Being generated in the background — you'll be notified when it's ready.**
+- Its **Summary** card says **Being generated in the background. You'll be notified when it's ready.**
 - The **Activity** button in the top bar lists it as **Enhancing…**. When the work ends, the entry changes to **Enhanced**, **Failed**, **Nothing to enhance** or **Still processing**.
 
 **Enhance with infoRouter Connect** is not offered for file types Connect cannot read, or when you are signed in as a guest.

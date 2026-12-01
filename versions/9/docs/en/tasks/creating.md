@@ -15,7 +15,7 @@ Create task works on documents, not folders. Open it in one of these ways:
 - Click the ☰ button on a document's row and choose **Create task…**.
 - In the viewer pane, when a document has no tasks yet, click **Create task** in its **Tasks & workflows** card.
 
-**Create task** is not available when you are signed in as a guest, or when your installation's licence does not allow new workflow work. Hover over the greyed-out menu item to see why.
+**Create task** is not shown when you are signed in as a guest. It is greyed out when your installation's licence does not allow new workflow work: hover over it to see why.
 
 The **Create task** page opens with the document's name and folder at the top. With several documents selected, it lists them all: **Each assignee gets one task per document, with the same instructions and settings.**
 

@@ -45,7 +45,7 @@ As with documents, the change is made at once, not when you save the card.
 
 The button counts the items as it goes, for example **Changing… 3/10**.
 
-**Change owner** is not offered on a phone, and it is greyed out when nothing is selected or when you are not allowed to change the owner of the selection. You can also open it with a keyboard shortcut (see [Keyboard shortcuts](../get-started/keyboard-shortcuts.md)).
+**Change owner** is not offered on a phone or to guests, and it is greyed out when nothing is selected or when you are not allowed to change the owner of the selection. You can also open it with a keyboard shortcut (see [Keyboard shortcuts](../get-started/keyboard-shortcuts.md)).
 
 <!-- screenshot: change-owner-dialog | The Change owner window for one folder: Current owner filled in, a new owner picked, Apply to subfolders visible -->
 

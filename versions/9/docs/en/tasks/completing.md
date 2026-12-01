@@ -24,7 +24,7 @@ The task opens in the side pane. At the top are the document's name, the task's 
 | **Change due date** | Moves the due date. Shown as **Change finish date** once the task is completed. Available only if the task allows it; hover over the button to see why it is not. |
 | **Reassign** | Hands the task to someone else. See [Reassigning tasks](reassigning.md). |
 | **Mark complete** | Completes the task once its requirements are met. |
-| **Delete** | Drops the task. Only for tasks assigned directly on a document: **Workflow tasks can't be dropped — only ad-hoc tasks.** |
+| **Drop task** | Drops the task. Only for tasks assigned directly on a document: **Workflow tasks can't be dropped, only ad-hoc tasks.** |
 
 <!-- screenshot: task-panel | Tasks page with a task open in the side pane: header with Instructions and the action row, Details card, Requirements card with one requirement done and one pending -->
 

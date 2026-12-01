@@ -51,9 +51,8 @@ If infoRouter refuses a document, the window stays open and shows the reason. Wh
 
 ### When the option is not available
 
-**Send to workflow** is unavailable when:
+Guests don't see **Send to workflow**. For everyone else it is unavailable when:
 
-- you are signed in as a guest;
 - nothing is selected, or the selection includes folders;
 - your installation's licence does not allow starting new workflows. The window then explains why instead of listing workflows.
 

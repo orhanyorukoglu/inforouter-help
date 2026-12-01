@@ -97,7 +97,7 @@ When a folder is open:
 - **The folder path** runs along the top. Click any folder in it to go there, or **Libraries** to close the folder. **Alt+↑** goes up one folder.
 - **The toolbar** has the **New**, **Edit**, **Tools** and **Advanced** menus. What they do is described on the pages for each task, such as [Uploading documents](../documents/uploading.md) and [Folders](../library/folders.md). Items you may not use are greyed out, with the reason.
 - The refresh button (the circular arrows) reloads everything on screen from the server.
-- **Show filters** opens a row of filters for the folder: **Containing text**, **Named**, **Search for:**, **Document types:** and **Format:**. While filters are on, the toolbar says how many (for example **1 filter active**); **Clear filters** removes them all.
+- **Show filters** opens a row of filters for the folder: **Containing text**, **Named**, **Search for:**, **Document type:** and **Format:**. While filters are on, the toolbar says how many (for example **1 filter active**); **Clear filters** removes them all.
 
 ### Rows
 
