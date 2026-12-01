@@ -51,6 +51,9 @@ theme:
     - content.code.copy
     - content.code.annotate
 
+hooks:
+  - hooks/help_ids.py   # /en/go/<help_id>/ redirects for the apps' Help links
+
 plugins:
   - search:
       lang: en

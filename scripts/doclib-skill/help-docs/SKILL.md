@@ -10,7 +10,7 @@ accessible directory in this session, stop and tell Orhan to start Claude Code w
 `--add-dir ../inforouter-help`.
 
 1. **Read `../inforouter-help/CLAUDE.md` first and follow it.** It holds the page status
-   rules (`v9_status: inherited | verified`), writing rules, the v8-section to source map,
+   rules (`v9_status: inherited | drafted | reviewed`), writing rules, the v8-section to source map,
    and the build check. Don't restate or override those rules here.
 2. Work only in `../inforouter-help/versions/9/`. Never edit `versions/8/`.
 3. This repo is the source of truth for what the Document Library does. Read the
@@ -19,8 +19,11 @@ accessible directory in this session, stop and tell Orhan to start Claude Code w
 4. Admin features live in `inforouter-control-panel`, portal features in
    `inforouter-portals`. If a page needs those and they aren't in the session, leave the
    page `inherited` and say which repo is needed.
-5. Don't change this app's code while documenting it. If you find a bug or a confusing
-   label while writing, list it in your summary instead.
+5. The only app change allowed while documenting: give the dialogs and screens the page
+   covers their topic. Pass `helpId="<help_id>"` on their `ModalShell` / `ModalHeader`
+   (or `// no help: <why>` inside the tag), add the id to `src/config/helpTopics.ts` if it
+   is new, and lower `BASELINE` in `src/config/helpTopics.test.ts` to the new count.
+   Nothing else: a bug or a confusing label goes in your summary.
 
 Typical requests:
 - "Document check-in/check-out" → find the v9 pages for it (`CheckIn.md`, `CheckOut.md`),

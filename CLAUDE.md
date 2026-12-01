@@ -21,23 +21,31 @@ Languages: pages live under `docs/en/`. Translations will be added later as `doc
 with the same file names. Keep that possible: no English text in file names you create
 beyond the existing PascalCase convention, no language-specific paths in links.
 
-## Page status (v9 only)
+## Page status and topic (v9 only)
 
 Every page in `versions/9/docs/` has front matter:
 
 ```yaml
 ---
-v9_status: inherited   # copied from v8, not checked; shows a "not yet updated" banner
+v9_status: inherited      # inherited | drafted | reviewed
+help_id: documents.versions   # once the page has its V9 topic
 ---
 ```
 
-- `inherited`: copied from v8, unchecked. The banner is shown.
-- `verified`: checked against the V9 source and rewritten where needed. No banner.
+- `inherited`: copied from v8, unchecked. Banner: "Not yet updated for version 9".
+- `drafted`: rewritten by Claude Code from the V9 source. Banner: "awaiting review".
+- `reviewed`: checked by Orhan (or someone he names). No banner. **Never set this yourself.**
 
-A page becomes `verified` **only** after every instruction, label and option on it has been
+A page becomes `drafted` only after every instruction, label and option on it has been
 checked against the source. Partly checked pages stay `inherited`.
 
-What is left: `grep -L 'v9_status: verified' -r versions/9/docs --include=*.md`
+`help_id` is the stable topic the apps link to (`<base>/9/en/go/<help_id>/`). The hook
+`versions/9/hooks/help_ids.py` writes that redirect to wherever the page lives, and fails
+the build if two pages claim one id. Ids, v9 paths and sources for every page are in
+**`versions/9/manifest.yml`**: it is the work list. A new topic goes in the manifest and in
+the apps' `src/config/helpTopics.ts`.
+
+What is left: `grep -L 'v9_status: drafted\|v9_status: reviewed' -r versions/9/docs --include=*.md`
 
 ## Where the truth is
 
@@ -55,7 +63,7 @@ user sees). The app's own `CLAUDE.md` explains its structure. Read it first.
 
 ### Starting map: v8 section → where to look in V9
 
-A starting point, not a fact. Correct it here as you verify pages.
+Superseded by `versions/9/manifest.yml`, which has the source paths per page. Kept as an overview.
 
 | v8 section (versions/9/mkdocs.yml nav) | Look first in |
 |---|---|
@@ -86,15 +94,15 @@ A starting point, not a fact. Correct it here as you verify pages.
    Never "doclib", "CP", internal component names or API method names in user-facing text.
 4. **Audience first.** End-user pages explain the task ("To check out a document…").
    Admin pages say up front that the user needs administrator rights and which role.
-5. **Keep file names.** Existing file names are URL slugs and future in-product Help link
-   targets. Rewrite the content, keep the file. To rename, ask Orhan.
+5. **File names come from the manifest.** The app links by `help_id`, never by path, so a
+   page may move to its manifest path freely. Don't invent paths or ids outside the manifest.
 6. **Don't delete pages.** If a v8 feature doesn't exist in V9, say so in your summary
    and let Orhan decide. Don't quietly remove or empty the page.
-7. **New V9 features get new pages**, `v9_status: verified` from the start, added to the
+7. **New V9 features get new pages** (listed under `new_pages` in the manifest), `drafted` once written, added to the
    `nav:` in `versions/9/mkdocs.yml` in the right section.
 8. **Style**: short sentences, numbered steps for procedures, no marketing language,
    no em dashes. Use admonitions (`!!! note`, `!!! warning`) sparingly.
-9. **Screenshots**: never leave a v8 screenshot on a `verified` page. Where a picture is
+9. **Screenshots**: never leave a v8 screenshot on a `drafted` or `reviewed` page. Where a picture is
    needed and none exists yet, put a placeholder and list it in your summary:
    `<!-- screenshot: <short-id> | <what must be on screen> -->`
    V9 images go in `versions/9/docs/images/v9/`. Capture rules (1440×900, light theme,
@@ -104,9 +112,11 @@ A starting point, not a fact. Correct it here as you verify pages.
 
 1. Read the v9 page (it starts as the v8 text), then the source for that feature.
 2. Rewrite to match V9. Keep what still holds; replace what doesn't.
-3. Set `v9_status: verified` only if every statement was checked.
+3. Move the page to its `v9` path from the manifest (lowercase, hyphenated), add its `help_id`,
+   update `nav:` in `versions/9/mkdocs.yml`, and set `v9_status: drafted` only if every
+   statement was checked.
 4. Build: `mkdocs build -f versions/9/mkdocs.yml -d /tmp/help9` and fix warnings you caused.
-5. Summarize: pages verified, pages left `inherited` and why, screenshot placeholders added,
+5. Summarize: pages drafted, pages left `inherited` and why, screenshot placeholders added,
    v8 features not found in V9.
 
 ## Build and preview
