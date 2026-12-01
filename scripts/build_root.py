@@ -11,7 +11,7 @@ Writes into site/:
     versions.json    -> drives the Material version selector
     sitemap.xml      -> sitemap index pointing at the public versions' sitemaps
     robots.txt
-    404.html         -> catch-all for legacy URLs not covered by a stub
+    404.html         -> catch-all for /en/ and /8/en/ URLs with no page or stub
     en/...           -> legacy redirect layer (old /en/ URLs -> /8/en/)
     files from root-static/ (e.g. Google Search Console verification)
 
@@ -158,18 +158,17 @@ NOT_FOUND = """<!doctype html>
   pages.forEach(function (p) { byLower[p.toLowerCase()] = p; });
 
   var path = location.pathname;
-  var m = path.match(/^\\/en\\/([^\\/]+?)(?:\\.(?:aspx|asp|htm|html))?\\/?$/i);
+  // Old /en/ URLs, and dead or miscased ones inside the v8 site (/8/en/...).
+  var m = path.match(/^\\/(?:__V__\\/)?en\\/([^\\/]+?)(?:\\.(?:aspx|asp|htm|html))?\\/?$/i);
   if (m) {
     var key = m[1].toLowerCase();
     var target = map[key] || byLower[key];
-    if (target) {
-      location.replace("/__V__/en/" + target + "/" + location.hash);
-      return;
-    }
-    location.replace("/__V__/");
+    var dest = target ? "/__V__/en/" + target + "/" : "/__V__/";
+    // A target that itself 404s would land here again: stop on this page.
+    if (dest !== path) location.replace(dest + location.hash);
     return;
   }
-  if (/^\\/en\\/?$/i.test(path)) { location.replace("/__V__/"); return; }
+  if (/^\\/(?:__V__\\/)?en\\/?$/i.test(path)) { location.replace("/__V__/"); return; }
 })();
 </script>
 <style>
