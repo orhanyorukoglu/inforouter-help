@@ -62,7 +62,7 @@ On a document with fewer than 10 versions, **New versions** shows the document's
 
 ### Check-outs and Check-ins
 
-Each row shows who checked the document out or in and when. The dates are shown in your own locale and time zone. On a folder, it also names the document. The count at the top reads, for example, **4 check-ins recorded**.
+Each row shows who checked the document out or in and when. The dates are shown in your own date format. On a folder, it also names the document. The count at the top reads, for example, **4 check-ins recorded**.
 
 ### Folder and document deletes
 
