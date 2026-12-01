@@ -22,7 +22,7 @@ infoRouter supports six types of documents:
 | :material-file-link: **Document Shortcuts** | Links to documents in other locations, providing access without navigating to the original | [Document Shortcuts](DocumentShortcuts.md) |
 | :material-link: **URLs** | Links to external or internal websites or pages | [URL Documents](URLs.md) |
 | :material-language-html5: **HTML Documents** | Created using the built-in HTML editor, can be viewed as PDF | — |
-| :material-email: **Email Documents** | Registered emails in EML format | [Office Add-in](OfficeAddin.md) |
+| :material-email: **Email Documents** | Registered emails in EML format | Office Add-in |
 
 ---
 
@@ -89,5 +89,5 @@ You can register emails in infoRouter through two methods:
 
 - [Viewing Documents](ViewDocument.md)
 - [Uploading Documents](documents/uploading.md)
-- [Office Add-in](OfficeAddin.md)
+- Office Add-in
 - [Check In](documents/check-out-and-check-in.md) / [Check Out](documents/check-out-and-check-in.md)

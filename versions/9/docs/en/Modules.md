@@ -12,10 +12,10 @@ Extend infoRouter's capabilities with optional modules for document capture and 
 
 | Module | Description |
 |--------|-------------|
-| :material-microsoft-office: **[Office Add-in](OfficeAddin.md)** | Save documents directly from Microsoft Office applications |
-| :material-folder-arrow-down: **[Hot Folders](HotFolders.md)** | Automatically import files from watched folders |
-| :material-scanner: **[Scan Station](ScanStation.md)** | Scan paper documents directly into infoRouter |
-| :material-swap-horizontal: **[Import/Export Tool](ImportExport.md)** | Bulk import/export documents and folders |
+| :material-microsoft-office: **Office Add-in** | Save documents directly from Microsoft Office applications |
+| :material-folder-arrow-down: **Hot Folders** | Automatically import files from watched folders |
+| :material-scanner: **Scan Station** | Scan paper documents directly into infoRouter |
+| :material-swap-horizontal: **Import/Export Tool** | Bulk import/export documents and folders |
 | :material-email-sync: **[E-mail Scanner](EmailScanner.md)** | Capture emails from POP3 accounts automatically |
 
 ---
@@ -76,8 +76,8 @@ All module installers are located in:
 
 ## See Also
 
-- [Office Add-in](OfficeAddin.md)
-- [Hot Folders](HotFolders.md)
-- [Scan Station](ScanStation.md)
-- [Import/Export Tool](ImportExport.md)
+- Office Add-in
+- Hot Folders
+- Scan Station
+- Import/Export Tool
 - [E-mail Scanner](EmailScanner.md)

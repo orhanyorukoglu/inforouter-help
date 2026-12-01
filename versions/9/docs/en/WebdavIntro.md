@@ -48,8 +48,8 @@ As of Version 7.5.81, infoRouter offers several alternatives to WebDAV:
 
 | Option | Description |
 |--------|-------------|
-| **[MS Office Add-in](OfficeAddin.md)** | Direct integration with Office applications, supports more features than WebDAV |
-| **[Import/Export Tool](ImportExport.md)** | GUI application for bulk document transfer using Web Services API |
+| **MS Office Add-in** | Direct integration with Office applications, supports more features than WebDAV |
+| **Import/Export Tool** | GUI application for bulk document transfer using Web Services API |
 | **Web Interface** | Full-featured browser-based access |
 
 !!! tip "Recommended"
@@ -61,5 +61,5 @@ As of Version 7.5.81, infoRouter offers several alternatives to WebDAV:
 
 - [Setting Up WebDAV](WebdavSetup.md)
 - [Using WebDAV](UsingWebdav.md)
-- [MS Office Add-in](OfficeAddin.md)
-- [Import/Export Tool](ImportExport.md)
+- MS Office Add-in
+- Import/Export Tool

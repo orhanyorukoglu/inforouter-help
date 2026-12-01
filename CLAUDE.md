@@ -119,6 +119,23 @@ Superseded by `versions/9/manifest.yml`, which has the source paths per page. Ke
 5. Summarize: pages drafted, pages left `inherited` and why, screenshot placeholders added,
    v8 features not found in V9.
 
+## Generating the remaining pages
+
+Run on the Mac, from this repo (the sibling repos must sit beside it in ~/Projects):
+
+```bash
+python3 scripts/generate_v9.py --dry-run        # what is left, in order
+python3 scripts/generate_v9.py --section documents
+python3 scripts/generate_v9.py                  # everything left; resumable
+python3 scripts/finalize_v9.py                  # nav, old copies, links, doclib BASELINE
+python3 scripts/check_v9.py                     # tests; --final before release
+```
+
+One `claude -p` run per page, fresh context each time, in the repo that holds the
+feature (doclib, control panel, portals, mailroom). A run writes its one page, and in
+doclib adds `helpId` to that page's dialogs, nothing else. Progress: versions/9/gen-log.jsonl.
+Open points the runs raise land in versions/9/REVIEW.md.
+
 ## Build and preview
 
 ```bash

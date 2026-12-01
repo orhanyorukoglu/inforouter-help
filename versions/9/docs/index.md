@@ -62,7 +62,7 @@ infoRouter provides a comprehensive set of features for document management:
 
 - Use the **search box** above to find specific topics
 - Browse the **navigation menu** on the left to explore by category
-- Check the [FAQ](#) section for common questions
+- Check the FAQ section for common questions
 
 ## Contact & Support
 

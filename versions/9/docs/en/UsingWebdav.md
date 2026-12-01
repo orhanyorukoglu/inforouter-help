@@ -99,5 +99,5 @@ Access infoRouter documents directly from Windows File Explorer using WebDAV.
 
 - [WebDAV Introduction](WebdavIntro.md)
 - [WebDAV Setup](WebdavSetup.md)
-- [Office Add-in](OfficeAddin.md)
+- Office Add-in
 - [Uploading Documents](documents/uploading.md)

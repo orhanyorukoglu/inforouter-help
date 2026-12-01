@@ -69,8 +69,8 @@ Use one of these URL formats to connect:
 !!! warning "Alternative Methods Recommended"
     For the best experience, consider using these alternatives instead of WebDAV:
 
-    - **[Office Add-in](OfficeAddin.md)** — Direct integration with Microsoft Office
-    - **[Import/Export Tool](ImportExportTool.md)** — GUI-based bulk operations
+    - **Office Add-in** — Direct integration with Microsoft Office
+    - **Import/Export Tool** — GUI-based bulk operations
 
     Microsoft's WebDAV implementation varies across Windows versions and Office versions, which can cause inconsistent behavior.
 
@@ -91,4 +91,4 @@ Use one of these URL formats to connect:
 
 - [WebDAV Introduction](WebdavIntro.md)
 - [Using WebDAV](UsingWebdav.md)
-- [Office Add-in](OfficeAddin.md)
+- Office Add-in

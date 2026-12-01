@@ -78,4 +78,4 @@ E-mail Scanner monitors designated email accounts and automatically imports inco
 - [E-mail and Notification Settings](EmailSettings.md)
 - [Subscriptions](Subscriptions.md)
 - [Workflows Introduction](WorkflowsIntro.md)
-- [Hot Folders](HotFolders.md)
+- Hot Folders

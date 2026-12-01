@@ -96,161 +96,109 @@ markdown_extensions:
 nav:
   - Home: index.md
   - Getting Started:
-    - Introduction: en/intro.md
+    - Introduction to infoRouter: en/intro.md
     - Basic Concepts: en/BasicConcepts.md
-    - Getting Started: en/GettingStarted.md
-    - Accessing infoRouter: en/AccessingInfoRouter.md
-    - How to Login: en/Login.md
-    - Work Area: en/WorkArea.md
-    - Selecting Columns: en/SelColumns.md
-  - The Menu System:
-    - Overview: en/TheMenuSystem.md
-    - The New Menu: en/MenuNew.md
-    - The Edit Menu: en/MenuEdit.md
-    - The Tools Menu: en/MenuTools.md
-    - The Advanced Menu: en/MenuAdvanced.md
-    - The View Menu: en/MenuView.md
-    - The Filter Menu: en/MenuFilter.md
-    - Custom Menus: en/MenuCustom.md
+    - How to Login to infoRouter: en/Login.md
+    - The infoRouter Work Area: en/WorkArea.md
+  - Libraries and Folders:
+    - Selecting Columns to View: en/SelColumns.md
+    - Document Libraries: en/Libraries.md
+    - Library Members: en/LibraryMembers.md
+    - Library Usage Scenarios: en/LibraryUsageScenarios.md
+    - Creating Folders: en/CreatingFolders.md
+    - Folder Properties: en/FolderProperties.md
   - Working with Documents:
-    - Introduction: en/Documents.md
+    - Creating Documents: en/CreatingDocuments.md
+    - Working with Documents: en/Documents.md
+    - Uploading documents: en/documents/uploading.md
     - Viewing Documents: en/ViewDocument.md
     - Editing Documents: en/EditingDocuments.md
-    - Checking Out and In: en/documents/check-out-and-check-in.md
+    - Checking documents out and in: en/documents/check-out-and-check-in.md
+    - Document versions: en/documents/versions.md
     - Copying Documents: en/CopyingDocuments.md
-    - Moving Documents: en/MovingDocuments.md
     - Deleting Documents: en/DeletingDocuments.md
-    - Document Properties: en/DocumentProperties.md
     - Document Comments: en/DocumentComments.md
-    - Document Auditing: en/DocumentAuditing.md
-    - Document Versions: en/documents/versions.md
-    - Uploading Documents: en/documents/uploading.md
-  - Working with Folders:
-    - Creating Folders: en/CreatingFolders.md
-    - Renaming Folders: en/RenamingFolders.md
-    - Moving Folders: en/MovingFolders.md
-    - Deleting Folders: en/DeletingFolders.md
-    - Folder Properties: en/FolderProperties.md
-    - Folder Security: en/FolderSecurity.md
-    - Folder Retention: en/FolderRetention.md
-  - Working with Form Templates:
-    - Overview: en/FormTemplates.md
-    - Creating Form Templates: en/CreatingFormTemplates.md
-    - Form Template Fields: en/FormTemplateFields.md
-    - Form Template Validation: en/FormTemplateValidation.md
-  - infoRouter Portals:
-    - Overview: en/Portals.md
-    - Portal Administration: en/PortalAdministration.md
-    - Portal Users: en/PortalUsers.md
-  - Searching for Documents and Folders:
-    - Introduction: en/SearchIntro.md
+    - Document Shortcuts: en/DocumentShortcuts.md
+    - Document Publishing: en/Publishing.md
+    - Transferring Ownership: en/TransferOwnership.md
+  - Properties and Metadata:
+    - Document Properties: en/DocumentProperties.md
+    - Custom Property Sets: en/CustomPropertyIntro.md
+    - Custom Property Sets Examples: en/CustomPropertySets.md
+  - Searching:
+    - Search Introduction: en/SearchIntro.md
     - Basic Search: en/BasicSearch.md
     - Advanced Search: en/AdvancedSearch.md
     - Search Operators: en/SearchOperators.md
-    - Ignored Keywords: en/IgnoredKeywords.md
-    - Saved Searches: en/CreatingSavedSearches.md
-  - Categories:
-    - Overview: en/Categories.md
-    - Creating Categories: en/CreatingCategories.md
-    - Editing Categories: en/EditingCategories.md
-    - Deleting Categories: en/DeletingCategories.md
+    - Ignored Keywords (Stop Words): en/IgnoredKeywords.md
+    - Creating Saved Searches: en/CreatingSavedSearches.md
     - Category Administrators: en/CategoryAdministrators.md
-  - User Profile:
+  - My Work:
     - Personal Dashboard: en/PersonalDashboard.md
     - My Documents: en/MyDocuments.md
-    - My Subscriptions: en/MySubscriptions.md
     - My Checked Out Documents: en/MyCheckedOutDocuments.md
     - My Favorites: en/MyFavorites.md
-    - My Tasks: en/MyTasks.md
+    - My Subscriptions: en/MySubscriptions.md
     - My Recycle Bin: en/MyRecycleBin.md
-    - User Profile: en/UserProfile.md
     - Recent Documents: en/RecentDocuments.md
-  - Custom Property Sets (Meta Data):
-    - Introduction: en/CustomPropertyIntro.md
-    - Creating Sets: en/HowtoCreateCustomPropertySets.md
-    - Editing Sets: en/EditingCustomPropertySets.md
-    - Applying Sets: en/ApplyingCustomPropertySets.md
-    - Usage Scenarios: en/CustomPropertySets.md
-  - Archiving:
-    - Introduction: en/ArchiveIntro.md
-    - Archiving Libraries: en/ArchivingLibraries.md
-  - Document Libraries:
-    - Overview: en/Libraries.md
-    - Creating Libraries: en/CreatingLibraries.md
-    - Deleting Libraries: en/DeletingLibraries.md
-    - Library Members: en/LibraryMembers.md
-    - Adding Members: en/AddingLibraryMembers.md
-    - Usage Scenarios: en/LibraryUsageScenarios.md
-    - Library Policies: en/LibraryPolicies.md
+    - User Profile: en/UserProfile.md
   - Tasks:
-    - Introduction: en/TasksIntro.md
-    - Creating Tasks: en/HowtoCreateTasks.md
-    - Completing Tasks: en/HowtoCompleteTasks.md
+    - Introduction to Tasks: en/TasksIntro.md
+    - How to Create Tasks: en/HowtoCreateTasks.md
+    - How to Complete Tasks: en/HowtoCompleteTasks.md
     - Task Redirection: en/TaskRedirection.md
   - Workflows:
-    - Introduction: en/WorkflowsIntro.md
-    - Creating Workflows: en/HowtoCreateWorkflowDefinitions.md
-    - Author Reviews: en/AuthorReviews.md
-    - Workflow Reports: en/Workflow-Reports.md
-  - WebDAV:
-    - Introduction: en/WebdavIntro.md
-    - Setup: en/WebdavSetup.md
-    - Using WebDAV: en/UsingWebdav.md
-  - Subscriptions:
-    - Overview: en/Subscriptions.md
-    - Subscribing: en/Subscribing.md
-    - Unsubscribing: en/Unsubscribing.md
-  - Notifications and E-mail:
-    - Overview: en/Notifications.md
-    - Subscription Notifications: en/SubscriptionNotifications.md
-    - Task Notifications: en/TaskNotifications.md
-    - Comment Notifications: en/CommentNotifications.md
+    - Introduction to Workflows: en/WorkflowsIntro.md
+    - Submitting Documents to Workflow: en/AuthorReviews.md
+  - Notifications and Subscriptions:
+    - Notifications: en/Notifications.md
+    - Subscriptions: en/Subscriptions.md
   - Security:
-    - Overview: en/Security.md
-    - Authentication: en/Authentication.md
+    - Security Overview: en/Security.md
     - Document Security: en/DocumentSecurity.md
-    - Folder Security: en/FolderSecurity.md
-    - Inheritance: en/Inheritance.md
-    - Login Log: en/LoginLog.md
-    - Security Scenarios: en/SecurityScenarios.md
-  - Retention & Disposition:
-    - Overview: en/Retention.md
+    - Security Inheritance: en/Inheritance.md
+    - Security Scenarios and Best Practices: en/SecurityScenarios.md
+  - Records Management:
+    - Retention & Disposition: en/Retention.md
     - Document Retention: en/DocumentRetention.md
-    - Folder Retention: en/FolderRetention.md
-    - Disposition: en/Disposition.md
-    - RD Schedules: en/RDSchedules.md
-  - Additional Modules and Add-ins:
-    - Overview: en/Modules.md
-    - Office Add-in: en/OfficeAddin.md
-    - Hot Folders: en/HotFolders.md
-    - Scan Station: en/ScanStation.md
-    - Import/Export: en/ImportExport.md
-    - Email Scanner: en/EmailScanner.md
-  - Administrative Functions & Tasks:
-    - Functions: en/AdminFunctions.md
-    - Audit Log: en/AuditLogControlPanel.md
-    - Auth Policies: en/AuthPassPolicies.md
-    - Email Settings: en/EmailSettings.md
-    - MIME Types: en/MimeTypes.md
-    - Manage Recycle Bin: en/ManageRecycleBin.md
+    - Document Disposition: en/Disposition.md
+    - Periodic Reviews: en/PeriodicReviews.md
+    - Archiving: en/ArchiveIntro.md
+    - Document Auditing: en/DocumentAuditing.md
+  - Templates:
+    - Form Templates: en/FormTemplates.md
+    - Using Form Templates: en/UsingFormTemplates.md
+  - Integrations:
+    - Custom Menus: en/MenuCustom.md
+    - Modules and Add-ins: en/Modules.md
+    - Using WebDAV: en/UsingWebdav.md
+    - E-mail Scanner: en/EmailScanner.md
+  - Portals:
+    - infoRouter Portals: en/Portals.md
+    - Portal Administration: en/PortalAdministration.md
+    - Portal Users: en/PortalUsers.md
+  - Administration (Control Panel):
+    - Creating Libraries: en/CreatingLibraries.md
+    - Library Policies: en/LibraryPolicies.md
+    - Creating Custom Property Sets: en/HowtoCreateCustomPropertySets.md
+    - Creating Document Types: en/CreatingDocumentTypes.md
+    - Defining Document Tags: en/DefiningTags.md
+    - How to Create Workflow Definitions: en/HowtoCreateWorkflowDefinitions.md
+    - Workflow Reports: en/Workflow-Reports.md
+    - User Authentication: en/Authentication.md
+    - Audit Logs & Reports (Control Panel): en/AuditLogControlPanel.md
+    - Creating Form Templates: en/CreatingFormTemplates.md
+    - Control Panel: en/ControlPanel.md
+    - System Configuration: en/SystemConfiguration.md
+    - E-mail and Notification Settings: en/EmailSettings.md
+    - Managing MIME Types: en/MimeTypes.md
+    - System Recycle Bin Management: en/ManageRecycleBin.md
     - Warehouse Management: en/WarehouseManagement.md
-    - Application Settings: en/ApplicationSettings.md
-    - Document Types: en/CreatingDocumentTypes.md
-    - Defining Tags: en/DefiningTags.md
     - LDAP Synchronization: en/LDAPSynchronization.md
-  - Users and User Management:
-    - Overview: en/Users.md
-    - Adding Users: en/AddingUsers.md
-    - Importing NT Users: en/ImportingNTUsers.md
-    - Deleting Users: en/DeletingUsers.md
+    - Users: en/Users.md
     - User Groups: en/UserGroups.md
     - Local User Groups: en/LocalUserGroups.md
-    - Transfer Ownership: en/TransferOwnership.md
-    - Administrators: en/Administrators-User-Group.md
-    - Audit Managers: en/AuditManagers.md
-    - Policy Managers: en/PolicyManagers.md
-    - User Managers: en/UserManagers.md
-    - Library Managers: en/LibraryManagers.md
+    - Administrators User Group: en/Administrators-User-Group.md
 
 extra:
   generator: false
