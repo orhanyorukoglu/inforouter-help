@@ -71,4 +71,4 @@ On a phone, **Upload** is available; drag and drop, paste and **Zip upload** are
 
 - [Checking documents out and in](check-out-and-check-in.md)
 - [Document versions](versions.md)
-- [Creating documents](../CreatingDocuments.md)
+- [Creating documents](creating.md)

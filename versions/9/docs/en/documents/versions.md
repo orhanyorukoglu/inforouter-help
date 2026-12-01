@@ -75,5 +75,5 @@ E-mail messages are skipped: their content can't be changed.
 ## See also
 
 - [Checking documents out and in](check-out-and-check-in.md)
-- [Publishing rules](../Publishing.md)
-- [Retention schedules](../DocumentRetention.md)
+- [Publishing rules](publishing.md)
+- [Retention schedules](../records/retention.md)

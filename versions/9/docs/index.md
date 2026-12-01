@@ -8,12 +8,12 @@ Welcome to the official infoRouter Help Documentation. This comprehensive guide 
 
 ## Getting Started
 
-New to infoRouter? Start with our [Getting Started](en/intro.md) section to learn the basics and get up to speed quickly.
+New to infoRouter? Start with our [Getting Started](en/get-started/introduction.md) section to learn the basics and get up to speed quickly.
 
-- [Introduction to infoRouter](en/intro.md)
-- [Basic Concepts](en/BasicConcepts.md)
-- [How to Access infoRouter](en/AccessingInfoRouter.md)
-- [How to Login](en/Login.md)
+- [Introduction to infoRouter](en/get-started/introduction.md)
+- [Basic Concepts](en/get-started/concepts.md)
+- [How to Access infoRouter](en/get-started/signing-in.md)
+- [How to Login](en/get-started/signing-in.md)
 
 ## Key Features
 
@@ -32,31 +32,31 @@ infoRouter provides a comprehensive set of features for document management:
 ## Main Topics
 
 ### Working with Content
-- [Working with Documents](en/Documents.md)
-- [Working with Folders](en/MovingFolders.md)
-- [Form Templates](en/CreatingFormTemplates.md)
+- [Working with Documents](en/documents/overview.md)
+- [Working with Folders](en/library/folders.md)
+- [Form Templates](en/admin/form-templates.md)
 
 ### Search & Organization
-- [Searching for Documents](en/AdvancedSearch.md)
-- [Categories](en/Categories.md)
-- [Custom Properties](en/CustomPropertyIntro.md)
+- [Searching for Documents](en/search/advanced-search.md)
+- [Categories](en/search/saved-searches.md)
+- [Custom Properties](en/metadata/property-sets.md)
 
 ### User Features
-- [User Profile & Dashboard](en/PersonalDashboard.md)
-- [Tasks](en/TasksIntro.md)
-- [Subscriptions & Notifications](en/Subscriptions.md)
+- [User Profile & Dashboard](en/my-work/home.md)
+- [Tasks](en/tasks/overview.md)
+- [Subscriptions & Notifications](en/notifications/subscriptions.md)
 
 ### Advanced Features
-- [Workflows](en/WorkflowsIntro.md)
-- [Document Libraries](en/Libraries.md)
-- [Archiving & Retention](en/ArchiveIntro.md)
-- [WebDAV](en/WebdavIntro.md)
+- [Workflows](en/workflows/overview.md)
+- [Document Libraries](en/library/libraries.md)
+- [Archiving & Retention](en/records/archive-libraries.md)
+- [WebDAV](en/integrations/editing-in-office.md)
 
 ### Administration
-- [User Management](en/Users.md)
-- [Security Settings](en/Security.md)
-- [Administrative Functions](en/AdminFunctions.md)
-- [Modules & Add-ins](en/Modules.md)
+- [User Management](en/admin/users.md)
+- [Security Settings](en/security/overview.md)
+- [Administrative Functions](en/admin/overview.md)
+- [Modules & Add-ins](en/integrations/overview.md)
 
 ## Need Help?
 

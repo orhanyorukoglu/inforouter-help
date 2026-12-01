@@ -1,0 +1,111 @@
+---
+v9_status: drafted
+help_id: my-work.profile-and-settings
+---
+
+# Your profile and settings
+
+Your profile holds your account details, your preferences for notifications and e-mail, and your memberships. You can also change your password there. **Settings** holds a few switches that apply to this browser only.
+
+Both are in the user menu: click your name at the right of the top bar. Guests have neither.
+
+## Open your profile
+
+1. Click your name at the right of the top bar.
+2. Choose **My profile**.
+
+The **User properties** window opens. It is named for you and shows your username and e-mail address under your name. The sections are listed on the left:
+
+- **Profile**: your account details and preferences.
+- **Change password**
+- **Global groups**
+- **Library memberships**
+- **User groups**
+
+Click **Refresh** at the top to read your profile from the server again, for example after an administrator has changed it.
+
+<!-- screenshot: profile-dialog | The User properties window on the Profile section, not in edit mode, with the section list on the left and Preferences visible -->
+
+## Your account details
+
+The **Profile** section shows:
+
+| Field | What it means |
+|---|---|
+| **Username** | The name you sign in with. It cannot be changed here. |
+| **User ID** | Your account's number in infoRouter. |
+| **First name**, **Last name** | Your name as others see it. |
+| **Email** | Your e-mail address. A password reset is sent here. |
+| **Library** | The library your account belongs to, or **Global user** if it belongs to none. |
+| **Authentication** | Who checks your password: **infoRouter**, or the directory your organization signs you in with. |
+| **Account status** | **Active** or **Disabled**. |
+| **User type** | **Author** or **Read-only user**. |
+| **Last sign-in** | When you last signed in. |
+| **Last password change** | When your password was last changed. |
+
+## Change your name, e-mail address or preferences
+
+1. In the **Profile** section, click **Edit**.
+2. Change **First name**, **Last name**, **Email** or any of the preferences below.
+3. Click **Save**.
+
+If you change your e-mail address and your account uses an infoRouter password, a **Current password** field appears. Enter your password: a new e-mail address is where a password reset is sent, so infoRouter asks for it. **Save** stays unavailable until you do.
+
+If infoRouter refuses a change, its reason is shown beside **Save** and your edits stay in the form. Click **Cancel** to leave without saving. If you try to close the window with unsaved changes, infoRouter asks whether to keep editing or discard them.
+
+The other fields are managed by your administrator.
+
+## Preferences
+
+The **Preferences** part of the **Profile** section:
+
+| Preference | What it does |
+|---|---|
+| **Language** | The language set for your account. Shows **Default** when none is set. |
+| **Default portal** | The portal set for your account. Shows **None** when none is set. |
+| **Show archives** | Whether archived items are shown to you. |
+| **Show hidden items** | Whether hidden items are shown to you. |
+| **Notification type** | How often infoRouter sends you notification e-mails: **Instant**, **Daily**, **Weekly**, or **None** for no notification e-mails. |
+| **Email format** | **HTML** or **Text** e-mail. |
+| **Attach documents to email** | Whether notification e-mails include the document itself. |
+
+To change them, click **Edit**, as above.
+
+## Change your password
+
+1. In the **User properties** window, choose **Change password**.
+2. Enter your **Current Password**.
+3. Enter the **New Password**, and again in **Confirm Password**. The eye button beside each field shows what you typed.
+4. Click **Change password**.
+
+The button is available once all three fields are filled in and the new passwords match. If they don't, **Passwords do not match** is shown. If infoRouter refuses the new password, its reason is shown under the button.
+
+!!! warning "Other sessions are signed out"
+    The window you are working in stays signed in. Everywhere else you are signed out: other browsers and devices, mounted drives (connect them again; a drive link made before stops working) and Office editing. Save and close documents open in Office first.
+
+## Your memberships
+
+These three sections are for reading only. Your administrator manages them.
+
+- **Global groups**: the global groups you belong to.
+- **Library memberships**: the libraries you have access to, with their count.
+- **User groups**: the groups you belong to inside a library, each with its library's name under it.
+
+## Settings
+
+Click your name at the right of the top bar and choose **Settings**. Your installation may leave it out.
+
+The **General** tab has one switch, under **Search**:
+
+- **Show XML preview before search**: shows the search that infoRouter builds, in its XML form, before each advanced search or tasks filter runs. It is meant for troubleshooting.
+
+Settings are kept in this browser. Click **Done** to close the window.
+
+Some installations show more tabs in **Settings** (**Current Folder**, **Catalog**, **Messages**, **Network**, **Server**, **User**, **Connect**, **Licence**). They are diagnostic tools for troubleshooting and are not described here. They are not shown on a phone.
+
+## See also
+
+- [Signing in](../get-started/signing-in.md)
+- [Subscriptions](../notifications/subscriptions.md)
+- [Advanced search](../search/advanced-search.md)
+- [Library members](../library/members.md)

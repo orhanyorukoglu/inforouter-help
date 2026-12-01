@@ -18,7 +18,7 @@ You can also click **Check out** in the viewer pane while a document is open.
 
 The document is now checked out to you. Its **Status** shows a **Checked out** pill; point at it to see who holds the document.
 
-Checking out does not download the file. To work on it on your computer, download it or open it in its program (see [Editing documents](../EditingDocuments.md)).
+Checking out does not download the file. To work on it on your computer, download it or open it in its program (see [Editing documents](editing.md)).
 
 !!! note "Documents that cannot be checked out"
     - **E-mail messages.** An e-mail's content can't be changed.
@@ -47,7 +47,7 @@ For documents you edit in the Document Library itself, use **Edit**. If the docu
     | **Submit to workflow** | Sends the new version to a workflow when it is checked in. Shows why when Workflow is not available. |
     | **Keep checked out** | Saves the new version but keeps the document checked out to you, so you can carry on working. |
     | **Send mail to subscribers** | On by default. Turn it off to check in without notifying the document's subscribers. |
-    | **Do not publish this version** | Saves the version without publishing it (see [Publishing rules](../Publishing.md)). |
+    | **Do not publish this version** | Saves the version without publishing it (see [Publishing rules](publishing.md)). |
 
 5. Click **Check in**.
 
@@ -79,10 +79,10 @@ These work while the shortcut letters are switched on (see **Keyboard shortcuts*
 
 ## Finding your checked-out documents
 
-**Checked out**, under **My work** in the library rail, lists the documents checked out to you. See [Checked out documents](../MyCheckedOutDocuments.md).
+**Checked out**, under **My work** in the library rail, lists the documents checked out to you. See [Checked out documents](../my-work/checked-out.md).
 
 ## See also
 
 - [Document versions](versions.md)
 - [Uploading documents](uploading.md)
-- [Editing documents](../EditingDocuments.md)
+- [Editing documents](editing.md)
