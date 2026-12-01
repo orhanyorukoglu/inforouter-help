@@ -51,7 +51,7 @@ A new group is in no library yet, so it gives its members access to nothing. The
 
 1. Open the group's row menu (☰) and choose **Manage members**.
 2. The **Members** window lists who is in the group. **Search members…** filters that list.
-3. To add people, click **Add members…**, tick everyone to add in the user picker, and confirm. People already in the group are skipped. Local users can't be picked: a local user can't join a global group.
+3. To add people, click **Add members…**, tick everyone to add in the user picker, and confirm. People already in the group are skipped. Local users can't be picked: a local user can't join a global group. In the picker, a read-only account is tagged **Read-only user**, and a local user shows the library it belongs to.
 4. To remove someone, click the remove button beside their name (**Remove from group**). It takes effect at once.
 5. Click **Close**.
 
