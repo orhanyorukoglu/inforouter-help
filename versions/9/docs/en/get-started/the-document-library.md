@@ -1,5 +1,5 @@
 ---
-v9_status: drafted
+v9_status: reviewed
 help_id: get-started.the-document-library
 ---
 

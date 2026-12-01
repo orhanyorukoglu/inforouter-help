@@ -1,5 +1,5 @@
 ---
-v9_status: drafted
+v9_status: reviewed
 help_id: documents.shortcuts-and-urls
 ---
 
