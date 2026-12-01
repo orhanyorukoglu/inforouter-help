@@ -1,0 +1,967 @@
+# Phase 1 inventory: v8 help pages -> V9 help pages
+#
+# PROVISIONAL. Built 2026-12-01 from the Document Library source (structure,
+# dialogs, menus, api), not from running V9. Statuses say where to look, not
+# what is true. Review, then the generation loop works from this file.
+#
+# status:
+#   rewrite          feature is in the Document Library; rewrite page for V9
+#   merge            content folds into the v9 page named in `v9`
+#   concept          mostly product concepts, little UI; light rewrite
+#   control-panel    admin feature; source is inforouter-control-panel
+#   portals          source is inforouter-portals
+#   separate-product not part of the three V9 apps; decide whether v9 help covers it
+#   retire           describes the v8 interface itself; no v9 page
+#   confirm          no trace in the Document Library source; Orhan to confirm
+#   new              V9 feature with no v8 page
+#
+# v9:       proposed path under versions/9/docs/en/ (lowercase, hyphenated)
+# help_id:  stable topic id the apps link to (<helpBaseUrl>/9/en/go/<help_id>)
+# sources:  where to start reading; paths under inforouter-doclib/src/
+# gen:      filled in by the generation loop (inherited -> drafted -> reviewed)
+
+pages:
+- v8: intro
+  status: rewrite
+  v9: get-started/introduction
+  help_id: get-started.introduction
+  audience: user
+  note: Product introduction; check claims against V9 (DoD 5015.2 line on home page too)
+- v8: GettingStarted
+  status: merge
+  v9: get-started/introduction
+  help_id: get-started.introduction
+  audience: user
+- v8: BasicConcepts
+  status: concept
+  v9: get-started/concepts
+  help_id: get-started.concepts
+  audience: user
+  note: Libraries, folders, versions, security model
+- v8: AccessingInfoRouter
+  status: merge
+  v9: get-started/signing-in
+  help_id: get-started.signing-in
+  audience: user
+- v8: Login
+  status: rewrite
+  v9: get-started/signing-in
+  help_id: get-started.signing-in
+  audience: user
+  sources: inforouter-doclib/src/pages/LoginPage.tsx, inforouter-doclib/src/auth/
+  note: Add Microsoft and Google sign-in, shared sign-in across the three apps
+- v8: WorkArea
+  status: rewrite
+  v9: get-started/the-document-library
+  help_id: get-started.the-document-library
+  audience: user
+  sources: inforouter-doclib/src/components/AppShell.tsx, library-rail/, library-tree/, documents-pane/, viewer-pane/
+  note: 'The V9 screen layout: rail, tree, list, viewer pane'
+- v8: TheMenuSystem
+  status: retire
+  note: v8 menu bar. Actions now live in the row menu and toolbar; documented on the task pages
+- v8: MenuNew
+  status: merge
+  v9: documents/creating
+  help_id: documents.creating
+  audience: user
+  note: v8 menu page; its actions are covered by the target
+- v8: MenuEdit
+  status: retire
+  note: v8 menu page; actions covered on task pages
+- v8: MenuTools
+  status: retire
+  note: v8 menu page; actions covered on task pages
+- v8: MenuAdvanced
+  status: retire
+  note: v8 menu page; actions covered on task pages
+- v8: MenuView
+  status: merge
+  v9: library/views-and-columns
+  help_id: library.views-and-columns
+  audience: user
+- v8: MenuFilter
+  status: merge
+  v9: library/views-and-columns
+  help_id: library.views-and-columns
+  audience: user
+- v8: SelColumns
+  status: rewrite
+  v9: library/views-and-columns
+  help_id: library.views-and-columns
+  audience: user
+  sources: inforouter-doclib/src/components/documents-pane/columns.ts, DocumentsPane.tsx, ThumbnailGrid.tsx
+  note: List view, Thumbnail view, Documents only / Folders only, collapsible Path column
+- v8: MenuCustom
+  status: rewrite
+  v9: integrations/custom-menus
+  help_id: integrations.custom-menus
+  audience: user
+  sources: inforouter-doclib/src/api/customMenus.ts
+- v8: Libraries
+  status: rewrite
+  v9: library/libraries
+  help_id: library.libraries
+  audience: user
+  sources: inforouter-doclib/src/components/library-rail/, library/LibraryHome.tsx
+- v8: CreatingLibraries
+  status: control-panel
+  v9: admin/libraries
+  help_id: admin.libraries
+  audience: administrator
+- v8: DeletingLibraries
+  status: merge
+  v9: admin/libraries
+  help_id: admin.libraries
+  audience: administrator
+- v8: LibraryMembers
+  status: rewrite
+  v9: library/members
+  help_id: library.members
+  audience: user
+  sources: inforouter-doclib/src/api/libraryManagers.ts
+  note: Check which part is in the Document Library and which in the Control Panel
+- v8: AddingLibraryMembers
+  status: merge
+  v9: library/members
+  help_id: library.members
+  audience: user
+- v8: LibraryPolicies
+  status: control-panel
+  v9: admin/library-policies
+  help_id: admin.library-policies
+  audience: administrator
+- v8: LibraryUsageScenarios
+  status: concept
+  v9: library/usage-scenarios
+  help_id: library.usage-scenarios
+  audience: user
+- v8: CreatingFolders
+  status: rewrite
+  v9: library/folders
+  help_id: library.folders
+  audience: user
+  sources: inforouter-doclib/src/components/library-tree/, api/folderFlows.ts, ui/input-modal.tsx
+  note: One page for create, rename, move, delete
+- v8: RenamingFolders
+  status: merge
+  v9: library/folders
+  help_id: library.folders
+  audience: user
+- v8: MovingFolders
+  status: merge
+  v9: library/folders
+  help_id: library.folders
+  audience: user
+- v8: DeletingFolders
+  status: merge
+  v9: library/folders
+  help_id: library.folders
+  audience: user
+- v8: FolderProperties
+  status: rewrite
+  v9: library/folder-properties
+  help_id: library.folder-properties
+  audience: user
+  sources: inforouter-doclib/src/components/viewer-pane/FolderPropertiesPanel.tsx, api/folderCatalog.ts
+  note: Folder rules (v8 FolderRules) live here
+- v8: Documents
+  status: rewrite
+  v9: documents/overview
+  help_id: documents.overview
+  audience: user
+  sources: inforouter-doclib/src/components/documents-pane/rowActionMenuBehavior.ts
+- v8: CreatingDocuments
+  status: rewrite
+  v9: documents/creating
+  help_id: documents.creating
+  audience: user
+  sources: inforouter-doclib/src/pages/EditorPage.tsx, library/NewFromTemplate.tsx
+  note: 'New: Markdown document, HTML document, From template'
+- v8: UploadingDocuments
+  status: rewrite
+  v9: documents/uploading
+  help_id: documents.uploading
+  audience: user
+  sources: inforouter-doclib/src/components/ui/drop-upload-modal.tsx, folder-upload-modal.tsx, upload-batch-modal.tsx, documents-pane/dropUpload.ts,
+    pasteUpload.ts
+  note: Drag and drop, folder upload, paste, large-batch limits
+- v8: UsingZipUpload
+  status: merge
+  v9: documents/uploading
+  help_id: documents.uploading
+  audience: user
+  sources: inforouter-doclib/src/components/ui/zip-drop-choice-modal.tsx
+- v8: ViewDocument
+  status: rewrite
+  v9: documents/viewing
+  help_id: documents.viewing
+  audience: user
+  sources: inforouter-doclib/src/components/document-viewer/, viewer-pane/DocumentViewerContent.tsx
+- v8: EditingDocuments
+  status: rewrite
+  v9: documents/editing
+  help_id: documents.editing
+  audience: user
+  sources: inforouter-doclib/src/components/editor/, pages/EditorPage.tsx, utils/officeEdit.ts
+  note: Built-in editor plus Office editing
+- v8: CheckOut
+  status: rewrite
+  v9: documents/check-out-and-check-in
+  help_id: documents.check-out-and-check-in
+  audience: user
+  sources: inforouter-doclib/src/components/ui/checkout-modal.tsx
+  note: Includes Undo checkout
+- v8: CheckIn
+  status: merge
+  v9: documents/check-out-and-check-in
+  help_id: documents.check-out-and-check-in
+  audience: user
+  sources: inforouter-doclib/src/components/ui/check-in-upload-modal.tsx
+- v8: DocumentVersions
+  status: rewrite
+  v9: documents/versions
+  help_id: documents.versions
+  audience: user
+  sources: inforouter-doclib/src/components/ui/version-detail-modal.tsx, edit-version-comment-modal.tsx, prune-versions-modal.tsx,
+    library/PruneFolderVersionsModal.tsx
+  note: Add prune versions
+- v8: CopyingDocuments
+  status: rewrite
+  v9: documents/copy-and-move
+  help_id: documents.copy-and-move
+  audience: user
+  sources: inforouter-doclib/src/components/ui/item-picker-modal.tsx
+  note: Copy to…, Move to…
+- v8: MovingDocuments
+  status: merge
+  v9: documents/copy-and-move
+  help_id: documents.copy-and-move
+  audience: user
+- v8: DeletingDocuments
+  status: rewrite
+  v9: documents/deleting
+  help_id: documents.deleting
+  audience: user
+  sources: inforouter-doclib/src/pages/LibraryPage.tsx
+- v8: DocumentComments
+  status: rewrite
+  v9: documents/comments
+  help_id: documents.comments
+  audience: user
+  sources: inforouter-doclib/src/components/ui/comment-modal.tsx, properties-sections.tsx
+- v8: DocumentShortcuts
+  status: rewrite
+  v9: documents/shortcuts-and-urls
+  help_id: documents.shortcuts-and-urls
+  audience: user
+  sources: inforouter-doclib/src/components/library/CreateShortcutModal.tsx
+- v8: URLs
+  status: merge
+  v9: documents/shortcuts-and-urls
+  help_id: documents.shortcuts-and-urls
+  audience: user
+  sources: inforouter-doclib/src/components/library/CreateUrlModal.tsx, ui/document-urls-modal.tsx
+- v8: Publishing
+  status: rewrite
+  v9: documents/publishing
+  help_id: documents.publishing
+  audience: user
+  sources: inforouter-doclib/src/components/library/SetPublishingRulesModal.tsx
+  note: Unpublished status pill
+- v8: TransferOwnership
+  status: rewrite
+  v9: documents/changing-owner
+  help_id: documents.changing-owner
+  audience: user
+  sources: inforouter-doclib/src/components/ui/change-owner-modal.tsx
+- v8: DocumentProperties
+  status: rewrite
+  v9: metadata/properties-panel
+  help_id: metadata.properties-panel
+  audience: user
+  sources: inforouter-doclib/src/components/viewer-pane/PropertiesPanel.tsx
+- v8: CustomPropertyIntro
+  status: rewrite
+  v9: metadata/property-sets
+  help_id: metadata.property-sets
+  audience: user
+  sources: inforouter-doclib/src/components/properties/, viewer-pane/CustomPropertySetSection.tsx
+- v8: ApplyingCustomPropertySets
+  status: merge
+  v9: metadata/property-sets
+  help_id: metadata.property-sets
+  audience: user
+  sources: inforouter-doclib/src/components/documents-pane/PropertySetsBlock.tsx
+- v8: CustomPropertySets
+  status: concept
+  v9: metadata/property-set-examples
+  help_id: metadata.property-set-examples
+  audience: user
+- v8: HowtoCreateCustomPropertySets
+  status: control-panel
+  v9: admin/property-sets
+  help_id: admin.property-sets
+  audience: administrator
+  note: Confirm defining sets is Control Panel only
+- v8: EditingCustomPropertySets
+  status: merge
+  v9: admin/property-sets
+  help_id: admin.property-sets
+  audience: administrator
+- v8: CreatingDocumentTypes
+  status: control-panel
+  v9: admin/document-types
+  help_id: admin.document-types
+  audience: administrator
+  note: 'Applying a type is in the Document Library: see metadata/document-types-and-tags'
+- v8: DefiningTags
+  status: control-panel
+  v9: admin/tags
+  help_id: admin.tags
+  audience: administrator
+  note: 'Applying tags is in the Document Library: see metadata/document-types-and-tags'
+- v8: SearchIntro
+  status: rewrite
+  v9: search/overview
+  help_id: search.overview
+  audience: user
+  sources: inforouter-doclib/src/components/library-search/
+- v8: BasicSearch
+  status: rewrite
+  v9: search/quick-search
+  help_id: search.quick-search
+  audience: user
+  sources: inforouter-doclib/src/components/library-search/
+- v8: AdvancedSearch
+  status: rewrite
+  v9: search/advanced-search
+  help_id: search.advanced-search
+  audience: user
+  sources: inforouter-doclib/src/components/advanced-search/
+  note: Range operators, date presets, property set fields
+- v8: SearchOperators
+  status: confirm
+  v9: search/search-operators
+  help_id: search.search-operators
+  audience: user
+  note: No query-syntax code in the Document Library; syntax is the server's. Check with Utku what V9 supports
+- v8: IgnoredKeywords
+  status: confirm
+  v9: admin/ignored-keywords
+  help_id: admin.ignored-keywords
+  audience: administrator
+  note: No stop-word handling found in the Document Library; Control Panel or gone?
+- v8: CreatingSavedSearches
+  status: rewrite
+  v9: search/saved-searches
+  help_id: search.saved-searches
+  audience: user
+  sources: inforouter-doclib/src/components/advanced-search/CreateSavedSearchModal.tsx, SavedSearchesScreen.tsx
+  note: Shared vs Yours; search screens
+- v8: Categories
+  status: merge
+  v9: search/saved-searches
+  help_id: search.saved-searches
+  audience: user
+  note: v8 'Categories' were saved searches
+- v8: CreatingCategories
+  status: merge
+  v9: search/saved-searches
+  help_id: search.saved-searches
+  audience: user
+- v8: EditingCategories
+  status: merge
+  v9: search/saved-searches
+  help_id: search.saved-searches
+  audience: user
+- v8: DeletingCategories
+  status: merge
+  v9: search/saved-searches
+  help_id: search.saved-searches
+  audience: user
+- v8: CategoryAdministrators
+  status: confirm
+  v9: admin/users-and-roles
+  help_id: admin.users-and-roles
+  audience: administrator
+  note: Does the role still exist in V9?
+- v8: PersonalDashboard
+  status: rewrite
+  v9: my-work/home
+  help_id: my-work.home
+  audience: user
+  sources: inforouter-doclib/src/pages/HomePage.tsx, pages/home/
+  note: Highlights, My work, At a glance, Common actions cards
+- v8: MyDocuments
+  status: rewrite
+  v9: my-work/my-documents
+  help_id: my-work.my-documents
+  audience: user
+  sources: inforouter-doclib/src/pages/UserViewPage.tsx
+- v8: MyCheckedOutDocuments
+  status: rewrite
+  v9: my-work/checked-out
+  help_id: my-work.checked-out
+  audience: user
+  sources: inforouter-doclib/src/pages/UserViewPage.tsx
+- v8: MyFavorites
+  status: rewrite
+  v9: my-work/favorites
+  help_id: my-work.favorites
+  audience: user
+  sources: inforouter-doclib/src/pages/UserViewPage.tsx, pages/userViewFavorites.ts
+- v8: MySubscriptions
+  status: rewrite
+  v9: my-work/subscriptions
+  help_id: my-work.subscriptions
+  audience: user
+  sources: inforouter-doclib/src/pages/UserViewPage.tsx
+- v8: MyRecycleBin
+  status: rewrite
+  v9: my-work/recycle-bin
+  help_id: my-work.recycle-bin
+  audience: user
+  sources: inforouter-doclib/src/pages/UserViewPage.tsx, pages/recycleBinColumns.tsx
+- v8: RecentDocuments
+  status: rewrite
+  v9: my-work/recent
+  help_id: my-work.recent
+  audience: user
+  sources: inforouter-doclib/src/components/library-rail/
+- v8: UserProfile
+  status: rewrite
+  v9: my-work/profile-and-settings
+  help_id: my-work.profile-and-settings
+  audience: user
+  sources: inforouter-doclib/src/components/ProfileDialog.tsx, SettingsDialog.tsx
+- v8: TasksIntro
+  status: rewrite
+  v9: tasks/overview
+  help_id: tasks.overview
+  audience: user
+  sources: inforouter-doclib/src/pages/TasksPage.tsx, components/tasks/
+- v8: MyTasks
+  status: merge
+  v9: tasks/overview
+  help_id: tasks.overview
+  audience: user
+- v8: HowtoCreateTasks
+  status: rewrite
+  v9: tasks/creating
+  help_id: tasks.creating
+  audience: user
+  sources: inforouter-doclib/src/pages/CreateTaskPageV2.tsx, createTaskShared.ts
+- v8: HowtoCompleteTasks
+  status: rewrite
+  v9: tasks/completing
+  help_id: tasks.completing
+  audience: user
+  sources: inforouter-doclib/src/components/viewer-pane/TaskPanel.tsx
+- v8: TaskRedirection
+  status: rewrite
+  v9: tasks/reassigning
+  help_id: tasks.reassigning
+  audience: user
+  sources: inforouter-doclib/src/components/tasks/TasksView.tsx
+  note: Reassign task(s), change due date, priority
+- v8: WorkflowsIntro
+  status: rewrite
+  v9: workflows/overview
+  help_id: workflows.overview
+  audience: user
+  sources: inforouter-doclib/src/components/ui/workflow-modal.tsx, workflow-details-modal.tsx, workflow-defs-modal.tsx, api/documentWorkflows.ts
+- v8: Reviewers
+  status: merge
+  v9: workflows/overview
+  help_id: workflows.overview
+  audience: user
+- v8: AuthorReviews
+  status: rewrite
+  v9: workflows/sending-to-workflow
+  help_id: workflows.sending-to-workflow
+  audience: user
+  sources: inforouter-doclib/src/components/ui/workflow-modal.tsx, stop-workflow-button.tsx
+- v8: HowtoCreateWorkflowDefinitions
+  status: control-panel
+  v9: admin/workflow-definitions
+  help_id: admin.workflow-definitions
+  audience: administrator
+  note: Confirm definitions are built in the Control Panel
+- v8: Workflow-Reports
+  status: confirm
+  v9: workflows/reports
+  help_id: workflows.reports
+  audience: user
+  note: One reference in the Document Library; report may be Control Panel or gone
+- v8: Notifications
+  status: rewrite
+  v9: notifications/overview
+  help_id: notifications.overview
+  audience: user
+  note: Mostly server e-mail behaviour; confirm with Utku
+- v8: SubscriptionNotifications
+  status: merge
+  v9: notifications/overview
+  help_id: notifications.overview
+  audience: user
+- v8: TaskNotifications
+  status: merge
+  v9: notifications/overview
+  help_id: notifications.overview
+  audience: user
+- v8: CommentNotifications
+  status: merge
+  v9: notifications/overview
+  help_id: notifications.overview
+  audience: user
+- v8: Subscriptions
+  status: rewrite
+  v9: notifications/subscriptions
+  help_id: notifications.subscriptions
+  audience: user
+  sources: inforouter-doclib/src/components/library/SubscribeModal.tsx, viewer-pane/GroupSubscribers.tsx
+  note: Group subscriptions are new
+- v8: Subscribing
+  status: merge
+  v9: notifications/subscriptions
+  help_id: notifications.subscriptions
+  audience: user
+- v8: Unsubscribing
+  status: merge
+  v9: notifications/subscriptions
+  help_id: notifications.subscriptions
+  audience: user
+- v8: Security
+  status: rewrite
+  v9: security/overview
+  help_id: security.overview
+  audience: user
+  sources: inforouter-doclib/src/components/viewer-pane/AccessListPanel.tsx, SecurityCard.tsx
+- v8: DocumentSecurity
+  status: rewrite
+  v9: security/access-lists
+  help_id: security.access-lists
+  audience: user
+  sources: inforouter-doclib/src/components/viewer-pane/AccessListPanel.tsx, SecurityChangeLogModal.tsx, api/accessList.ts
+- v8: FolderSecurity
+  status: merge
+  v9: security/access-lists
+  help_id: security.access-lists
+  audience: user
+  sources: inforouter-doclib/src/api/folderAccessListCatalog.ts
+- v8: Inheritance
+  status: concept
+  v9: security/inheritance
+  help_id: security.inheritance
+  audience: user
+  sources: inforouter-doclib/src/components/viewer-pane/SecurityBelowModal.tsx
+- v8: SecurityScenarios
+  status: concept
+  v9: security/scenarios
+  help_id: security.scenarios
+  audience: user
+- v8: Authentication
+  status: control-panel
+  v9: admin/authentication
+  help_id: admin.authentication
+  audience: administrator
+- v8: LoginLog
+  status: merge
+  v9: admin/audit-logs
+  help_id: admin.audit-logs
+  audience: administrator
+- v8: Retention
+  status: rewrite
+  v9: records/overview
+  help_id: records.overview
+  audience: records-manager
+- v8: DocumentRetention
+  status: rewrite
+  v9: records/retention
+  help_id: records.retention
+  audience: records-manager
+  sources: inforouter-doclib/src/components/library/SetRetentionDispositionModal.tsx, ui/rand-d-schedule-modal.tsx
+- v8: FolderRetention
+  status: merge
+  v9: records/retention
+  help_id: records.retention
+  audience: records-manager
+- v8: Disposition
+  status: rewrite
+  v9: records/disposition
+  help_id: records.disposition
+  audience: records-manager
+  sources: inforouter-doclib/src/components/library/DisposeModal.tsx
+- v8: RDSchedules
+  status: merge
+  v9: records/retention
+  help_id: records.retention
+  audience: records-manager
+  note: Picking a schedule is in the Document Library; defining schedules is admin/retention-schedules (Control Panel)
+- v8: PeriodicReviews
+  status: rewrite
+  v9: records/periodic-review
+  help_id: records.periodic-review
+  audience: records-manager
+  sources: inforouter-doclib/src/components/library/SetISOReviewModal.tsx
+  note: ISO / periodic review and SOX review logs
+- v8: ArchiveIntro
+  status: rewrite
+  v9: records/archive-libraries
+  help_id: records.archive-libraries
+  audience: records-manager
+  note: V9 marks a library as an archive; check-outs crossed out there
+- v8: ArchivingDocuments
+  status: merge
+  v9: records/archive-libraries
+  help_id: records.archive-libraries
+  audience: records-manager
+- v8: ArchivingLibraries
+  status: merge
+  v9: records/archive-libraries
+  help_id: records.archive-libraries
+  audience: records-manager
+- v8: DocumentAuditing
+  status: rewrite
+  v9: records/logs-and-reports
+  help_id: records.logs-and-reports
+  audience: records-manager
+  sources: inforouter-doclib/src/components/viewer-pane/logs-reports/, ViewLogModal.tsx
+  note: '13 reports: check-ins, check-outs, deletes, security audit, ISO/SOX review, disposition…'
+- v8: Modules
+  status: rewrite
+  v9: integrations/overview
+  help_id: integrations.overview
+  audience: user
+  sources: inforouter-doclib/src/components/library/ClientAddInsModal.tsx, api/addins.ts
+- v8: WebdavIntro
+  status: merge
+  v9: integrations/editing-in-office
+  help_id: integrations.editing-in-office
+  audience: user
+- v8: WebdavSetup
+  status: merge
+  v9: integrations/editing-in-office
+  help_id: integrations.editing-in-office
+  audience: user
+- v8: UsingWebdav
+  status: rewrite
+  v9: integrations/editing-in-office
+  help_id: integrations.editing-in-office
+  audience: user
+  sources: inforouter-doclib/src/utils/officeEdit.ts, ui/document-urls-modal.tsx
+  note: V9 uses WebDAV to open documents in Office
+- v8: OfficeAddin
+  status: separate-product
+  v9: integrations/office-add-in
+  help_id: integrations.office-add-in
+  audience: user
+  note: Keep in v9 help? Decide
+- v8: HotFolders
+  status: separate-product
+  v9: integrations/hot-folders
+  help_id: integrations.hot-folders
+  audience: user
+  note: Not in any V9 app source. Still sold?
+- v8: ScanStation
+  status: separate-product
+  v9: integrations/scan-station
+  help_id: integrations.scan-station
+  audience: user
+  note: Not in any V9 app source. Still sold?
+- v8: ImportExport
+  status: separate-product
+  v9: integrations/import-export
+  help_id: integrations.import-export
+  audience: user
+  note: Not in any V9 app source. Still shipped?
+- v8: ImportExportTool
+  status: merge
+  v9: integrations/import-export
+  help_id: integrations.import-export
+  audience: user
+  note: Duplicate of ImportExport
+- v8: EmailScanner
+  status: separate-product
+  v9: integrations/email-scanner
+  help_id: integrations.email-scanner
+  audience: user
+  note: Now the separate Email Scanner product; own docs?
+- v8: FormTemplates
+  status: rewrite
+  v9: templates/overview
+  help_id: templates.overview
+  audience: user
+  sources: inforouter-doclib/src/components/library/TemplatePickerModal.tsx, lib/templateKind.ts
+  note: Form, Word and Markdown templates (read doclib's templates skill)
+- v8: FormTemplatesIntro
+  status: merge
+  v9: templates/overview
+  help_id: templates.overview
+  audience: user
+- v8: UsingFormTemplates
+  status: rewrite
+  v9: templates/filling-in-a-form
+  help_id: templates.filling-in-a-form
+  audience: user
+  sources: inforouter-doclib/src/pages/TemplateFillPage.tsx
+- v8: CreatingFormTemplates
+  status: control-panel
+  v9: admin/form-templates
+  help_id: admin.form-templates
+  audience: administrator
+  note: Form template designer is in the Control Panel
+- v8: FormTemplateFields
+  status: merge
+  v9: admin/form-templates
+  help_id: admin.form-templates
+  audience: administrator
+- v8: FormTemplateValidation
+  status: merge
+  v9: admin/form-templates
+  help_id: admin.form-templates
+  audience: administrator
+- v8: Portals
+  status: portals
+  v9: portals/overview
+  help_id: portals.overview
+  audience: portal-admin
+- v8: PortalAdministration
+  status: portals
+  v9: portals/administration
+  help_id: portals.administration
+  audience: portal-admin
+- v8: PortalAdmins
+  status: merge
+  v9: portals/administration
+  help_id: portals.administration
+  audience: portal-admin
+- v8: PortalUsers
+  status: portals
+  v9: portals/users
+  help_id: portals.users
+  audience: portal-admin
+- v8: ControlPanel
+  status: control-panel
+  v9: admin/overview
+  help_id: admin.overview
+  audience: administrator
+- v8: AdminFunctions
+  status: merge
+  v9: admin/overview
+  help_id: admin.overview
+  audience: administrator
+- v8: SystemConfiguration
+  status: control-panel
+  v9: admin/settings
+  help_id: admin.settings
+  audience: administrator
+- v8: ApplicationSettings
+  status: merge
+  v9: admin/settings
+  help_id: admin.settings
+  audience: administrator
+- v8: EmailSettings
+  status: control-panel
+  v9: admin/email-settings
+  help_id: admin.email-settings
+  audience: administrator
+- v8: MimeTypes
+  status: control-panel
+  v9: admin/mime-types
+  help_id: admin.mime-types
+  audience: administrator
+- v8: ManageRecycleBin
+  status: control-panel
+  v9: admin/recycle-bin
+  help_id: admin.recycle-bin
+  audience: administrator
+- v8: WarehouseManagement
+  status: control-panel
+  v9: admin/warehouse
+  help_id: admin.warehouse
+  audience: administrator
+- v8: AuditLogControlPanel
+  status: control-panel
+  v9: admin/audit-logs
+  help_id: admin.audit-logs
+  audience: administrator
+- v8: AuthPassPolicies
+  status: merge
+  v9: admin/authentication
+  help_id: admin.authentication
+  audience: administrator
+- v8: LDAPSynchronization
+  status: control-panel
+  v9: admin/ldap
+  help_id: admin.ldap
+  audience: administrator
+- v8: ImportingNTUsers
+  status: merge
+  v9: admin/ldap
+  help_id: admin.ldap
+  audience: administrator
+- v8: Users
+  status: control-panel
+  v9: admin/users
+  help_id: admin.users
+  audience: administrator
+- v8: AddingUsers
+  status: merge
+  v9: admin/users
+  help_id: admin.users
+  audience: administrator
+- v8: DeletingUsers
+  status: merge
+  v9: admin/users
+  help_id: admin.users
+  audience: administrator
+- v8: UserGroups
+  status: control-panel
+  v9: admin/groups
+  help_id: admin.groups
+  audience: administrator
+- v8: LocalUserGroups
+  status: confirm
+  v9: admin/groups
+  help_id: admin.groups
+  audience: administrator
+  sources: inforouter-doclib/src/lib/systemGroups.ts
+  note: Local (library) groups appear in the Document Library's access list; where are they managed?
+- v8: Administrators-User-Group
+  status: control-panel
+  v9: admin/users-and-roles
+  help_id: admin.users-and-roles
+  audience: administrator
+  note: Control Panel shows one line per admin role (roleResponsibilities.ts)
+- v8: AuditManagers
+  status: merge
+  v9: admin/users-and-roles
+  help_id: admin.users-and-roles
+  audience: administrator
+- v8: PolicyManagers
+  status: merge
+  v9: admin/users-and-roles
+  help_id: admin.users-and-roles
+  audience: administrator
+- v8: UserManagers
+  status: merge
+  v9: admin/users-and-roles
+  help_id: admin.users-and-roles
+  audience: administrator
+- v8: LibraryManagers
+  status: merge
+  v9: admin/users-and-roles
+  help_id: admin.users-and-roles
+  audience: administrator
+new_pages:
+- v8: null
+  status: new
+  v9: get-started/keyboard-shortcuts
+  help_id: get-started.keyboard-shortcuts
+  audience: user
+  sources: inforouter-doclib/src/components/KeyboardShortcutsDialog.tsx
+- v8: null
+  status: new
+  v9: get-started/sending-feedback
+  help_id: get-started.sending-feedback
+  audience: user
+  sources: inforouter-doclib/src/components/FeedbackDialog.tsx, components/feedback/
+  note: Send feedback, screen capture
+- v8: null
+  status: new
+  v9: get-started/using-a-phone
+  help_id: get-started.using-a-phone
+  audience: user
+  sources: inforouter-doclib/src/components/AppShell.tsx (phone layout), documents-pane/PhoneFileList.tsx
+  note: Phone layout
+- v8: null
+  status: new
+  v9: library/clipboard
+  help_id: library.clipboard
+  audience: user
+  sources: inforouter-doclib/src/components/clipboard/ClipboardDrawer.tsx
+  note: Add to clipboard, Paste from clipboard
+- v8: null
+  status: new
+  v9: library/review-view
+  help_id: library.review-view
+  audience: user
+  sources: inforouter-doclib/src/components/review-view/
+- v8: null
+  status: new
+  v9: documents/downloading
+  help_id: documents.downloading
+  audience: user
+  sources: inforouter-doclib/src/pages/downloadQueueActions.ts
+  note: Download, Download as zip, download queue
+- v8: null
+  status: new
+  v9: documents/e-mail-and-attachments
+  help_id: documents.e-mail-and-attachments
+  audience: user
+  sources: inforouter-doclib/src/components/ui/email-drop-choice-modal.tsx, document-viewer/SaveAttachmentsModal.tsx
+  note: Dropping .msg/.eml files, saving attachments
+- v8: null
+  status: new
+  v9: documents/respond
+  help_id: documents.respond
+  audience: user
+  sources: inforouter-doclib/src/components/library/RespondFlow.tsx, respondReply.ts
+- v8: null
+  status: new
+  v9: documents/expiration
+  help_id: documents.expiration
+  audience: user
+  sources: inforouter-doclib/src/components/library/SetExpirationModal.tsx, ui/document-expiration-modal.tsx
+- v8: null
+  status: new
+  v9: documents/completion-status
+  help_id: documents.completion-status
+  audience: user
+  sources: inforouter-doclib/src/components/library/SetCompletionModal.tsx
+- v8: null
+  status: new
+  v9: documents/ai-summary-and-text
+  help_id: documents.ai-summary-and-text
+  audience: user
+  sources: inforouter-doclib/src/components/viewer-pane/DocumentSummarySection.tsx, DocumentAbstractSection.tsx, DocumentTextSection.tsx
+  note: Summary, abstract, extracted text, Enhancing status. Licensed add-on?
+- v8: null
+  status: new
+  v9: metadata/document-types-and-tags
+  help_id: metadata.document-types-and-tags
+  audience: user
+  sources: inforouter-doclib/src/components/library/SetDocumentTypeModal.tsx, SetTagModal.tsx, viewer-pane/DocumentTypeSection.tsx,
+    DocumentTagsSection.tsx, DocumentKeywordsSection.tsx
+  note: Applying types, tags, keywords
+- v8: null
+  status: new
+  v9: records/cutoff
+  help_id: records.cutoff
+  audience: records-manager
+  sources: inforouter-doclib/src/components/library/SetCutoffModal.tsx, documents-pane/CutoffPill.tsx
+  note: Records cutoff
+- v8: null
+  status: new
+  v9: records/classification
+  help_id: records.classification
+  audience: records-manager
+  sources: inforouter-doclib/src/components/viewer-pane/ClassificationLogModal.tsx
+  note: Classification and its log
+- v8: null
+  status: new
+  v9: templates/word-and-markdown-templates
+  help_id: templates.word-and-markdown-templates
+  audience: user
+  sources: inforouter-doclib/src/components/library/WordTemplateFormModal.tsx, SaveAsWordButton.tsx
+  note: New document using a Word template, Save as Word
+- v8: null
+  status: new
+  v9: integrations/inforouter-connect
+  help_id: integrations.inforouter-connect
+  audience: user
+  sources: inforouter-doclib/src/components/ui/connect-profile-modal.tsx, connect-result-modal.tsx, viewer-pane/FolderConnectSettingsTab.tsx,
+    library/FolderConnectIndicator.tsx
+  note: Licensed add-on
