@@ -101,6 +101,8 @@ The **All library members** entry can be removed like any other. When it is gone
 
 <!-- screenshot: security-edit | Security window in edit mode for a folder: Add user, Add group, a list with Permission boxes and Remove buttons, and Apply to subfolders and documents, Cancel and Save changes in the footer -->
 
+If your administrator has infoRouter ask for your password again before this action, the **Confirm your password** window opens first. See [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
+
 ## Apply to subfolders and documents
 
 Subfolders and documents that inherit the folder's security take a new list on their own. **Apply to subfolders and documents** matters for the ones that have security of their own: saving with it ticked replaces their lists with this one.

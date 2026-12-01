@@ -72,7 +72,7 @@ If you move to another document or close the viewer with unsaved changes, infoRo
 
 ## Read the abstract
 
-Open the **Abstract** card. It shows the stored abstract, or **No abstract stored for this document.** Click **Refresh** to read it again.
+Open the **Abstract** card. It shows the stored abstract, or **No abstract stored for this document.** Click the refresh button in the card's header to read it again.
 
 The abstract cannot be edited in the Document Library.
 

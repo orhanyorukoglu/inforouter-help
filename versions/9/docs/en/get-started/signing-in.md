@@ -84,6 +84,24 @@ When nothing has happened for a while, the **Are you still there?** window appea
 
 If the countdown runs out, the sign-in screen opens with **You were signed out because your session timed out. Sign in to carry on.**
 
+## When infoRouter asks for your password again
+
+Your administrator can have infoRouter ask for your password again before some actions: deleting documents, folders or libraries, disposing of items, changing security or owners, classifying, and approving or rejecting a task. It asks when you last entered your password more than a set time ago: between one and five minutes by default, depending on the action.
+
+When it does, the **Confirm your password** window opens:
+
+1. Type your password in **Password**.
+2. Click **Confirm**. The action then goes ahead.
+
+Click **Cancel** to leave the action undone.
+
+!!! warning "A wrong password signs you out"
+    If the password is not accepted, infoRouter ends your session and the sign-in screen opens with **You were signed out because the password you confirmed was not accepted.** Sign in and repeat the action.
+
+When you act on many items at once and the time runs out part-way, the window asks once, then the remaining items carry on.
+
+If you signed in with Google or Microsoft, infoRouter has no password of yours to ask for. The **Sign in again** window opens instead: click **Sign in again**, sign in, then repeat the action.
+
 ## See also
 
 - [The Document Library](the-document-library.md)

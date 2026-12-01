@@ -62,7 +62,9 @@ The last two block only a password that is exactly the same. A password that mer
 
 ### Password re-prompt actions
 
-For extra security, infoRouter can ask users to enter their password again before certain actions. Turn on each action that should ask:
+For extra security, infoRouter can ask users to enter their password again before certain actions. Turn on each action that should ask, and set **Ask again after**: how many seconds a password the user entered still counts, from 15 to 900. Once that time has passed since the user last entered their password, the action asks for it again.
+
+infoRouter enforces these switches for every client, integrations and WebDAV included: a program that signs in once is refused these actions after the seconds have passed. Under Windows authentication users are never asked. What users see is described in [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
 
 | Action | When the password is asked for |
 |---|---|

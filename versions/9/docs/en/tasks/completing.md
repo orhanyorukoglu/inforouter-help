@@ -71,6 +71,8 @@ You do not need to start a task before completing it: **Mark complete** starts i
 
 A task that is **Completed**, **Dropped**, **Reassigned** or **Archived** is over. Its actions are no longer offered, but you can still read it.
 
+If your administrator has infoRouter ask for your password again before you approve or reject a task, the **Confirm your password** window opens first. See [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
+
 ## Attach a document to a task
 
 The task's assignee and the workflow's supervisor can attach documents while the task is active.

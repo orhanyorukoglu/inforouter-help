@@ -122,8 +122,7 @@ In the user's row, open the menu (☰) and choose **Disable**, or **Enable** for
 
 1. In the user's row, open the menu (☰) and choose **Delete**.
 2. The **Delete user?** window lists what the user still has: documents and folders owned, documents checked out, tasks assigned, workflow roles and libraries they manage. Hand these to someone else first, or they are left without an owner. **Transfer ownership first** takes you to the user's **Ownership Transfer**.
-3. Under **Confirm with your password**, type your own password.
-4. Click **Delete user**.
+3. Click **Delete user**. If **User delete** is on in the password re-prompt actions (see [Authentication](authentication.md)), infoRouter may ask for your password first.
 
 !!! warning "This can't be undone"
     A deleted user can't be brought back.
@@ -133,7 +132,7 @@ In the user's row, open the menu (☰) and choose **Disable**, or **Enable** for
 Tick the users in the list (the box in the heading ticks every user on the page). A bar appears at the foot of the screen with:
 
 - **Enable** and **Disable**.
-- **Delete**: asks for your password, like a single delete. Nothing the users own is handed over: use **Ownership Transfer** in each user's properties first.
+- **Delete**: asks for your password at most once for all of them, when the password re-prompt asks for it. Nothing the users own is handed over: use **Ownership Transfer** in each user's properties first.
 - **Add to library**: choose the **Action** (**Add to library** or **Remove from library**) and **Select library**. Administrators also choose the **Right in the library**; otherwise the new members get the right of all library members. Click **Add Users** or **Remove Users**.
 - **Add to group**: choose the **Action** (**Add to group** or **Remove from group**), the **Group type** (**Global groups** or one library's groups) and **Select group**, then click **Add Users** or **Remove Users**. Only administrators can add users to the role groups.
 

@@ -34,4 +34,14 @@ Only an administrator or a manager of the library can change these settings. Oth
 
 A folder that is set up shows **infoRouter Connect ON** at the right of its path. Point at it to see what it does, and click it to open the folder's **Connect** tab.
 
+## See every folder that uses Connect
+
+Administrators and library managers can list every folder in which Connect runs, and so what it costs:
+
+1. In a library, choose **Tools**, then **Folders using infoRouter Connect**.
+2. To see one library only, choose it in **Library**. A library manager sees only the libraries they manage.
+3. Click a folder to open it on its **Connect** tab.
+
+Subfolders that follow the settings of a folder above them are listed too, since each can be changed on its own. A folder that was deleted with its settings still in place is shown as **A deleted folder, in the recycle bin**. The list shows 50 folders at a time: use **Previous** and **Next** to page through it.
+
 <!-- screenshot: connect-enhance-window | The infoRouter Connect window for one document, with Summary and Keywords selected -->

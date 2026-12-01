@@ -47,6 +47,8 @@ infoRouter confirms with **Classification updated.**
 
 Finish or cancel any other edit in the properties pane before you start this one.
 
+If your administrator has infoRouter ask for your password again before this action, the **Confirm your password** window opens first. See [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
+
 ## View the classification log
 
 Click **View classification log** under the classification card. The **Classification log** window lists every change for that document or folder, newest first. The most recent change is marked **Latest**.

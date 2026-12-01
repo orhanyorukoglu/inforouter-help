@@ -30,6 +30,8 @@ The button shows the progress as it works, for example **Disposing… 3/10**. Wh
 !!! warning "Disposal cannot be undone"
     Disposed items are purged, not moved to the Recycle Bin.
 
+If your administrator has infoRouter ask for your password again before this action, the **Confirm your password** window opens first. See [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
+
 ## Items that are not on a schedule
 
 infoRouter checks the selection before anything is disposed. Items that are not on a retention and disposition schedule are left out:

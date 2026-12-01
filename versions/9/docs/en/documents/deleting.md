@@ -15,6 +15,8 @@ Deleting a document moves it to the recycle bin. It is not removed for good: you
 
 infoRouter confirms with **Item deleted.**
 
+If your administrator has infoRouter ask for your password again before this action, the **Confirm your password** window opens first. See [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
+
 ## Delete several documents at once
 
 1. Select the documents with their checkboxes. You can select folders in the same go.

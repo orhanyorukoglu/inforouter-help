@@ -69,6 +69,8 @@ The note tells you what saving will reach before you save:
 
 Afterwards, everything under the folder follows its security again.
 
+If your administrator has infoRouter ask for your password again before this action, the **Confirm your password** window opens first. See [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
+
 ## See also
 
 - [Access lists](access-lists.md)

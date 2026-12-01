@@ -22,6 +22,8 @@ You can change the owner of one item from its properties, or of several at once 
 
 The owner changes as soon as you click **Change owner**. It does not wait for **Save** on the card.
 
+If your administrator has infoRouter ask for your password again before this action, the **Confirm your password** window opens first. See [When infoRouter asks for your password again](../get-started/signing-in.md#when-inforouter-asks-for-your-password-again).
+
 ## Change the owner of one folder
 
 1. Open the folder's properties.

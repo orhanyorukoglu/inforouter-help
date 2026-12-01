@@ -22,7 +22,7 @@ The **User properties** window opens. It is named for you and shows your usernam
 - **Library memberships**
 - **User groups**
 
-Click **Refresh** at the top to read your profile from the server again, for example after an administrator has changed it.
+Click the refresh button at the top, beside the help and close buttons, to read your profile from the server again, for example after an administrator has changed it.
 
 <!-- screenshot: profile-dialog | The User properties window on the Profile section, not in edit mode, with the section list on the left and Preferences visible -->
 
@@ -36,6 +36,7 @@ The **Profile** section shows:
 | **User ID** | Your account's number in infoRouter. |
 | **First name**, **Last name** | Your name as others see it. |
 | **Email** | Your e-mail address. A password reset is sent here. |
+| **Mobile number** | Your mobile phone number, or **—** if none is set. |
 | **Library** | The library your account belongs to, or **Global user** if it belongs to none. |
 | **Authentication** | Who checks your password: **infoRouter**, or the directory your organization signs you in with. |
 | **Account status** | **Active** or **Disabled**. |
@@ -43,11 +44,13 @@ The **Profile** section shows:
 | **Last sign-in** | When you last signed in. |
 | **Last password change** | When your password was last changed. |
 
-## Change your name, e-mail address or preferences
+## Change your name, e-mail address, mobile number or preferences
 
 1. In the **Profile** section, click **Edit**.
-2. Change **First name**, **Last name**, **Email** or any of the preferences below.
+2. Change **First name**, **Last name**, **Email**, **Mobile number** or any of the preferences below.
 3. Click **Save**.
+
+Enter the mobile number in international form: **+**, the country code and the number, for example +15551234567. Spaces are left out. Clear the field to remove the number.
 
 If you change your e-mail address and your account uses an infoRouter password, a **Current password** field appears. Enter your password: a new e-mail address is where a password reset is sent, so infoRouter asks for it. **Save** stays unavailable until you do.
 
