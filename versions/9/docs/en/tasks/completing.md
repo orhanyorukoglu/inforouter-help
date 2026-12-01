@@ -32,7 +32,7 @@ The task opens in the side pane. At the top are the document's name, the task's 
 
 The pane is made of cards:
 
-- **Details**: the task's **Status**, **Approval** and **Priority**; its **Start date**, **Due date** and **Finish date**; who it is **Assigned to**, who it was **Assigned by**, and the **Supervisor**; and what it belongs to: the **Task** and **Workflow** names, or **Assigned task** for one assigned directly, plus the **Library**. A workflow task waiting for the step before it shows the status **Upcoming**. Click the workflow name to see the whole workflow. Click the priority to change it, if the task allows.
+- **Details**: the task's **Status**, **Approval** and **Priority**; its **Start date**, **Due date** and **Finish date**; who it is **Assigned to**, who it was **Assigned by**, and the **Supervisor**; the **Document type**, **Supervisor notified** (for example **24 hours before it is due**), **Related task** (**Created from task #12** when the task was made from another), and what it belongs to: the **Task** and **Workflow** names, or **Assigned task** for one assigned directly, plus the **Library**. A workflow task waiting for the step before it shows the status **Upcoming**. Click the workflow name to see the whole workflow. Click the priority to change it, if the task allows.
 - **Comments**: the task comment, once one has been written.
 - **Requirements**: what you must do before the task can be completed.
 - **Permissions**: what the task adds to your own rights on the document while it is open (**Document access**), and what it lets you change (**The assignee may**), for example **Change the due date** or **Edit the document**.
@@ -64,7 +64,7 @@ To ask infoRouter again which requirements are still open, click **Recheck** at 
 ## Complete the task
 
 1. Click **Mark complete**.
-2. infoRouter checks the requirements first. If any is still open, a notice says what is missing (or **Complete all pending requirements before completing this task.**) and the task stays open.
+2. infoRouter checks the requirements first. If any is still open, a notice says what is missing (or **Complete all pending requirements before completing this task.**) and the task stays open. If the check fails for another reason, the server's message is shown as an error instead.
 3. When everything is met, the task is completed and you see **Task completed successfully**. Your task comment, if you wrote one, is recorded with the completion.
 
 You do not need to start a task before completing it: **Mark complete** starts it for you if it has not been started.

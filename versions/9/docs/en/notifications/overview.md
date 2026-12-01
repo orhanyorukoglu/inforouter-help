@@ -38,7 +38,7 @@ See [Profile and settings](../my-work/profile-and-settings.md) for the rest of t
 
 ## Subscriptions
 
-Subscribing to a document or folder puts you on its list of subscribers. Each subscriber chooses which events send them an e-mail: **Read**, **Change**, **Update**, **Check out**, **Check in**, **Approve**, **Reject**, **Comment**, **Move** and **Delete**. A folder adds **New documents**, and **Include sub-folders** to cover the folders below it.
+Subscribing to a document or folder puts you on its list of subscribers. Each subscriber chooses which events send them an e-mail: **Read**, **Change**, **Update**, **Check out**, **Check in**, **Approve**, **Reject**, **Comment**, **Move** and **Delete**. A folder adds **New documents**. When you subscribe to a folder you can also cover the folders below it.
 
 To be told about new comments on a document, keep **Comment** switched on in your subscription. See [Comments](../documents/comments.md) for adding them.
 

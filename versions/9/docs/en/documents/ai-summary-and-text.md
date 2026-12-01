@@ -31,6 +31,8 @@ A card whose content infoRouter Connect produced shows a sparkle beside its titl
 
 Under a summary or abstract, a line such as **Applied by infoRouter Connect · Sep 25, 2026, 01:44 AM** says who set the text and when. If a person wrote it, their name is shown instead.
 
+Under a summary, the line also says which version it was made from, for example **Summary of version 2.1.4**. When the document has a newer version, it adds **A newer version exists** with that version's number.
+
 ## Generate a summary with infoRouter Connect
 
 1. In the list, open the document's row menu.

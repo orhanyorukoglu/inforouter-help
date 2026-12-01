@@ -46,7 +46,7 @@ The **General** tab is a column of cards. Only the **General** card is open when
 | **Description** | A description of the document. |
 | **Enhanced by Connect** | Which properties infoRouter Connect filled in, or **—**. See [infoRouter Connect](../integrations/inforouter-connect.md). |
 | **Extracted data** | **Awaiting review** while values infoRouter Connect extracted have not been checked, **Reviewed** once they have, otherwise **—**. |
-| **Owner** | The document's owner. |
+| **Owner** | The document's owner. When the server has them, the owner's e-mail address (a link that starts a message) and mobile number follow. **Disabled** marks an owner whose account is disabled. |
 | **Registered by** | Who added the document to infoRouter. |
 | **Document ID** | The document's number in infoRouter. |
 | **Template ID** | The template the document was made from, or **—**. |
@@ -138,6 +138,8 @@ See [Cutoff](../records/cutoff.md).
 ## Associations
 
 The **Associations** tab lists the folders and documents linked to this document. Click **Add association** to link another one. To remove a link, remove it from the list and confirm with **Remove**. Removing an association cannot be undone.
+
+Each link shows its type as your installation names it. A link that points at this document from another one shows the other side of the relationship. Under a linked document's name, a line gives its file type, **Owner** and, when someone has it, **Checked out by**.
 
 ## E-mail messages
 

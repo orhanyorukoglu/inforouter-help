@@ -57,6 +57,8 @@ If a document with the same name is already in the folder, **This name is alread
 - **Upload as a new version**: checks the document out, if needed, and continues on the check-in screen, where you set the version number and a comment. Not available while someone else has it checked out.
 - **Keep both**: uploads yours as a new document with a numbered name, such as `Report (2).docx`.
 
+When your file is exactly the same as the current version, the window says so: **This is the same file as the current version in infoRouter: the checksums match. A new version would change nothing.**
+
 When more files follow, **Skip** leaves this one out and goes on with the rest.
 
 ## Limits

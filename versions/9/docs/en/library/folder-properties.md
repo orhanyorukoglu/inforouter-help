@@ -31,7 +31,7 @@ The **General** tab holds several cards. Only **General** is open at first; clic
 | **Description** | What the folder is for, or **—**. |
 | **Folder ID** | The folder's number in infoRouter. |
 | **Creation date** | When the folder was created. |
-| **Owner** | Who owns the folder. |
+| **Owner** | Who owns the folder. When the server has them, the owner's e-mail address (a link) and mobile number follow, and **Disabled** marks an owner whose account is disabled. |
 
 To change the name or description:
 
@@ -148,7 +148,9 @@ Counts for the folder: **Subfolders**, **Total documents**, **Checked out**, **T
 Who is notified when something happens in the folder.
 
 - Click **Subscribe me** to subscribe yourself, or **Unsubscribe** to stop.
-- Once subscribed, click the events in your own row to turn them on or off: **Read**, **Change**, **Update**, **Check out**, **Check in**, **Approve**, **Reject**, **Comment**, **Move** and **Delete**. Turn on **New documents** to hear about documents added to the folder, and **Include sub-folders** for the folders below it.
+- Once subscribed, click the events in your own row to turn them on or off: **Read**, **Change**, **Update**, **Check out**, **Check in**, **Approve**, **Reject**, **Comment**, **Move** and **Delete**. Turn on **New documents** to hear about documents added to the folder.
+- Before you subscribe, you can tick **Subscribe me to the sub-folders too** to cover the folders that exist now. Later folders are not covered. The choice is made when you subscribe and is not shown on your row afterwards.
+- Each subscriber's row shows how their notification e-mail arrives, for example the e-mail format, the language and whether the document is attached. A subscriber whose account is disabled is marked **Disabled account**, because no notifications are sent to it.
 - Other subscribers' rows show only the events they chose.
 - Groups can subscribe too: click **Add group** and pick one (**Also subscribe the sub-folders inside** covers the folders below). To remove a group, confirm **Unsubscribe group**; **Also unsubscribe it from the sub-folders and documents inside** removes it there as well.
 

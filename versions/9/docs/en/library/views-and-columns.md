@@ -32,7 +32,7 @@ A folder shows these columns:
 | **Created** | When the item was created. |
 | **Modified** | When the item was last changed. |
 | **Owner** | Who owns the item. |
-| **Status** | What is going on with a document, for example **Checked out**, **Unpublished**, **Needs review**, **Enhancing** or the stage of its workflow. When not all fit, the rest are counted as **+N**. |
+| **Status** | What is going on with a document, for example **Checked out**, **Unpublished**, **Needs review**, **Enhancing** or the stage of its workflow. A classified document shows its marking here too, for example **Classified:** followed by the level on hover. In search results it also says where the match was found (see [Search overview](../search/overview.md)). When not all fit, the rest are counted as **+N**. |
 
 Search results and your own lists (for example your checked-out documents or your recycle bin) also have a **Path** column: the folder each item is in. In the recycle bin it is called **Original path**. After an advanced search by a custom property set, each field of that set gets a column too.
 

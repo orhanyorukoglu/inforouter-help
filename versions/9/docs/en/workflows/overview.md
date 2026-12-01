@@ -44,7 +44,7 @@ The step that is under way is highlighted, and turns red if one of its tasks is 
 
 The **Workflow status** card on the document's **General** tab shows the **Approval status**, the **Current workflow**, the **Current step number** and the **Current step name**. Below them are three buttons, available while a workflow is running:
 
-- **Workflow details** opens a window with the running workflow: **Workflow**, **Status**, **Started**, **Due**, **Submitted by**, **Supervisors**, **Supervisor groups** and **On completion**, followed by the **Open tasks** of the current step. If no workflow is running, it says **No workflow is running on this document.**
+- **Workflow details** opens a window with the running workflow: **Workflow**, **Status**, **Started**, **Due**, **Submitted by**, **Supervisors**, **Supervisor groups** and **On completion**, a **Steps** list and the **Open tasks** of the current step. Each step line gives its number and name, its status, and when it started, is due and finished, where those dates are set. A step that moves the document to another folder when it starts says so. If no workflow is running, it says **No workflow is running on this document.**
 - **Stop workflow** stops the workflow. Whether you may stop it is checked when you click.
 - **Remove workflow** removes the current workflow from the document, after you confirm with **Remove workflow**. This cannot be undone.
 

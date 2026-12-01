@@ -28,6 +28,9 @@ To leave the page, click **Back** at the top left.
 | **Original path** | The folder the item was deleted from. **Restore** puts it back there. |
 | **Date deleted** | The date and time it was deleted. |
 | **Deleted by** | Who deleted it. This column appears only when someone other than you deleted an item in your bin. |
+| **Status** | Appears when an item has moved to the system recycle bin. That item is marked in a tinted pill, because an administrator may have to restore it. |
+
+A sentence above the list says how long items are kept: how many months they stay in your recycle bin before they move to the system recycle bin, and how many months the system recycle bin keeps them before deleting them for good. It follows your installation's settings.
 
 Items in the recycle bin are no longer live documents, so you cannot preview them or expand their rows.
 

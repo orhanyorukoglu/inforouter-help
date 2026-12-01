@@ -25,7 +25,7 @@ Each version shows:
 | **Author** | Who checked in this version. |
 | **Publish date** | When it was published, or **—**. |
 | **Size** | The file size of this version. |
-| **Checksum** | A fingerprint of the file, to check that a copy is identical. |
+| **Checksum** | A fingerprint of the file, to check that a copy is identical. When none could be made for a version, the reason is shown in its place. |
 
 ## Open a version's details
 

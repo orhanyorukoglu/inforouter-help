@@ -60,6 +60,8 @@ Each entry shows:
 - **Downgrade on** and **Declassify on**, before and after. These rows appear only when one of the two dates was set.
 - **Reason** and **Agency**, when they were entered.
 
+On a folder, the log also lists changes to the folders and documents below it. Those entries start with the object's name, **Folder** or **Document**, and its path.
+
 If the marking has never changed, the window says **No classification changes recorded for this document** (or folder).
 
 The same log is also available as the **Classification log** report on the **Logs & reports** tab of the properties pane, for both documents and folders. See [Logs and reports](logs-and-reports.md).

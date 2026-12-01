@@ -68,6 +68,8 @@ Open the document's properties and go to the **Retention** tab. The **Retention 
 
 A field is left out when the schedule has no value for it.
 
+When the document has been on more than one schedule, or a schedule was taken off, a **Schedule history** list appears. Newest first, each line reads **Applied** and the schedule's name, or **Schedule removed**, then **by** the person who did it and when.
+
 To change the schedule:
 
 1. Click **Change…** beside **Schedule**.
@@ -78,7 +80,7 @@ To take the document off its schedule, click **Remove retention** and confirm wi
 
 ## See and change a folder's schedule
 
-Open the folder's properties and go to the **Retention** tab. The **Retention & disposition** card shows the **Schedule**, **Retain until** and **Disposition date**.
+Open the folder's properties and go to the **Retention** tab. The **Retention & disposition** card shows the **Schedule**, **Retain until** and **Disposition date**, followed by the rest of the schedule's details, the same ones a document shows.
 
 1. Click **Set schedule…** (or **Change…** if the folder has one) and pick a schedule.
 2. In the **Apply retention schedule** window, **This folder** is always included. Turn on **Include subfolders** and **Include documents** to put the folder's contents on the schedule too.

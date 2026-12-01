@@ -17,10 +17,11 @@ Documents and folders both have these events:
 
 **Read**, **Change**, **Update**, **Check out**, **Check in**, **Approve**, **Reject**, **Comment**, **Move**, **Delete**
 
-A folder subscription has two more settings:
+A folder subscription has one more setting:
 
 - **New documents**: be notified when a document is added to the folder.
-- **Include sub-folders**: the subscription also covers the folder's sub-folders.
+
+Whether a folder subscription also covers the sub-folders is chosen when you subscribe from the **Subscribers** tab (see below).
 
 A new subscription starts with every event switched on, including **New documents** for a folder.
 
@@ -39,7 +40,7 @@ infoRouter tells you how many items you were subscribed to. If some could not be
 
 You can also subscribe from these places:
 
-- **The Subscribers tab.** Open the document's or folder's properties, go to **Subscribers** and click **Subscribe me**.
+- **The Subscribers tab.** Open the document's or folder's properties, go to **Subscribers** and click **Subscribe me**. On a folder, tick **Subscribe me to the sub-folders too** first to cover the sub-folders that exist now.
 - **An empty folder.** If a folder is empty and you can't add to it, the list offers **Subscribe**, so you hear when something is added. Once you are subscribed it says so instead.
 - **The clipboard.** Click **Subscribe** to subscribe to the items on it.
 
@@ -48,13 +49,13 @@ You can also subscribe from these places:
 1. Open the document's or folder's properties and go to the **Subscribers** tab.
 2. Find your own name in the list. Its events are shown as small buttons; the ones that are on are highlighted.
 3. Click an event to switch it on or off. The change is saved at once.
-4. For a folder, tick or clear **New documents** and **Include sub-folders** under your events.
+4. For a folder, tick or clear **New documents** under your events.
 
-You can only change your own events. For other subscribers, the tab shows the events they have switched on, and for a folder whether they get **New documents** and whether their subscription **Includes sub-folders**.
+You can only change your own events. For other subscribers, the tab shows the events they have switched on, and for a folder whether they get **New documents**. Each row also shows how their e-mail arrives (format, language, document attached), and **Disabled account** marks a subscriber whose account is disabled.
 
 The **Subscribers** tab is not shown to guests.
 
-<!-- screenshot: subscribers-tab | Subscribers tab of a folder, with your own row (event buttons, New documents, Include sub-folders) and one group row -->
+<!-- screenshot: subscribers-tab | Subscribers tab of a folder, with your own row (event buttons, New documents) and one group row -->
 
 ## Unsubscribe
 

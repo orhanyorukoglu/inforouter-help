@@ -51,7 +51,7 @@ Each field looks the way your administrator set it up:
 | Radio buttons | Choose one. **Not set** is offered when the field is not required. |
 | Lookup | Type in **Filter…** to narrow a long list, then choose a value. If nothing matches, the field says **Nothing matches the filter.** |
 
-If a lookup's list has not been set up yet, the field is a text box and says **Its list of values has not been set up, so it is typed in.** If the list can't be read, the field is also a text box, with **Its list of values could not be read:** and the server's reason.
+If a lookup's list has not been set up yet, the field is a text box and says **Its list of values has not been set up, so it is typed in.** If the list can't be read, the field is also a text box. It gives the reason, followed by **It is typed in.**
 
 When you edit a set, a value that is no longer in the field's list stays as one of the choices, so you don't lose it by accident.
 

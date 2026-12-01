@@ -40,7 +40,7 @@ The **Profile** section shows:
 | **Library** | The library your account belongs to, or **Global user** if it belongs to none. |
 | **Authentication** | Who checks your password: **infoRouter**, or the directory your organization signs you in with. |
 | **Account status** | **Active** or **Disabled**. |
-| **User type** | **Author** or **Read-only user**. |
+| **User type** | **Author**, **Read-only user** or **Not specified**, as set on your account. |
 | **Last sign-in** | When you last signed in. |
 | **Last password change** | When your password was last changed. |
 
@@ -81,7 +81,7 @@ To change them, click **Edit**, as above.
 3. Enter the **New Password**, and again in **Confirm Password**. The eye button beside each field shows what you typed.
 4. Click **Change password**.
 
-The button is available once all three fields are filled in and the new passwords match. If they don't, **Passwords do not match** is shown. If infoRouter refuses the new password, its reason is shown under the button.
+Above the button, **A new password needs:** lists your installation's password rules, and a line says whether your password expires and after how many days. A rule your new password does not meet yet is shown in red. The button is available once all three fields are filled in, the new passwords match and the rules are met. infoRouter still checks the list of commonly used passwords when you click. If they don't, **Passwords do not match** is shown. If infoRouter refuses the new password, its reason is shown under the button.
 
 !!! warning "Other sessions are signed out"
     The window you are working in stays signed in. Everywhere else you are signed out: other browsers and devices, mounted drives (connect them again; a drive link made before stops working) and Office editing. Save and close documents open in Office first.
@@ -91,7 +91,7 @@ The button is available once all three fields are filled in and the new password
 These three sections are for reading only. Your administrator manages them.
 
 - **Global groups**: the global groups you belong to.
-- **Library memberships**: the libraries you have access to, with their count.
+- **Library memberships**: the libraries you have access to, with their count. A library can carry the tags **Archive**, **Hidden** or **Guest access**.
 - **User groups**: the groups you belong to inside a library, each with its library's name under it.
 
 ## Settings

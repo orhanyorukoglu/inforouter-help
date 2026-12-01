@@ -22,7 +22,7 @@ The list shows **Libraries you have access to**, each marked **Member**, with th
 
 ## Getting access to a library
 
-If you can't do something in a folder, its rights flyout tells you whom to ask: **For more access, ask** followed by the managers of the library. When the library has no manager to name, it says **ask your administrator**.
+If you can't do something in a folder, its rights flyout tells you whom to ask: **For more access, ask** followed by the managers of the library. A manager with an e-mail address is a link that starts a message to them. When the library has no manager to name, it says **ask your administrator**.
 
 ## Members on an access list
 

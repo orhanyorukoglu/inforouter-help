@@ -62,7 +62,7 @@ On a document with fewer than 10 versions, **New versions** shows the document's
 
 ### Check-outs and Check-ins
 
-Each row shows who checked the document out or in and when. On a folder, it also names the document. The count at the top reads, for example, **4 check-ins recorded**.
+Each row shows who checked the document out or in and when. The dates are shown in your own locale and time zone. On a folder, it also names the document. The count at the top reads, for example, **4 check-ins recorded**.
 
 ### Folder and document deletes
 
@@ -78,7 +78,7 @@ Each entry shows **Reviewed by** with the reviewer's name and the date, the vers
 
 ### Classification log
 
-Each entry shows **Changed by** with the name and date, the classification level before and after, and the **Downgrade on** and **Declassify on** dates before and after. **Reason** and **Agency** appear when they were recorded. The most recent change is marked **Latest**. See [Classification](classification.md).
+Each entry shows **Changed by** with the name and date, the classification level before and after, and the **Downgrade on** and **Declassify on** dates before and after. **Reason** and **Agency** appear when they were recorded. The most recent change is marked **Latest**. On a folder, the log also holds entries for folders and documents below it. Those entries name their object first: its name, **Folder** or **Document**, and its path. Entries for the item itself do not. See [Classification](classification.md).
 
 ### View log
 
@@ -88,11 +88,11 @@ You can also reach it from the document's **General** tab: open the **View log**
 
 ### Security audit log
 
-Each entry is one security change, showing **Applied by** with the name and date, whether the access list was **Inherited** or **Custom**, and **Anonymous allowed** when anonymous access was on. Below that, each line names **All library members**, a group or a user, and the access they were given. On a folder, each entry also names the document or folder it applies to, since the log includes the items below it. See [Access lists](../security/access-lists.md).
+Each entry is one security change, showing **Applied by** with the name and date, whether the access list was **Inherited** or **Custom**, and **Anonymous allowed** when anonymous access was on. Below that, each line names **All library members**, a group or a user, and the access they were given. On a folder, each entry also names the document or folder it applies to, since the log includes the items below it. Each entry also shows how many items the change reached, for example **12 items** or **1 item**. See [Access lists](../security/access-lists.md).
 
 ### Ownership changes
 
-Each entry shows **Changed by** with the name and date, and the previous owner and the new owner. The most recent change is marked **Latest**. See [Changing the owner](../documents/changing-owner.md).
+Each entry shows **Changed by** with the name and date, and the previous owner and the new owner. On a folder, each entry also names its object: the name, **Folder** or **Document**, and the path. On a document, only entries for that document are shown. The most recent change is marked **Latest**. See [Changing the owner](../documents/changing-owner.md).
 
 ## See also
 

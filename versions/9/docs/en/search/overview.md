@@ -39,6 +39,8 @@ You can search from the library, from your personal views and from **Tasks**. Ou
 
 The results replace the folder's contents, under the heading **Search results for "…"**. To go back to the folder, click **Close search** (the **×** in the search box).
 
+In a search of document text, the **Status** column also says where each document matched: **In content**, **In properties**, **In attachment** or **In workflow comment**. Point at it for the full sentence. For a match in the content it also gives the version.
+
 If nothing matches, infoRouter shows what was searched (the words, where, what they were matched against) and offers what to try next, for example:
 
 - **Look inside document text, not just names**

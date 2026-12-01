@@ -63,6 +63,8 @@ With no library or folder open, the documents pane shows the infoRouter mark and
 
 The first time you sign in, before you own or have opened any document, it also greets you and explains three ideas the rest of the Document Library builds on: a **library** is a container your administrator gives you access to, a **folder** holds documents, and checking a document out stops anyone else changing it while you work (see [Checking documents out and in](../documents/check-out-and-check-in.md)).
 
+When you open a library at its root and the library has a welcome message, the message is shown above the list. Other folders do not show it.
+
 ## Browsing as a guest
 
 If you entered without signing in, the documents pane says **You are browsing as a guest**. Guests see **public libraries** only, and in them can:

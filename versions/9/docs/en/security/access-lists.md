@@ -83,14 +83,14 @@ infoRouter confirms with **Access list saved.** **Cancel** leaves the list as it
 
 1. Click **Add user**.
 2. In **Add users to the access list**, choose the **Permission** they start with. It is **Read** unless you change it.
-3. Pick one or more people. The list shows the library's members who have no entry yet.
+3. Pick one or more people. The list shows the library's members who have no entry yet. A **Read-only user** tag marks accounts that can read and download but not add or change, and a library's name marks a local user who belongs to that library only.
 4. Click **Add 1 person** (or **Add** *n* **people**).
 
 ### Add groups
 
 1. Click **Add group**.
 2. In **Add groups to the access list**, choose the **Permission** they start with.
-3. Pick one or more groups. The list holds the library's own groups (**Library Group**) and the global groups that are members of the library (**Global Group**), less those already on the list.
+3. Pick one or more groups. The list holds the library's own groups (**Library Group**) and the global groups that are members of the library (**Global Group**), less those already on the list. A group that is a member of no library is marked **Reaches no library**, because a right given to it reaches nobody.
 4. Click **Add 1 group** (or **Add** *n* **groups**).
 
 You can change each entry's permission afterwards in the list.
@@ -115,7 +115,7 @@ The box clears after each save. Ticking it again is a new decision.
 
 Click **View change log** on the **Security** tab. The **Security change log** window lists the item's access list as it is now, marked **Current**, and every earlier version, newest first.
 
-Each version shows who applied it and when, whether it was **Inherited** or **Custom**, and its entries with their permissions.
+Each version shows who applied it and when, whether it was **Inherited** or **Custom**, how many items the change reached (for example **12 items**), and its entries with their permissions.
 
 <!-- screenshot: security-change-log | Security change log window for a folder, with the Current list and two earlier versions -->
 
