@@ -1,0 +1,274 @@
+site_name: infoRouter Help
+site_description: infoRouter Document Management System Help Documentation
+site_author: infoRouter
+site_url: https://help.inforouter.com/8/
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: images/InfoRouterLogoFinalSmall.jpg
+  favicon: favicon.ico
+
+  # Color palette with toggle
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to light mode
+
+  # Custom fonts
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+  # Icons
+  icon:
+    repo: fontawesome/brands/github
+
+  # Features - Sidebar navigation (no top tabs)
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.tabs.link
+    - content.code.copy
+    - content.code.annotate
+
+plugins:
+  - search:
+      lang: en
+      separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.mark
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.tilde
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - tables
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - abbr
+
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Introduction: en/intro.md
+    - Basic Concepts: en/BasicConcepts.md
+    - Getting Started: en/GettingStarted.md
+    - Accessing infoRouter: en/AccessingInfoRouter.md
+    - How to Login: en/Login.md
+    - Work Area: en/WorkArea.md
+    - Selecting Columns: en/SelColumns.md
+  - The Menu System:
+    - Overview: en/TheMenuSystem.md
+    - The New Menu: en/MenuNew.md
+    - The Edit Menu: en/MenuEdit.md
+    - The Tools Menu: en/MenuTools.md
+    - The Advanced Menu: en/MenuAdvanced.md
+    - The View Menu: en/MenuView.md
+    - The Filter Menu: en/MenuFilter.md
+    - Custom Menus: en/MenuCustom.md
+  - Working with Documents:
+    - Introduction: en/Documents.md
+    - Viewing Documents: en/ViewDocument.md
+    - Editing Documents: en/EditingDocuments.md
+    - Check In: en/CheckIn.md
+    - Check Out: en/CheckOut.md
+    - Copying Documents: en/CopyingDocuments.md
+    - Moving Documents: en/MovingDocuments.md
+    - Deleting Documents: en/DeletingDocuments.md
+    - Document Properties: en/DocumentProperties.md
+    - Document Comments: en/DocumentComments.md
+    - Document Auditing: en/DocumentAuditing.md
+    - Document Versions: en/DocumentVersions.md
+    - Uploading Documents: en/UploadingDocuments.md
+  - Working with Folders:
+    - Creating Folders: en/CreatingFolders.md
+    - Renaming Folders: en/RenamingFolders.md
+    - Moving Folders: en/MovingFolders.md
+    - Deleting Folders: en/DeletingFolders.md
+    - Folder Properties: en/FolderProperties.md
+    - Folder Security: en/FolderSecurity.md
+    - Folder Retention: en/FolderRetention.md
+  - Working with Form Templates:
+    - Overview: en/FormTemplates.md
+    - Creating Form Templates: en/CreatingFormTemplates.md
+    - Form Template Fields: en/FormTemplateFields.md
+    - Form Template Validation: en/FormTemplateValidation.md
+  - infoRouter Portals:
+    - Overview: en/Portals.md
+    - Portal Administration: en/PortalAdministration.md
+    - Portal Users: en/PortalUsers.md
+  - Searching for Documents and Folders:
+    - Introduction: en/SearchIntro.md
+    - Basic Search: en/BasicSearch.md
+    - Advanced Search: en/AdvancedSearch.md
+    - Search Operators: en/SearchOperators.md
+    - Ignored Keywords: en/IgnoredKeywords.md
+    - Saved Searches: en/CreatingSavedSearches.md
+  - Categories:
+    - Overview: en/Categories.md
+    - Creating Categories: en/CreatingCategories.md
+    - Editing Categories: en/EditingCategories.md
+    - Deleting Categories: en/DeletingCategories.md
+    - Category Administrators: en/CategoryAdministrators.md
+  - User Profile:
+    - Personal Dashboard: en/PersonalDashboard.md
+    - My Documents: en/MyDocuments.md
+    - My Subscriptions: en/MySubscriptions.md
+    - My Checked Out Documents: en/MyCheckedOutDocuments.md
+    - My Favorites: en/MyFavorites.md
+    - My Tasks: en/MyTasks.md
+    - My Recycle Bin: en/MyRecycleBin.md
+    - User Profile: en/UserProfile.md
+    - Recent Documents: en/RecentDocuments.md
+  - Custom Property Sets (Meta Data):
+    - Introduction: en/CustomPropertyIntro.md
+    - Creating Sets: en/HowtoCreateCustomPropertySets.md
+    - Editing Sets: en/EditingCustomPropertySets.md
+    - Applying Sets: en/ApplyingCustomPropertySets.md
+    - Usage Scenarios: en/CustomPropertySets.md
+  - Archiving:
+    - Introduction: en/ArchiveIntro.md
+    - Archiving Libraries: en/ArchivingLibraries.md
+  - Document Libraries:
+    - Overview: en/Libraries.md
+    - Creating Libraries: en/CreatingLibraries.md
+    - Deleting Libraries: en/DeletingLibraries.md
+    - Library Members: en/LibraryMembers.md
+    - Adding Members: en/AddingLibraryMembers.md
+    - Usage Scenarios: en/LibraryUsageScenarios.md
+    - Library Policies: en/LibraryPolicies.md
+  - Tasks:
+    - Introduction: en/TasksIntro.md
+    - Creating Tasks: en/HowtoCreateTasks.md
+    - Completing Tasks: en/HowtoCompleteTasks.md
+    - Task Redirection: en/TaskRedirection.md
+  - Workflows:
+    - Introduction: en/WorkflowsIntro.md
+    - Creating Workflows: en/HowtoCreateWorkflowDefinitions.md
+    - Author Reviews: en/AuthorReviews.md
+    - Workflow Reports: en/Workflow-Reports.md
+  - WebDAV:
+    - Introduction: en/WebdavIntro.md
+    - Setup: en/WebdavSetup.md
+    - Using WebDAV: en/UsingWebdav.md
+  - Subscriptions:
+    - Overview: en/Subscriptions.md
+    - Subscribing: en/Subscribing.md
+    - Unsubscribing: en/Unsubscribing.md
+  - Notifications and E-mail:
+    - Overview: en/Notifications.md
+    - Subscription Notifications: en/SubscriptionNotifications.md
+    - Task Notifications: en/TaskNotifications.md
+    - Comment Notifications: en/CommentNotifications.md
+  - Security:
+    - Overview: en/Security.md
+    - Authentication: en/Authentication.md
+    - Document Security: en/DocumentSecurity.md
+    - Folder Security: en/FolderSecurity.md
+    - Inheritance: en/Inheritance.md
+    - Login Log: en/LoginLog.md
+    - Security Scenarios: en/SecurityScenarios.md
+  - Retention & Disposition:
+    - Overview: en/Retention.md
+    - Document Retention: en/DocumentRetention.md
+    - Folder Retention: en/FolderRetention.md
+    - Disposition: en/Disposition.md
+    - RD Schedules: en/RDSchedules.md
+  - Additional Modules and Add-ins:
+    - Overview: en/Modules.md
+    - Office Add-in: en/OfficeAddin.md
+    - Hot Folders: en/HotFolders.md
+    - Scan Station: en/ScanStation.md
+    - Import/Export: en/ImportExport.md
+    - Email Scanner: en/EmailScanner.md
+  - Administrative Functions & Tasks:
+    - Functions: en/AdminFunctions.md
+    - Audit Log: en/AuditLogControlPanel.md
+    - Auth Policies: en/AuthPassPolicies.md
+    - Email Settings: en/EmailSettings.md
+    - MIME Types: en/MimeTypes.md
+    - Manage Recycle Bin: en/ManageRecycleBin.md
+    - Warehouse Management: en/WarehouseManagement.md
+    - Application Settings: en/ApplicationSettings.md
+    - Document Types: en/CreatingDocumentTypes.md
+    - Defining Tags: en/DefiningTags.md
+    - LDAP Synchronization: en/LDAPSynchronization.md
+  - Users and User Management:
+    - Overview: en/Users.md
+    - Adding Users: en/AddingUsers.md
+    - Importing NT Users: en/ImportingNTUsers.md
+    - Deleting Users: en/DeletingUsers.md
+    - User Groups: en/UserGroups.md
+    - Local User Groups: en/LocalUserGroups.md
+    - Transfer Ownership: en/TransferOwnership.md
+    - Administrators: en/Administrators-User-Group.md
+    - Audit Managers: en/AuditManagers.md
+    - Policy Managers: en/PolicyManagers.md
+    - User Managers: en/UserManagers.md
+    - Library Managers: en/LibraryManagers.md
+
+extra:
+  generator: false
+  version:
+    provider: mike   # reads /versions.json at the site root; no mike install needed
+  social:
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/infoRouter
+      name: infoRouter on Facebook
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/infoRouter
+      name: infoRouter on Twitter
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/inforouter
+      name: infoRouter on LinkedIn
+  analytics:
+    provider: google
+    property: G-WK3Z1R1T05
+
+extra_css:
+  - stylesheets/extra.css
+
+copyright: Copyright &copy; 2026 infoRouter. All rights reserved.

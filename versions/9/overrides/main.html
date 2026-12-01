@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{#
+  v9 preview controls.
+  - noindex: keep v9 out of search engines until release. Remove this block on release day.
+  - Banner: every page shows it until its front matter says `v9_status: verified`.
+#}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="robots" content="noindex, nofollow">
+{% endblock %}
+
+{% block content %}
+  {% if page and page.meta and page.meta.v9_status != "verified" %}
+    <div class="admonition warning v9-not-updated">
+      <p class="admonition-title">Not yet updated for version 9</p>
+      <p>This page was carried over from the version 8 documentation and may not match version 9.
+         See the <a href="/8/">version 8 help</a> for the original.</p>
+    </div>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
