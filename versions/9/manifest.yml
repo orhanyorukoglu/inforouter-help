@@ -13,6 +13,7 @@
 #   separate-product not part of the three V9 apps; decide whether v9 help covers it
 #   retire           describes the v8 interface itself; no v9 page
 #   confirm          no trace in the Document Library source; Orhan to confirm
+#   skip             not covered by the v9 help (Orhan, 2026-12-01)
 #   new              V9 feature with no v8 page
 #
 # v9:       proposed path under versions/9/docs/en/ (lowercase, hyphenated)
@@ -381,11 +382,13 @@ pages:
   help_id: search.saved-searches
   audience: user
 - v8: CategoryAdministrators
-  status: confirm
-  v9: admin/users-and-roles
-  help_id: admin.users-and-roles
-  audience: administrator
-  note: Does the role still exist in V9?
+  status: rewrite
+  v9: search/search-screens
+  help_id: search.search-screens
+  audience: user
+  note: Category administrators create search screens and shared saved searches (Orhan, 2026-12-01); role assigned in the
+    Control Panel
+  sources: inforouter-doclib/src/components/advanced-search/AdvancedSearch.tsx, SavedSearchesScreen.tsx
 - v8: PersonalDashboard
   status: rewrite
   v9: my-work/home
@@ -489,11 +492,11 @@ pages:
   audience: administrator
   note: Confirm definitions are built in the Control Panel
 - v8: Workflow-Reports
-  status: confirm
-  v9: workflows/reports
-  help_id: workflows.reports
-  audience: user
-  note: One reference in the Document Library; report may be Control Panel or gone
+  status: control-panel
+  v9: admin/workflow-reports
+  help_id: admin.workflow-reports
+  audience: administrator
+  note: A Control Panel function (Orhan, 2026-12-01)
 - v8: Notifications
   status: rewrite
   v9: notifications/overview
@@ -653,41 +656,27 @@ pages:
   sources: inforouter-doclib/src/utils/officeEdit.ts, ui/document-urls-modal.tsx
   note: V9 uses WebDAV to open documents in Office
 - v8: OfficeAddin
-  status: separate-product
-  v9: integrations/office-add-in
-  help_id: integrations.office-add-in
-  audience: user
-  note: Keep in v9 help? Decide
+  status: skip
+  note: Not covered by the v9 help (Orhan, 2026-12-01)
 - v8: HotFolders
-  status: separate-product
-  v9: integrations/hot-folders
-  help_id: integrations.hot-folders
-  audience: user
-  note: Not in any V9 app source. Still sold?
+  status: skip
+  note: Not covered by the v9 help (Orhan, 2026-12-01)
 - v8: ScanStation
-  status: separate-product
-  v9: integrations/scan-station
-  help_id: integrations.scan-station
-  audience: user
-  note: Not in any V9 app source. Still sold?
+  status: skip
+  note: Not covered by the v9 help (Orhan, 2026-12-01)
 - v8: ImportExport
-  status: separate-product
-  v9: integrations/import-export
-  help_id: integrations.import-export
-  audience: user
-  note: Not in any V9 app source. Still shipped?
+  status: skip
+  note: Not covered by the v9 help (Orhan, 2026-12-01)
 - v8: ImportExportTool
-  status: merge
-  v9: integrations/import-export
-  help_id: integrations.import-export
-  audience: user
-  note: Duplicate of ImportExport
+  status: skip
+  note: Not covered by the v9 help (Orhan, 2026-12-01)
 - v8: EmailScanner
-  status: separate-product
-  v9: integrations/email-scanner
-  help_id: integrations.email-scanner
+  status: rewrite
+  v9: integrations/inforouter-mailroom
+  help_id: integrations.inforouter-mailroom
   audience: user
-  note: Now the separate Email Scanner product; own docs?
+  note: Email Scanner is now infoRouter Mailroom (Orhan, 2026-12-01)
+  sources: ~/Projects/infoRouter-email-scanner (separate repo)
 - v8: FormTemplates
   status: rewrite
   v9: templates/overview
@@ -823,12 +812,11 @@ pages:
   help_id: admin.groups
   audience: administrator
 - v8: LocalUserGroups
-  status: confirm
-  v9: admin/groups
-  help_id: admin.groups
+  status: control-panel
+  v9: admin/local-groups
+  help_id: admin.local-groups
   audience: administrator
-  sources: inforouter-doclib/src/lib/systemGroups.ts
-  note: Local (library) groups appear in the Document Library's access list; where are they managed?
+  note: Managed by library managers in the Control Panel (Orhan, 2026-12-01)
 - v8: Administrators-User-Group
   status: control-panel
   v9: admin/users-and-roles
@@ -862,72 +850,77 @@ new_pages:
   help_id: get-started.keyboard-shortcuts
   audience: user
   sources: inforouter-doclib/src/components/KeyboardShortcutsDialog.tsx
+  note: Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: get-started/sending-feedback
   help_id: get-started.sending-feedback
   audience: user
   sources: inforouter-doclib/src/components/FeedbackDialog.tsx, components/feedback/
-  note: Send feedback, screen capture
+  note: Send feedback, screen capture Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: get-started/using-a-phone
   help_id: get-started.using-a-phone
   audience: user
   sources: inforouter-doclib/src/components/AppShell.tsx (phone layout), documents-pane/PhoneFileList.tsx
-  note: Phone layout
+  note: Phone layout Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: library/clipboard
   help_id: library.clipboard
   audience: user
   sources: inforouter-doclib/src/components/clipboard/ClipboardDrawer.tsx
-  note: Add to clipboard, Paste from clipboard
+  note: Add to clipboard, Paste from clipboard Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: library/review-view
   help_id: library.review-view
   audience: user
   sources: inforouter-doclib/src/components/review-view/
+  note: Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: documents/downloading
   help_id: documents.downloading
   audience: user
   sources: inforouter-doclib/src/pages/downloadQueueActions.ts
-  note: Download, Download as zip, download queue
+  note: Download, Download as zip, download queue Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: documents/e-mail-and-attachments
   help_id: documents.e-mail-and-attachments
   audience: user
   sources: inforouter-doclib/src/components/ui/email-drop-choice-modal.tsx, document-viewer/SaveAttachmentsModal.tsx
-  note: Dropping .msg/.eml files, saving attachments
+  note: Dropping .msg/.eml files, saving attachments Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: documents/respond
   help_id: documents.respond
   audience: user
   sources: inforouter-doclib/src/components/library/RespondFlow.tsx, respondReply.ts
+  note: Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: documents/expiration
   help_id: documents.expiration
   audience: user
   sources: inforouter-doclib/src/components/library/SetExpirationModal.tsx, ui/document-expiration-modal.tsx
+  note: Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: documents/completion-status
   help_id: documents.completion-status
   audience: user
   sources: inforouter-doclib/src/components/library/SetCompletionModal.tsx
+  note: Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: documents/ai-summary-and-text
   help_id: documents.ai-summary-and-text
   audience: user
   sources: inforouter-doclib/src/components/viewer-pane/DocumentSummarySection.tsx, DocumentAbstractSection.tsx, DocumentTextSection.tsx
-  note: Summary, abstract, extracted text, Enhancing status. Licensed add-on?
+  note: Summary, abstract, extracted text, Enhancing status. Licensed add-on? Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: metadata/document-types-and-tags
@@ -935,28 +928,28 @@ new_pages:
   audience: user
   sources: inforouter-doclib/src/components/library/SetDocumentTypeModal.tsx, SetTagModal.tsx, viewer-pane/DocumentTypeSection.tsx,
     DocumentTagsSection.tsx, DocumentKeywordsSection.tsx
-  note: Applying types, tags, keywords
+  note: Applying types, tags, keywords Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: records/cutoff
   help_id: records.cutoff
   audience: records-manager
   sources: inforouter-doclib/src/components/library/SetCutoffModal.tsx, documents-pane/CutoffPill.tsx
-  note: Records cutoff
+  note: Records cutoff Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: records/classification
   help_id: records.classification
   audience: records-manager
   sources: inforouter-doclib/src/components/viewer-pane/ClassificationLogModal.tsx
-  note: Classification and its log
+  note: Classification and its log Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: templates/word-and-markdown-templates
   help_id: templates.word-and-markdown-templates
   audience: user
   sources: inforouter-doclib/src/components/library/WordTemplateFormModal.tsx, SaveAsWordButton.tsx
-  note: New document using a Word template, Save as Word
+  note: New document using a Word template, Save as Word Confirmed (Orhan, 2026-12-01)
 - v8: null
   status: new
   v9: integrations/inforouter-connect
@@ -964,4 +957,4 @@ new_pages:
   audience: user
   sources: inforouter-doclib/src/components/ui/connect-profile-modal.tsx, connect-result-modal.tsx, viewer-pane/FolderConnectSettingsTab.tsx,
     library/FolderConnectIndicator.tsx
-  note: Licensed add-on
+  note: Licensed add-on Confirmed (Orhan, 2026-12-01)
