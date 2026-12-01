@@ -19,7 +19,8 @@ Why the legacy layer points at v8: every URL under /en/ was published by the v8
 site or the older ASPX help, and installed v8 systems link to them from the
 product's Help buttons. Those users need v8 instructions, not v9.
 
-Release-day switch: change DEFAULT_VERSION and PUBLIC_VERSIONS below
+Release-day switch: change DEFAULT_VERSION and PUBLIC_VERSIONS below (MENU_VERSIONS
+already lists 9)
 (and remove the noindex block in versions/9/overrides/main.html).
 
 Usage:
@@ -34,12 +35,20 @@ import shutil
 SITE = "site"
 BASE_URL = "https://help.inforouter.com"
 
-# The version the bare domain opens, and the versions shown in the selector,
-# sitemap and search. v9 stays reachable at /9/ but unlisted until release.
+# The version the bare domain opens, and the versions in the sitemap and
+# search. v9 stays out of both (and noindex) until release.
 DEFAULT_VERSION = "8"
 PUBLIC_VERSIONS = [
     {"version": "8", "title": "Version 8"},
     # {"version": "9", "title": "Version 9"},   # uncomment on V9 release
+]
+
+# The versions the version menu offers (versions.json). Version 9 is listed
+# ahead of release (Orhan, 2026-12-01): a page the menu cannot find itself in
+# shows the first entry, so /9/ pages said "Version 8".
+MENU_VERSIONS = [
+    {"version": "9", "title": "Version 9"},
+    {"version": "8", "title": "Version 8"},
 ]
 
 LEGACY_VERSION = "8"  # where old /en/ URLs go, permanently
@@ -90,7 +99,7 @@ def main():
     # 1. Root entry point, version list, sitemap index, robots
     stub("index.html", f"/{DEFAULT_VERSION}/")
     write(os.path.join(SITE, "versions.json"),
-          json.dumps([{**v, "aliases": []} for v in PUBLIC_VERSIONS], indent=2))
+          json.dumps([{**v, "aliases": []} for v in MENU_VERSIONS], indent=2))
     sitemaps = "\n".join(
         f"  <sitemap><loc>{BASE_URL}/{v['version']}/sitemap.xml</loc></sitemap>"
         for v in PUBLIC_VERSIONS)
@@ -144,6 +153,7 @@ def main():
 
     print(f"default version: /{DEFAULT_VERSION}/")
     print(f"public versions: {[v['version'] for v in PUBLIC_VERSIONS]}")
+    print(f"menu versions: {[v['version'] for v in MENU_VERSIONS]}")
     print(f"legacy ASPX/HTM stubs: {n_legacy}")
     print(f"v8 page stubs at /en/: {n_pages}")
     print(f"404 name map entries: {len(name_map)}")

@@ -13,7 +13,7 @@ Most work here is writing the **version 9** manual from the V9 source code.
 | `legacy/` | `/en/...` | Old ASPX/HTM URL map. Every old `/en/` URL goes to `/8/en/`. Don't touch. |
 | `root-static/` | `/` | Files copied to the site root as-is (search console verification). |
 
-Bare domain → v8 until V9 ships. v9 is reachable at `/9/` but unlisted and `noindex`.
+Bare domain → v8 until V9 ships. v9 is reachable at `/9/` and in the version menu (`MENU_VERSIONS`, since 2026-12-01), but out of the sitemap and `noindex`.
 Release-day switch: `DEFAULT_VERSION` and `PUBLIC_VERSIONS` in `scripts/build_root.py`,
 and remove the noindex block in `versions/9/overrides/main.html`.
 
