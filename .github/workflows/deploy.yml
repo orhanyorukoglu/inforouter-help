@@ -1,10 +1,18 @@
 name: Deploy to GitHub Pages
 
+# Builds every documentation version into one site:
+#   /8/  versions/8  (frozen v8 manual, default for now)
+#   /9/  versions/9  (v9, unlisted preview until release)
+#   /    root entry, version list, legacy /en/ redirects (scripts/build_root.py)
+# Each version installs its own requirements, so v9 can change toolchain
+# (e.g. move to Zensical) without touching v8.
+
 on:
   push:
     branches:
       - main
       - master
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -27,13 +35,21 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: 'pip'
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
+      - name: Build version 8
+        run: |
+          python -m venv .venv8
+          .venv8/bin/pip install -r versions/8/requirements.txt
+          .venv8/bin/mkdocs build -f versions/8/mkdocs.yml -d "$GITHUB_WORKSPACE/site/8"
 
-      - name: Build site
-        run: mkdocs build
+      - name: Build version 9
+        run: |
+          python -m venv .venv9
+          .venv9/bin/pip install -r versions/9/requirements.txt
+          .venv9/bin/mkdocs build -f versions/9/mkdocs.yml -d "$GITHUB_WORKSPACE/site/9"
+
+      - name: Assemble site root and legacy redirects
+        run: python scripts/build_root.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
