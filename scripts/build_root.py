@@ -169,6 +169,10 @@ NOT_FOUND = """<!doctype html>
   }
 
   var path = location.pathname;
+  // A help topic the apps link to (/<version>/en/go/<help_id>/) whose page
+  // is not written yet: that version's home, not a dead end.
+  var go = path.match(/^\\/(\\d+)\\/en\\/go\\/[^\\/]+\\/?$/i);
+  if (go && pages[go[1]]) { location.replace("/" + go[1] + "/"); return; }
   // Old /en/ URLs (they go to v8), and dead or miscased ones inside a
   // version (/8/en/..., /9/en/...), which stay in that version.
   var m = path.match(/^\\/(?:(\\d+)\\/)?en(?:\\/([^\\/]+?)(?:\\.(?:aspx|asp|htm|html))?)?\\/?$/i);
