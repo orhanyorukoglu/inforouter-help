@@ -22,7 +22,7 @@ The page reads the figures when it opens and keeps them for a minute. **Last upd
 
 ## Summary
 
-The four cards at the top give the totals:
+The four cards at the top give the totals. A total the server doesn't report shows a dash (**—**), not zero:
 
 | Card | What it shows |
 |---|---|

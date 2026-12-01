@@ -90,11 +90,11 @@ The grid **Stuck documents**:
 | **Workflow** | The workflow it is in. |
 | **Library** | Shown with **All libraries**. |
 | **Stuck at** | The step, for example "Step 2 of 4", and the step's name. |
-| **Waiting on** | The people whose tasks are overdue, and each task's name. |
-| **Overdue** | How long past due, in days. |
+| **Waiting on** | The people or groups whose tasks are overdue, and each task's name. A group carries a tag with its kind. |
+| **Overdue** | How long past due, in days. Point at it to see the due date, which is in server time. |
 | **Tasks behind** | Tasks in later steps waiting on this one. |
 
-To follow up, choose **Open *name*'s tasks** from the row's menu. See [Open someone's tasks](#open-someones-tasks).
+To follow up, choose **Open *name*'s tasks** from the row's menu. Only users have this entry: a group's tasks are not a user's. See [Open someone's tasks](#open-someones-tasks).
 
 When nothing is overdue, the tab says **Nothing is stuck**.
 
@@ -119,7 +119,7 @@ The grid **Tasks by person**, most overdue first:
 
 | Column | What it means |
 |---|---|
-| **Person** | The task holder. |
+| **Person** | The task holder. A group is tagged with its kind and has no **Open their tasks** entry. |
 | **Due** | Their started open tasks. |
 | **Overdue** | How many of those are past due. |
 | **Oldest overdue** | How long their oldest overdue task is past due. |

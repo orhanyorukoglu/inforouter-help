@@ -54,6 +54,8 @@ A new group has no members. Add them as described below.
 2. In the **Members** window, click **Add members…**.
 3. In the **Add users** window, pick the users and click the button that confirms them, for example **Add 3 people**. The picker offers only members of the library who are not in the group yet, so a user must first be a member of the library (see [Library members](../library/members.md)).
 
+A member whose account is disabled carries a **Disabled** mark.
+
 To remove someone, click the remove button beside their name in the **Members** window. The change applies at once. Use **Search members…** to find someone in a large group. Click **Close** when you are done.
 
 ## Rename a group or change Show members

@@ -109,7 +109,7 @@ Every ISO and SOX review comment is kept in the document's logs.
 1. Open the document and go to the **Logs & reports** tab.
 2. Choose **ISO/Periodic review log** or **SOX review log**.
 
-Each entry shows who reviewed the document (**Reviewed by**), when, the version they reviewed, and their comment. The newest entry is first. A document with no entries says "No ISO reviews recorded for this document." (or SOX).
+Each entry shows who reviewed the document (**Reviewed by**), when, the version they reviewed (shown in full, for example 1.1.2), and their comment. The newest entry is first. A document with no entries says "No ISO reviews recorded for this document." (or SOX).
 
 See [Logs and reports](logs-and-reports.md) for the other reports.
 

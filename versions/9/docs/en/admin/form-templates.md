@@ -16,7 +16,7 @@ Each template is an HTML document (`.htm`) in the **Form Templates** library. Th
 
 ## The template list
 
-**Form Designer** lists every template in the Form Templates library, with its **Template Name**, **Size**, **Created** date and **Owner**. Click a column heading to sort. Type in **Search templates…** to filter the list by name.
+**Form Designer** lists every template in the category folders of the Form Templates library, with its **Template Name**, **Folder**, **Size**, **Created** and **Modified** dates and **Owner**. A template that someone else has checked out shows a **Checked out by** *name* pill, because saving a template checks it out. Click a column heading to sort. Type in **Search templates…** to filter the list by name.
 
 Each row's actions menu offers:
 

@@ -80,19 +80,26 @@ Click the username, or choose **Properties** from the row's menu. The **User pro
 |---|---|
 | **Profile** | Name, contact details, account type and status. Click **Edit** to change the **First name**, **Last name**, **Email**, **Mobile number**, **Sign-in source**, **Account status** or **User type**, then **Save**. It also shows the **Username**, **User ID**, **Library** (or **Global User**), **Last sign-in**, **Last password change** and the user's **Preferences**. |
 | **Roles** | Administrative roles, the libraries this user manages and their workflow roles. |
-| **Library Memberships** | The libraries this user is a member of. |
+| **Library Memberships** | The libraries this user is a member of. A library can carry the marks **Archived**, **Hidden** and **Public**. |
 | **Global Groups** | The global groups this user belongs to. |
 | **Library Groups** | The groups within libraries that this user belongs to. |
-| **Owned Documents & Folders** | Documents and folders this user owns. |
-| **Checked Out Docs** | Documents this user has checked out and not yet checked in. |
-| **Authored Documents** | Documents this user created. |
+| **Owned Documents & Folders** | Documents and folders this user owns, with the date each was **Modified** (documents) or **Created** (folders) and a **Status** column (see below). |
+| **Checked Out Docs** | Documents this user has checked out and not yet checked in, with the date each was checked out. |
+| **Authored Documents** | Documents this user created, with the date each was created and last modified, its **Owner** and its **Status** (see below). |
 | **Subscriptions** | Documents and folders this user is notified about when they change. |
+| **Favorites** | Documents and folders this user marked as favorites. Choose **Documents** or **Folders** in the list at the top. Each row shows its **Path**, **Modified** (documents) or **Created** (folders) date and **Status**. |
 | **View Log** | Documents this user has viewed. |
-| **Tasks** | This user's workflow tasks, by state and due date. |
+| **Tasks** | This user's workflow tasks, counted as **Open tasks**, **Not started**, **Due today**, **Due this week** and **Overdue**, and **Assigned to others**. |
 | **Task Redirection** | Send this user's workflow tasks to someone else for a while. |
 | **Change Password** | Set a new password for this user. |
 | **Send Welcome Email** | Email this user their account details and how to sign in. |
 | **Ownership Transfer** | Hand this user's ownership, memberships and roles to another user. |
+
+In **Owned Documents & Folders**, **Authored Documents** and **Favorites**, **Status** shows what sets an item apart: its classification, **Cut off** with the date, **Checked out by** with the user's name, or **Shortcut**. An ordinary item shows a dash.
+
+In **Custom Properties**, a property row shows who set it and when, and where its review stands, for example **Set by Alicia Chen on Sep 25, 2026 · Review: …**, when infoRouter has that information.
+
+In **Task Redirection**, the start and end dates show the calendar day in your own time zone.
 
 **Tasks** and **Task Redirection** are shown only when the Workflow module is active.
 
@@ -108,7 +115,7 @@ Before someone leaves, hand their work to another user:
 
 1. Open the user's properties and choose **Ownership Transfer**.
 2. Choose the **New owner**.
-3. Tick what to move: **Library memberships**, **Group memberships**, **Library management roles**, **Permission assignments**, **Workflow roles**, **Existing tasks**, **ISO review**, **Checked out documents**, **Folder ownerships**, **Document ownerships**, **Document subscriptions**, **Folder subscriptions**, **Document expiration notices**. Each shows how many there are.
+3. Tick what to move: **Library memberships**, **Group memberships**, **Library management roles**, **Permission assignments**, **Workflow roles**, **Existing tasks** (open tasks only), **ISO review**, **Checked out documents**, **Folder ownerships**, **Document ownerships**, **Document subscriptions**, **Folder subscriptions**, **Document expiration notices**. Each shows how many there are.
 4. Confirm with **Transfer** (for example **Transfer 4 items**).
 
 !!! warning
@@ -121,7 +128,7 @@ In the user's row, open the menu (☰) and choose **Disable**, or **Enable** for
 ## Delete a user
 
 1. In the user's row, open the menu (☰) and choose **Delete**.
-2. The **Delete user?** window lists what the user still has: documents and folders owned, documents checked out, tasks assigned, workflow roles and libraries they manage. Hand these to someone else first, or they are left without an owner. **Transfer ownership first** takes you to the user's **Ownership Transfer**.
+2. The **Delete user?** window lists what the user still has: documents and folders owned, documents checked out, open tasks assigned, workflow roles and libraries they manage. Hand these to someone else first, or they are left without an owner. **Transfer ownership first** takes you to the user's **Ownership Transfer**.
 3. Click **Delete user**. If **User delete** is on in the password re-prompt actions (see [Authentication](authentication.md)), infoRouter may ask for your password first.
 
 !!! warning "This can't be undone"
@@ -149,7 +156,7 @@ Click **Never signed in** to list every user who has never signed in to infoRout
     - with users ticked: those users, as **Excel (.xlsx)** or **CSV**;
     - otherwise **Visible users**, the page on screen, as **Excel** or **CSV**, or **All users** (or **All users matching the filters**) as **Excel**.
 
-The file has the columns UserName, FirstName, LastName, Email, Library, Enabled, ReadOnlyUser, AuthenticationAuthority and LastLogonDate. It can be imported again.
+The file has the columns UserName, FirstName, LastName, Email, MobileNumber, Library, Enabled, ReadOnlyUser, AuthenticationAuthority, LastLogonDate and LastPasswordChangeDate. It can be imported again.
 
 ## Import users
 

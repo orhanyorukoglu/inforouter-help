@@ -32,7 +32,7 @@ The grid shows the entries newest first. Click a column heading to sort by it.
 |---|---|
 | **Check-ins** | Documents checked in. |
 | **Checkouts** | Documents that are checked out. This log has no period: the date range box is not shown. |
-| **Deletes** | Documents and folders deleted. |
+| **Deletes** | Documents and folders deleted. An **Action** column says what became of each one: **In recycle bin**, **Deleted for good** or **Restored**. |
 | **New documents and folders** | Documents and folders created. A **Type** box lets you show **All types**, **Documents** or **Folders**. |
 | **New versions** | New versions of documents. |
 | **Version deletes** | Document versions deleted. |
@@ -81,7 +81,10 @@ infoRouter writes an entry only for actions that are logged in the library where
     - **Successful sign-ins**: who signed in. Shows **Date/Time**, **User**, **Name** and **Email**.
     - **Failed sign-in attempts**: sign-ins that were refused. Shows **Date/Time**, **User**, **IP address**, **Host** and **Browser**.
     - **System errors**: errors the server recorded. Shows **Date/Time**, **Message** and **Source**.
-    - **Notifications**: notifications the server recorded. Shows **Date/Time**, **Message** and **User**.
+    - **Notifications**: notifications the server recorded. Shows **Date/Time**, the **Problem** when a delivery failed, **User**, **Email**, **Path**, **Event** and **Delivery**.
+    - **Information**, **Warnings**, **Upgrades** and **Server alerts**: what the server wrote, shown as one **Entry** column after the **Date/Time**.
+    - **Maintenance**: shows **Date/Time**, **Activity** and **Entry**.
+    - **infoRouter Connect calls**: shows **Date/Time**, **Operation**, **Path**, **Requested by** and **Status**. A failed call is shown in red.
 3. Set the start and end dates. The page opens on the last 7 days.
 4. To narrow the list, type in **Search logs…**.
 
@@ -95,9 +98,9 @@ Click an entry, or its date, to open **Log details**:
 
 - A successful sign-in shows the **User name**, **User ID**, **Full name** and **Email**.
 - A failed sign-in shows the **User name**, **IP address**, **Host name**, **Platform** and **Browser**.
-- A system error shows the **Source**, the **User**, the **Message**, the **Inner exception** and the **Stack trace**. The copy button (**Copy error details**) copies them, to send to support.
-
-Notifications have no details window.
+- A system error shows the **Source**, the **Exception number**, the **Message**, the **Inner exception**, the **Help link** and **Data** when there are any, and the **Stack trace**. A **Platform** block shows the **App version**, **Database**, **Operating system**, **OS version** and **Language**. The copy button (**Copy error details**) copies them, to send to support.
+- A notification shows the **Problem** when a delivery failed, then the **User name**, **User ID**, **Email**, **Event**, **Delivery** and **Path**.
+- The other logs show the **Activity** and **Entry** (maintenance), the **Operation**, **Status**, **Server**, **Requested by** and **Priority** (infoRouter Connect calls), or the fields the server wrote.
 
 !!! note "IP address: Not recorded"
     When the server wrote its own name where the caller's address belongs, the **IP address** shows **Not recorded**.

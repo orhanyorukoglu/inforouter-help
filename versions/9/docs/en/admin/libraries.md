@@ -53,6 +53,8 @@ Click the menu at the end of a row:
 
 A library's page has the tabs **Overview**, **Members**, **Global Groups**, **Managers**, **Library Groups**, **Access**, **Policies**, **Workflows** and **Tasks**. A User Manager who isn't also a manager of the library gets only **Members** and **Global Groups**. See [Library members](../library/members.md), [Library groups](local-groups.md) and [Library policies](library-policies.md).
 
+On the **Overview** tab, the manager count says how many are disabled, for example "2 managers, 1 disabled", and the tiles **Added, last 30 days**, **Added, last 60 days** and **Added, last 90 days** count the documents added. On the **Managers** tab, each manager shows a **Disabled** mark when the account is disabled, and **Last signed in** with the date, or **Never signed in**. On the **Access** tab, a line such as **Security last changed on Sep 25, 2026 by** a user name shows when and by whom the security was last changed.
+
 ## Create a library
 
 1. On the **Libraries** page, click **Create library**.
@@ -101,6 +103,10 @@ If anonymous access is on for the server and this is the only library published 
 
 !!! note "Anonymous access with nothing to open"
     When the server accepts anonymous visitors but no library other than **Form Templates** is published to them, the **Libraries** page shows **Anonymous access is on, but no library is published to it**.
+
+## Library Statistics
+
+**Library Statistics** (under **Reports**) lists each library with its documents, folders, **Member users**, **Member groups**, **Checked out**, workflows and storage. Click a heading to sort by it.
 
 ## Archive or unarchive a library
 

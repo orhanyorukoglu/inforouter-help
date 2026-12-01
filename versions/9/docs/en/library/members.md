@@ -46,6 +46,8 @@ In the Control Panel, open the library and go to its **Members** tab. Global gro
 3. Administrators also choose the **Right in the library** the new members get. **Same as all library members** gives them no entry of their own, so they get the **All library members** right.
 4. Click **Add**, for example **Add 2 people**.
 
+The **Members** tab lists each member's **Last sign-in** (**Never** when they have not signed in) and tags a read-only account **Read-only**. On the **Global Groups** tab, each group is tagged **Global** or **Library**, the second for a group that belongs to one library.
+
 **To add global groups:** on the **Global Groups** tab, click **Add global groups**, pick the groups and click **Add**, for example **Add 2 groups**.
 
 **To remove members:** select them and click **Remove**, which shows how many are selected, for example **Remove (3)**. Confirm with **Remove member** (or **Remove 3 members**). Removed members lose access to the library's documents.

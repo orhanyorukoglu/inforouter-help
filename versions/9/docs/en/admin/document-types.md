@@ -49,6 +49,8 @@ Open the row's menu and choose **Show documents**. The **Documents using this ty
 - To narrow the list, type in **Filter by document name…** and press Enter or click the search button.
 - To give documents another type, select them, choose the new type from the list beside **change type to:**, and click **Apply**. Choose **Generic document (no type)** to remove their type.
 
+A shortcut to a document carries a **Shortcut** tag. The server refuses to change the type of a document that is checked out, cut off or in a workflow. A row for such a document says why, for example **Can't change its type: checked out by Ann Lee, cut off and in the workflow Review**. When some of the selected documents would be refused, a note beside the button says how many (for example **2 documents will be refused**). If you click **Apply** anyway, infoRouter asks **Change the type anyway?** first. Confirm with **Change type** to change the rest.
+
 Click **Close** when you are done.
 
 ## Delete a document type

@@ -180,7 +180,7 @@ When the workflow ends, for any reason, infoRouter sends a POST with JSON to thi
 
 ## View a workflow
 
-Choose **View** from the workflow's menu. It shows the workflow's library, active folder, supervisors and on-end folder, and its steps and tasks on two tabs: **Steps** and **Diagram**.
+Choose **View** from the workflow's menu. It shows the workflow's library, active folder, supervisors (by name) and on-end folder, and its steps and tasks on two tabs: **Steps** and **Diagram**.
 
 ## Copy a workflow
 
@@ -189,7 +189,7 @@ Choose **View** from the workflow's menu. It shows the workflow's library, activ
 3. Choose the **Target library**. The workflow's own library is marked **(source)**.
 4. Click **Copy workflow**.
 
-The steps and tasks are copied with it, and you become its supervisor. A copy in another library gets that library's root as its active folder and no on-end folder.
+The steps and tasks are copied with it, and so are its supervisors. In the same library the copy also keeps the active folder, the on-end folder and each step's on-start folder. A copy in another library gets that library's root as its active folder, no on-end folder and no on-start folders. Supervisor groups of the source library can't supervise a workflow in another library, so they are left out, and infoRouter says how many.
 
 If the copy fails partway, infoRouter says so. The new workflow exists but is incomplete: finish it in the designer or delete it.
 

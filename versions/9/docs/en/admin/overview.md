@@ -41,7 +41,22 @@ For administrators it shows:
 - **Health**: the server's **Version** (with **Up to date** or **Update available**), who it is **Licensed to**, and the state of **Maintenance**.
 - **Quick actions**: links to the pages used most.
 
+Two of the **Next steps** concern people and seats:
+
+- **n of n licensed users in use**: compares the **Author seats in use** with the author seats the license allows. Readers count only when they outnumber the reader seats.
+- **n library members can't open documents**: members whose right in a library is below Read. The note names the library with most of them and says which right they have and where it comes from: **from their own entry**, **from a group's entry**, **from the Library Members entry** or **with no entry that gives them one**. For example: "3 have List from the Library Members entry". The **Review** button opens that library's members.
+
 For the other roles it shows a sentence naming your roles and what you can do with them, **Your roles**, **Quick actions** and, for library managers, **Libraries you manage** with each library's **Documents**, **Folders**, **Checked out** and **Storage**.
+
+## License Manager
+
+**License Manager** (under **License**) shows the license installed on the server. Authors and readers are licensed separately, so its seat figures are:
+
+- **Author seats** and **Reader seats**: what the license allows.
+- **Authors** and **Readers**: the accounts of each kind.
+- **Author seats in use**: the **Authors**, plus any **Readers** beyond the reader seats. This is the number checked against **Author seats**.
+
+It also shows whether **infoRouter Connect** is **Licensed** or **Not licensed**, next to Workflow, Compliance and Anonymous access. A figure the server doesn't send shows a dash.
 
 ## What is in the sidebar
 
