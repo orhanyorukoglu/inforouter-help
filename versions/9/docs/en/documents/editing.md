@@ -35,7 +35,7 @@ To open a document in the editor:
 
 **Edit** is not offered while someone else has the document checked out.
 
-<!-- screenshot: editor-markdown | The editor with a Markdown document open: title, Markdown text on the left, preview on the right, Cancel, Save as Word, Save and Save & Check In at the top right -->
+<!-- screenshot: editor-markdown | The editor with a Markdown document open: title, the formatting toolbar over the Markdown text on the left, preview on the right, Cancel, Save as Word, Save and Save & Check In at the top right -->
 
 ### Web pages
 
@@ -45,7 +45,18 @@ A web page that was made by filling in a form template opens as that form, with 
 
 ### Markdown
 
-You type Markdown on the left and see the result on the right. Under the text, the editor counts lines, words and characters, as it does for plain text.
+You type Markdown on the left and see the result on the right. Long lines wrap on both sides. Under the text, the editor counts lines, words and characters, as it does for plain text.
+
+The toolbar above the text writes the Markdown for you. Select some text, or put the cursor on a line, and click:
+
+| Buttons | What they do |
+|---|---|
+| **Heading**, **Subheading**, **Minor heading** | Make the line a heading of that size. Click the same button again to make it plain text. |
+| **Bold**, **Italic**, **Strikethrough**, **Code** | Format the selected text. With nothing selected, they insert sample text, selected so you can type over it. Click again to take the format off. |
+| **Link** | Makes the selected text a link and selects `url` for you to type the address over. |
+| **Bulleted list**, **Numbered list**, **Quote** | Make each selected line a list item or a quote. Click again to take it off. |
+
+**Bold**, **Italic** and **Link** also have keys: ++ctrl+b++, ++ctrl+i++ and ++ctrl+k++ (++cmd+b++, ++cmd+i++ and ++cmd+k++ on a Mac). Undo (++ctrl+z++, ++cmd+z++ on a Mac) takes back a toolbar change.
 
 When the Markdown reads like a template, a panel above the editor shows the form it would produce and anything in it that does not work. See [Word and Markdown templates](../templates/word-and-markdown-templates.md).
 
