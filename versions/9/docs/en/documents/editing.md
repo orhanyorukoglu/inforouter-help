@@ -7,7 +7,7 @@ help_id: documents.editing
 
 There are two ways to edit a document without downloading it first:
 
-- **In the Document Library.** Web pages, Markdown, plain text and a few data formats open in the Document Library's own editor.
+- **In the Document Library.** Web pages made in the Document Library, Markdown, plain text and a few data formats open in the Document Library's own editor. A web page that was uploaded as a file (an `.html` or `.htm` file from your computer) does not: check it out and download it instead, since the editor would keep only part of it.
 - **In Microsoft Office.** Word, Excel, PowerPoint and Visio files open in the Office program installed on your computer, and every save goes straight back to infoRouter.
 
 For any other file, check it out, download it, edit it on your computer and check it back in (see [Checking documents out and in](check-out-and-check-in.md)).
