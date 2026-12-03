@@ -94,7 +94,7 @@ The filter narrows the list to what is in this folder. It does not look in subfo
 2. Fill in one or more of:
     - **Containing text**: words in the document's content.
     - **Named**: words in the name.
-    - **Search for**: **Documents & folders**, **Documents only** or **Folders only**.
+    - **Search for**: **Documents or folders**, **Documents only** or **Folders only**.
     - **Document types**: one of the library's document types, or **Any**.
     - **Format**: a file format, or **Any**. The most used formats are listed first, under **Common formats**.
 3. Click **Filter**, or press Enter in a text box.

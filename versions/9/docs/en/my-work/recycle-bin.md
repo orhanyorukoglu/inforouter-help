@@ -11,7 +11,7 @@ Disposing of documents is different: disposal is permanent, and disposed items d
 
 ## Open your recycle bin
 
-Click the trash can icon (**My recycle bin**) in the top bar. The **My Recycle Bin** page opens.
+Click the trash can icon (**My Recycle Bin**) in the top bar. The **My Recycle Bin** page opens.
 
 The icon is not shown on a phone.
 

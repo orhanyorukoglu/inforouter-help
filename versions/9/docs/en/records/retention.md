@@ -22,7 +22,7 @@ The schedules themselves are defined by an administrator in the Control Panel. I
 4. Under **Schedule**, click **Choose a schedule…** and pick one (see [Choose a schedule](#choose-a-schedule)).
 5. If you selected folders, decide under **Cascade to folder contents** how far the schedule reaches:
     - **Include subfolders**: also put the folders inside each selected folder on the schedule.
-    - **Include documents inside folders**: also put the documents inside each selected folder on it.
+    - **Include documents**: also put the documents inside each selected folder on it.
 
     These apply to what is inside the selected folders. Documents you selected yourself always get the schedule.
 6. Click **Apply**.
@@ -36,7 +36,7 @@ The button shows the progress as it works, for example **Applying… 3/10**. Whe
 1. Select the documents and folders.
 2. On the **Advanced** menu, choose **Retention schedule**.
 3. Under **Action**, choose **Remove schedule**.
-4. If you selected folders, choose under **Cascade removal to folder contents** whether to remove it from their subfolders (**Include subfolders**) and documents (**Include documents inside folders**) as well.
+4. If you selected folders, choose under **Cascade removal to folder contents** whether to remove it from their subfolders (**Include subfolders**) and documents (**Include documents**) as well.
 5. Click **Apply**.
 
 ## Choose a schedule
@@ -76,7 +76,7 @@ To change the schedule:
 2. Pick a schedule, or pick **None** to remove the one the document has. Click **OK**.
 3. A preview of the new schedule appears, marked **Pending — click Apply to save**. Click **Apply**.
 
-To take the document off its schedule, click **Remove retention** and confirm with **Remove**. The document is then governed by no retention schedule.
+To take the document off its schedule, click **Remove schedule** and confirm with **Remove**. The document is then governed by no retention schedule.
 
 ## See and change a folder's schedule
 

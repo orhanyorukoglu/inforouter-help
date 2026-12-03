@@ -84,7 +84,7 @@ A library manager sees **Libraries**, listing only the libraries they manage. Wh
 A library manager:
 
 - manages the library's members, and the users and groups that are local to it. They cannot change global users or global groups;
-- always reads the library's policies, but saves them only while **Allow library managers to edit policies** is on in **Application Parameters**;
+- always reads the library's policies, but saves them only while **Library managers edit policy** is on in **Application Parameters**;
 - cannot add or remove the library's managers, not even for their own library.
 
 ## Appoint someone to a role

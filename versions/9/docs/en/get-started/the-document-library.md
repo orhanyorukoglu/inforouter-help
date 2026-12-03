@@ -27,7 +27,7 @@ The icons on the right:
 | **Control Panel** | Opens the Control Panel in its own window. |
 | **Tasks** | Your tasks. Greyed out, with the reason in its tooltip, when tasks are not licensed on your installation. See [Tasks](../tasks/overview.md). |
 | **Clipboard** | Opens the clipboard. The badge shows how many items are on it. See [The clipboard](../library/clipboard.md). |
-| **My recycle bin** | The items you deleted. See [Recycle bin](../my-work/recycle-bin.md). |
+| **My Recycle Bin** | The items you deleted. See [Recycle bin](../my-work/recycle-bin.md). |
 | **My download queue** | Documents you queued for download. See [Downloading documents](../documents/downloading.md). |
 | **Activity** | Reports on work running in the background, such as enhancements. It shows how many entries are new. |
 

@@ -38,7 +38,7 @@ If the property set is saved but the type is refused, infoRouter tells you. The 
 
 1. In the list, select the documents, folders, or both.
 2. Choose **Document type** from the **Advanced** menu, or press ++alt+t++.
-3. In the **Set document type** window, choose a type from **Document type**. **Generic (clear assignment)** removes the type.
+3. In the **Set document type** window, choose a type from **Document type**. **Generic document** removes the type.
 4. Click **Apply**.
 
 When you select folders, infoRouter looks through them and their subfolders first, and tells you how many documents it will change. Every document found gets the type.

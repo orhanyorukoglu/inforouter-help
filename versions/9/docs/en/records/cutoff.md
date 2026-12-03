@@ -37,7 +37,7 @@ If you select several items to move or delete and any of them is cut off, the wh
 1. In the list, select the documents and folders.
 2. Open the **Advanced** menu and choose **Cutoff date** (shortcut <kbd>Alt</kbd>+<kbd>O</kbd>).
 3. In the **Set cutoff date** dialog, under **Action**, choose **Set date**.
-4. Enter the **Cut-off date**.
+4. Enter the **Cutoff date**.
 5. If you selected folders, choose the **Folder scope**:
     - **Apply to subfolders**: also set the date on every folder below.
     - **Apply to documents in folders**: also set the date on the documents inside, so the folders are closed in the same pass.

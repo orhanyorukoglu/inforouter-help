@@ -84,6 +84,8 @@ When nothing has happened for a while, the **Are you still there?** window appea
 
 If the countdown runs out, the sign-in screen opens with **You were signed out because your session timed out. Sign in to carry on.**
 
+Signing out in the Control Panel, Portals or another tab signs you out here too, and the sign-in screen says **You signed out in another app or tab. Sign in to carry on.** Signing in again in any of them signs this tab back in when you return to it.
+
 ## When infoRouter asks for your password again
 
 Your administrator can have infoRouter ask for your password again before some actions: deleting documents, folders or libraries, disposing of items, changing security or owners, classifying, and approving or rejecting a task. It asks when you last entered your password more than a set time ago: between one and five minutes by default, depending on the action.
