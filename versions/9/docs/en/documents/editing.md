@@ -22,7 +22,7 @@ These files open in the editor:
 |---|---|
 | Web pages (.html, .htm) | A formatted text editor with a toolbar |
 | Markdown (.md) | The Markdown text, with a preview beside it |
-| Plain text (.txt) | A text editor, with the same formatting toolbar as Markdown |
+| Plain text (.txt) | A text editor |
 | Data files (.json, .xml, .yaml, .yml) | A code editor |
 | Log files (.log) | Read only: you can look, not change |
 
@@ -59,10 +59,6 @@ The toolbar above the text writes the Markdown for you. Select some text, or put
 **Bold**, **Italic** and **Link** also have keys: ++ctrl+b++, ++ctrl+i++ and ++ctrl+k++ (++cmd+b++, ++cmd+i++ and ++cmd+k++ on a Mac). Undo (++ctrl+z++, ++cmd+z++ on a Mac) takes back a toolbar change.
 
 When the Markdown reads like a template, a panel above the editor shows the form it would produce and anything in it that does not work. See [Word and Markdown templates](../templates/word-and-markdown-templates.md).
-
-### Plain text
-
-The plain text editor has the same toolbar and keys as the Markdown editor (see above), and long lines wrap. A text file has no preview: the formatting stays in the file as the Markdown characters it types, such as `**bold**` or `# Heading`.
 
 ### Saving your changes
 
