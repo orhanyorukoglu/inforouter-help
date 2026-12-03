@@ -56,7 +56,7 @@ At the top right of the editor:
 | Button | What it does |
 |---|---|
 | **Cancel** | Leaves the editor without saving. If you changed anything, infoRouter asks first. |
-| **Save** | Saves your changes and takes you back to the folder. |
+| **Save** | Saves your changes as a new version and takes you back to the folder. A text, Markdown or code file stays checked out to you. A web page is checked in by the save. |
 | **Save & Check In** | Saves your changes, checks the document in and takes you back to the folder. |
 | **Save as Word** | Markdown only. Saves the text as a new Word document in the same folder (see below). |
 
