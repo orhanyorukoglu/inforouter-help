@@ -34,7 +34,7 @@ Only **Word** and **Markdown** templates can be used. An HTML form is not filled
 
 1. Check the values that were filled in, and fill in the rest. Fields marked * are required.
 2. **Save in** shows the folder the reply goes to: the folder of the document you are answering. Click **Change…** to choose another folder in **Save the response in**.
-3. Change the **Document name** if you need to. The reply is saved as a Word (.docx) document.
+3. Change the **Document name** if you need to. It starts with the name of the document you are answering, followed by **-response**, so the reply sorts beside it: a reply to **WCC-001.pdf** is **WCC-001-response.docx**. If that name is already in the folder, the next free number is added (**WCC-001-response2**, **WCC-001-response3**, and so on). The reply is saved as a Word (.docx) document.
 4. Click **Save**.
 
 infoRouter puts your values into the template, saves the reply in the folder, copies the properties and adds the link. It then opens the folder and the reply.
@@ -51,7 +51,7 @@ A Markdown template opens on the fill-in screen. The **Responding to** box shows
 - **Create document** opens **Document metadata**, then saves the reply as a Markdown document in the folder.
 - **Continue in editor** opens the filled-in text in the Markdown editor, so you can change it before you save.
 
-Either way, the reply gets the document's properties and the **Related** link when it is saved. **Save as Word** is not offered when you respond.
+The reply is named as a Word reply is, from the document you are answering (**WCC-001-response.md**, then **WCC-001-response2.md** and so on), whatever name the template would give a new document. Either way, the reply gets the document's properties and the **Related** link when it is saved. **Save as Word** is not offered when you respond.
 
 ## When no fields match
 
