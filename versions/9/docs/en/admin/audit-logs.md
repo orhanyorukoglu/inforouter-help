@@ -31,7 +31,7 @@ The grid shows the entries newest first. Click a column heading to sort by it.
 | Log | What it records |
 |---|---|
 | **Check-ins** | Documents checked in. |
-| **Checkouts** | Every check-out, with the document, who checked it out and when. A document checked out twice is listed twice, and checking it back in does not remove it, so this is a history, not a list of what is checked out now. This log has no period: the date range box is not shown. |
+| **Checkouts** | Every check-out, with the document, who checked it out and when. A document checked out twice is listed twice, and checking it back in does not remove it, so this is a history, not a list of what is checked out now. Like the other logs, it shows the period you choose. |
 | **Deletes** | Documents and folders deleted. An **Action** column says what became of each one: **In recycle bin**, **Deleted for good** or **Restored**. |
 | **New documents and folders** | Documents and folders created. A **Type** box lets you show **All types**, **Documents** or **Folders**. |
 | **New versions** | New versions of documents. |
