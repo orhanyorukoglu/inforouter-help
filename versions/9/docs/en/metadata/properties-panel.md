@@ -12,7 +12,7 @@ Every document has properties: its name and description, who owns it, when it wa
 Do one of these:
 
 - Open the document's row menu (☰) and choose **Properties**.
-- Select the document and press **Alt+Enter**.
+- Select the document and press **Alt+Enter** (**⌥↵** on a Mac).
 - While you view a document, click the **View properties** button (the "i" icon) at the top of the pane.
 
 The pane is headed **Document properties**, with the document's name under it.

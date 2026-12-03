@@ -22,7 +22,7 @@ Guests do not have a **My work** block, so they have no recent documents list.
 
 ## What the list shows
 
-The list holds documents only, never folders. The server decides how many documents it keeps; your administrator sets that number.
+The list holds documents only, never folders. It keeps your most recent documents, up to a number set on the infoRouter server: 20 unless it was changed there. There is no setting for it in the Control Panel.
 
 | Column | What it means |
 |---|---|

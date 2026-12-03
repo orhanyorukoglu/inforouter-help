@@ -15,7 +15,7 @@ You can change the owner of one item from its properties, or of several at once 
 ## Change the owner of one document
 
 1. Open the document's properties.
-2. On the **General** tab, click **Edit** on the general properties card.
+2. On the **General** tab, click **Edit** on the **General** card.
 3. Beside **Owner**, click **Change…**.
 4. Choose the new owner (see [Choose the new owner](#choose-the-new-owner)).
 5. Click **Change owner**.

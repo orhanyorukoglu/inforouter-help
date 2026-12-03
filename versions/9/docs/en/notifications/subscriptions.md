@@ -66,7 +66,7 @@ The **Subscribers** tab is not shown to guests.
 
 Items you were not subscribed to are left as they are. A subscription you have through a group is not affected: you keep being notified until the group is unsubscribed.
 
-**Unsubscribe** is only offered when at least one selected item is one you are subscribed to. **Subscribe** and **Unsubscribe** share the **Shift+F** shortcut, because only one of the two is offered at a time.
+**Unsubscribe** is only offered when at least one selected item is one you are subscribed to. **Subscribe** and **Unsubscribe** share the **Shift+F** shortcut (the menu shows it as **⇧F**), because only one of the two is offered at a time.
 
 You can also unsubscribe from one item on its **Subscribers** tab: the button reads **Unsubscribe** while you are subscribed.
 
