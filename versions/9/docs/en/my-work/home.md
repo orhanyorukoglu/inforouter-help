@@ -83,6 +83,8 @@ The **At a glance** card shows your counts. Click a row to open the list it coun
 | **Checked out** | [Documents checked out to you](checked-out.md). |
 | **Documents** | [Documents you own](my-documents.md). |
 | **Folders** | Folders you own, in the same view. |
+| **Favorites** | [Your favorites](favorites.md). The count is your favorite documents plus your favorite folders. |
+| **Recent** | [Documents you opened lately](recent.md). This row has no count. |
 
 **Overdue** and **Due today** appear only if your installation includes workflows. A count infoRouter could not get shows **—**.
 

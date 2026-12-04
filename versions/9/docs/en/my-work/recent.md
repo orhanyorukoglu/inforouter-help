@@ -14,6 +14,8 @@ help_id: my-work.recent
 
 If the **My work** block is folded away, click **Show my views** beside its heading first.
 
+On [Home](home.md), you can also click **Recent** in the **At a glance** card.
+
 **Recent** has no number beside it, unlike some of the other rows in **My work**.
 
 <!-- screenshot: my-work-recent | The Recent Documents view with several documents from different libraries, the My work block in the left rail with Recent visible -->

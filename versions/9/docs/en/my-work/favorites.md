@@ -9,7 +9,7 @@ Favorites are the documents and folders you mark to find again quickly. They are
 
 ## Open your favorites
 
-In the library rail, under **My work**, click **Favorites**. The **My Favorites** list opens.
+In the library rail, under **My work**, click **Favorites**. The **My Favorites** list opens. On [Home](home.md), you can also click **Favorites** in the **At a glance** card.
 
 When you have favorites, the rail shows how many beside **Favorites**. The count is the number of documents plus the number of folders.
 
