@@ -29,7 +29,7 @@ The label changes on its own: with one document selected it reads **Download**, 
 The server builds one zip file and your browser saves it.
 
 !!! note "Limits on a zip"
-    Your administrator can limit how many documents, and how much in total, one zip may hold. When a selection is over the limit, infoRouter shows **Zip download failed.** with the server's reason and, where it can read it, the limit. Select fewer items and try again.
+    Your administrator can limit how many documents, and how much in total, one zip may hold. When a selection is over the limit, infoRouter shows **Zip download failed.** with the server's reason and, where it can read it, the limit. Select fewer items and try again. If your administrator has switched zip downloads off, the message says so.
 
 If the server leaves some items out of the zip, the zip is still saved. A message then says how many items were left out and lists each one with the server's reason.
 

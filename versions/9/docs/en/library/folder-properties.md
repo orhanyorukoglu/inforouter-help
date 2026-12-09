@@ -125,7 +125,7 @@ Folder rules decide what may be done in a folder. The **Rules** tab shows them i
 1. On the **Rules** tab, click **Edit**.
 2. Set each rule under **Permissions** to **Allows** or **Disallows**.
 3. In **File extensions**, type `*` for all types, or a list separated by commas, for example `.pdf,.docx,.xlsx`.
-4. Under **Auto prompt property set**, choose a **Property set**, or **None**.
+4. Under **Auto prompt property set**, choose a **Property set**, or **None**. The list offers only the property sets this folder's library may use. A set already chosen stays in the list.
 5. To give the subfolders the same changes, turn on **Include subfolders**. It appears once you have changed something.
 6. Click **Save**.
 

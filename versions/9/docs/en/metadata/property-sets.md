@@ -63,6 +63,8 @@ When you edit a set, a value that is no longer in the field's list stays as one 
 
 Required fields are checked as when you add a set. If the save is refused, the server's reason appears in the window.
 
+Each row keeps its number, also after an earlier row is deleted. If the server sends a row without its number, the card shows **The server sent no row number, so it can't be changed here.** in place of **Edit** and **Delete**.
+
 ## Delete a property set
 
 1. In the **Custom properties** card, click **Delete** on the set.

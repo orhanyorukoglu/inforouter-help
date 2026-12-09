@@ -30,7 +30,7 @@ Under the password form, after **or**, are two more ways in:
 - **Continue with Google** opens Google's sign-in. Choose your Google account.
 - **Continue with Microsoft** opens a Microsoft sign-in window. Sign in with your work or school account.
 
-infoRouter then signs you in as the infoRouter user that account belongs to. If it refuses, the reason is shown at the top of the card.
+infoRouter then signs you in as the infoRouter user that account belongs to. If it refuses, the reason is shown at the top of the card, for example when no infoRouter user has that account's email address.
 
 Both buttons are always shown. A button that is greyed out is not set up for your installation: point at it to see why. Your administrator sets these up (see [Authentication](../admin/authentication.md)). If the sign-in screen could not load these settings, it says **Google and Microsoft sign-in could not be loaded.** Signing in with your username and password still works.
 

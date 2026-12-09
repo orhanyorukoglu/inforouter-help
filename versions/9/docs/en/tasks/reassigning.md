@@ -30,7 +30,7 @@ The **Reassign task** window opens (**Reassign tasks** for several). Then:
 
 A message confirms who now holds the task. If the person you picked forwards their tasks to someone else (for example while they are away), the task goes to that person instead, and the message says so.
 
-If some of several tasks could not be reassigned, the window stays open and lists each one with the reason infoRouter gave. The others are already reassigned.
+If some of several tasks could not be reassigned, the window stays open and lists each one with the reason infoRouter gave. The others are already reassigned. The task list behind the window is refreshed, so a task someone completed, dropped or reassigned in the meantime no longer shows as open; the reason says how it was closed.
 
 In the side pane, **Reassign** is greyed out for a task that is completed, dropped or already reassigned. If your installation's licence does not allow new workflow work, reassigning is greyed out everywhere; hover over the button to see why.
 
