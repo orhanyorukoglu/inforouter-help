@@ -63,9 +63,15 @@ Choose the type in **Document type**, or **Generic document** for none. A docume
 
 ### Document properties
 
-This card appears when the folder asks every document for a property set, or when the chosen document type requires one. Fill in the fields. Fields marked **Required** must be filled in before you can apply.
+This card shows every property set the document already has, each in its own box, the same as in the properties panel. Each box has its own buttons, which save at once, without **Apply changes**:
 
-If the document already has values, you can edit them. Values extracted by infoRouter Connect are marked as such. Saving the property set is also what marks Connect's values as reviewed. See [Property sets](../metadata/property-sets.md).
+- **Approve**, on a set filled in by infoRouter Connect that shows **Awaiting review**: the values are right. The set is saved as it is and marked **Reviewed**.
+- **Edit**: change the values, then click **Save property set**. Saving is also the review.
+- **Delete**: remove the set's values from the document.
+
+A document that was moved earlier in this review shows its sets without the buttons.
+
+When the folder asks every document for a property set, or the chosen document type requires one, and the document does not have it yet, its fields appear below the boxes. Fill them in. Fields marked **Required** must be filled in before you can apply; **Apply changes** adds the set. See [Property sets](../metadata/property-sets.md#values-filled-in-by-inforouter-connect).
 
 ### Retention and disposition
 
