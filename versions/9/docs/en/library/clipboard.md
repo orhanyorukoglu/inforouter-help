@@ -7,7 +7,7 @@ help_id: library.clipboard
 
 The clipboard is a list you build up as you work. Add documents and folders to it from different folders, libraries or search results, then act on all of them at once: copy or move them to one place, download them, delete them, and more.
 
-The clipboard is kept in your browser tab and emptied when you sign out. It is not available on a phone or to guests.
+The clipboard is kept in this browser, for you only. It stays when you close the tab, restart the browser or sign out, until you empty it with **Clear all**. Another person signing in on the same browser sees their own clipboard, not yours. It is not available on a phone or to guests.
 
 <!-- screenshot: clipboard-drawer | the Clipboard panel open on the right, holding three documents and one folder from different folders, Clipboard actions expanded -->
 
