@@ -34,7 +34,7 @@ The actions apply to the items you tick. Tick the boxes beside items to choose t
 
 ## Clipboard actions
 
-Click **Clipboard actions** at the bottom of the panel to show the actions. It shows how many ticked items they will apply to. When you open a clipboard that holds items, the bar briefly lights up to show where the actions are. On an empty clipboard, or with no items ticked, the actions are shown but unavailable.
+Click **Clipboard actions** at the bottom of the panel to show the actions. It shows how many ticked items they will apply to. When you open a clipboard that holds items, the actions slide halfway open and back down, and the bar lights up, to show where they are. On an empty clipboard, or with no items ticked, the actions are shown but unavailable.
 
 | Action | What it does |
 |---|---|
