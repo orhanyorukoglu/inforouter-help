@@ -30,11 +30,11 @@ Each item shows its name and the folder it is in. Click **Remove from clipboard*
 
 ## Choose what to act on
 
-With nothing ticked, the actions apply to every item on the clipboard (**acting on all**). Tick the boxes beside items to act on those only. **Select all** ticks every item, and **Clear selection** unticks them.
+The actions apply to the items you tick. Tick the boxes beside items to choose them; **Select all** ticks every item, and **Clear selection** unticks them. With nothing ticked (**none selected**), every action except **Clear all** is unavailable.
 
 ## Clipboard actions
 
-Click **Clipboard actions** at the bottom of the panel to show the actions. It shows how many items they will apply to. When you open a clipboard that holds items, the bar briefly lights up to show where the actions are. On an empty clipboard the actions are shown but unavailable.
+Click **Clipboard actions** at the bottom of the panel to show the actions. It shows how many ticked items they will apply to. When you open a clipboard that holds items, the bar briefly lights up to show where the actions are. On an empty clipboard, or with no items ticked, the actions are shown but unavailable.
 
 | Action | What it does |
 |---|---|
@@ -48,7 +48,7 @@ Click **Clipboard actions** at the bottom of the panel to show the actions. It s
 | **Properties** | Opens the properties of a document. Tick exactly one document first. |
 | **Go there** | Opens the item's place in the library: a folder opens itself, a document opens the folder it is in. Tick exactly one item first. |
 | **Delete** | Deletes the items from infoRouter. Confirm with **Delete** in **Delete items**. |
-| **Clear all** | Empties the clipboard. The items stay in infoRouter. With more than three items, confirm with **Clear** in **Clear clipboard**. |
+| **Clear all** | Empties the clipboard, whatever is ticked. The items stay in infoRouter. With more than three items, confirm with **Clear** in **Clear clipboard**. |
 
 !!! warning "Delete is not Clear all"
     **Delete** removes the items from infoRouter itself and cannot be undone. To empty the clipboard only, use **Clear all**.
