@@ -30,7 +30,7 @@ The list holds documents only, never folders. It keeps your most recent document
 |---|---|
 | **Name** | The document's name. Click it to open the document. |
 | **Size** | The file size. |
-| **Path** | The folder the document is in. The list spans libraries, so this tells you where each document lives. |
+| **Path** | The folder the document is in. The list spans libraries, so this tells you where each document lives. Click it to open that folder. |
 | **Created** | When the document was created. Point at the date to see it in full, with the time. |
 | **Modified** | When it was last changed. Point at the date to see it in full, with the time. |
 | **Owner** | Who owns the document. |

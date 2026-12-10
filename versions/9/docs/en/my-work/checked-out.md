@@ -26,7 +26,7 @@ Click **Back**, top left, to return to where you came from.
 |---|---|
 | **Name** | The document's name. |
 | **Size** | The file size. |
-| **Path** | The folder the document is in. The list spans libraries, so this tells you where each document lives. |
+| **Path** | The folder the document is in. The list spans libraries, so this tells you where each document lives. Click it to open that folder. |
 | **Created** | When the document was created. Point at the date to see it in full, with the time. |
 | **Modified** | When it was last changed. Point at the date to see it in full, with the time. |
 | **Owner** | Who owns the document. |
@@ -46,7 +46,7 @@ The documents leave the list, and other people can check them out again. If some
 
 ## Check a document in
 
-Checking in uploads your changed file as a new version, one document at a time. Go to the document's folder (shown in **Path**) and check it in there. See [Checking documents out and in](../documents/check-out-and-check-in.md).
+Checking in uploads your changed file as a new version, one document at a time. Go to the document's folder (click its **Path**) and check it in there. See [Checking documents out and in](../documents/check-out-and-check-in.md).
 
 ## Download documents
 

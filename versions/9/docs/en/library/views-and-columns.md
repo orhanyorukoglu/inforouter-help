@@ -34,7 +34,7 @@ A folder shows these columns:
 | **Owner** | Who owns the item. |
 | **Status** | What is going on with a document, for example **Checked out**, **Unpublished**, **Needs review**, **Enhancing** or the stage of its workflow. A classified document shows its marking here too, for example **Classified:** followed by the level on hover. In search results it also says where the match was found (see [Search overview](../search/overview.md)). When not all fit, the rest are counted as **+N**. |
 
-Search results and your own lists (for example your checked-out documents or your recycle bin) also have a **Path** column: the folder each item is in. In search results the path is a link: click it to close the search and open that folder. In the recycle bin the column is called **Original path**. After an advanced search by a custom property set, each field of that set gets a column too.
+Search results and your own lists (for example your checked-out documents or your recycle bin) also have a **Path** column: the folder each item is in. The path is a link: click it to open that folder (from search results, this closes the search). In the recycle bin the column is called **Original path** and is not a link. After an advanced search by a custom property set, each field of that set gets a column too.
 
 The columns are fixed: there is no choice of which columns to show. You can change how wide they are by dragging the edge between two column headers.
 
