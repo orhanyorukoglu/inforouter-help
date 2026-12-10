@@ -35,8 +35,8 @@ The title beside **Back** says which list you are looking at and how many items 
 | **Name** | The document's or folder's name. |
 | **Size** | The file size. |
 | **Path** | The folder it is in. The list spans libraries, so this tells you where each item lives. |
-| **Created** | When it was created. |
-| **Modified** | When it was last changed. |
+| **Created** | When it was created. Point at the date to see it in full, with the time. |
+| **Modified** | When it was last changed. Point at the date to see it in full, with the time. |
 | **Owner** | Who owns it. |
 | **Status** | The document's state, for example **Checked out**, **Unpublished** or a workflow step. |
 

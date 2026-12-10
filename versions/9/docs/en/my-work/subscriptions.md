@@ -27,8 +27,8 @@ The list holds folders and documents from every library, with these columns:
 | **Name** | The document or folder name. |
 | **Size** | The file size of a document. |
 | **Path** | The folder the item is in, since the list spans libraries. |
-| **Created** | When the item was created. |
-| **Modified** | When it was last changed. |
+| **Created** | When the item was created. Point at the date to see it in full, with the time. |
+| **Modified** | When it was last changed. Point at the date to see it in full, with the time. |
 | **Owner** | Who owns it. |
 | **Status** | The same status as in a folder listing, for example checked out or in a workflow. |
 

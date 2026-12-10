@@ -29,8 +29,8 @@ A folder shows these columns:
 |---|---|
 | **Name** | The folder or document name. |
 | **Size** | The file size of a document. |
-| **Created** | When the item was created. |
-| **Modified** | When the item was last changed. |
+| **Created** | When the item was created. Point at the date to see it in full, with the time. |
+| **Modified** | When the item was last changed. Point at the date to see it in full, with the time. |
 | **Owner** | Who owns the item. |
 | **Status** | What is going on with a document, for example **Checked out**, **Unpublished**, **Needs review**, **Enhancing** or the stage of its workflow. A classified document shows its marking here too, for example **Classified:** followed by the level on hover. In search results it also says where the match was found (see [Search overview](../search/overview.md)). When not all fit, the rest are counted as **+N**. |
 
