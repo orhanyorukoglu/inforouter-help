@@ -49,7 +49,9 @@ Each field looks the way your administrator set it up:
 | Check box | Tick it for yes, clear it for no. |
 | Drop-down list or list box | Choose a value, or **Not set**. |
 | Radio buttons | Choose one. **Not set** is offered when the field is not required. |
-| Lookup | Type in **Filter…** to narrow a long list, then choose a value. If nothing matches, the field says **Nothing matches the filter.** |
+| Lookup | Click **Choose…**. A window lists the lookup's rows with all their columns. Type in the search box to narrow them, click a row, then click **Use** (or double-click the row). Click **×** beside the field to clear it. |
+
+A lookup row can fill more than its own field. Each column named after another field of the set fills that field too, and clearing the lookup empties them. A row that can't be used is greyed. Point at it to see why, for example when a value is too long for the field it fills.
 
 If a lookup's list has not been set up yet, the field is a text box and says **Its list of values has not been set up, so it is typed in.** If the list can't be read, the field is also a text box. It gives the reason, followed by **It is typed in.**
 
