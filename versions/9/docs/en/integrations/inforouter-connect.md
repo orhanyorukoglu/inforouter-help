@@ -32,7 +32,7 @@ A folder can have infoRouter Connect process every document uploaded, checked in
 
 Only an administrator or a manager of the library can change these settings. Other signed-in users can see them but not change them.
 
-A folder that is set up shows **infoRouter Connect ON** at the right of its path. Point at it to see what it does, and click it to open the folder's **Connect** tab.
+A folder that is set up shows **infoRouter Connect ON** at the right of its path. Point at it to see what it does, and click it to open the folder's **Connect** tab. When the list is narrow, for example with a document open beside it, it shows only the Connect icon, and the folders above the current one fold into **…**, which lists them.
 
 ## See every folder that uses Connect
 
