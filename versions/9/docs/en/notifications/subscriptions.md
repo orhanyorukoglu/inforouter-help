@@ -111,6 +111,16 @@ A group stays subscribed even when all its events are switched off. To stop its 
 
 The group's members stop being notified about the item. Anyone who is also subscribed in person stays subscribed.
 
+## Send a document to its subscribers
+
+**Send to subscribers**, in a document's **Subscribers** tab, e-mails everyone subscribed to the document's changes about it now, without waiting for the document to change. Use it to draw attention to a document that matters.
+
+1. Open the document's properties and its **Subscribers** tab.
+2. Click **Send to subscribers**. The confirmation says how many people and groups will get it.
+3. Click **Send**.
+
+Only subscribers who follow the **Change** event get it; each subscribed group is sent to its members, and disabled accounts get nothing. When nobody follows the document's changes, the button is greyed out and says so. If the server refuses, for example because subscription notifications are switched off, its reason stays in the window.
+
 ## See also
 
 - [Notifications](overview.md)
