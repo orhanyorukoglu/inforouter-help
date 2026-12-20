@@ -36,6 +36,15 @@ From there you can:
 - **Download this version**, to get that exact file.
 - **Publish this version**, to make it the current version readers get. Not offered for the version that is already current, for e-mail messages, or when you are signed in as a guest.
 
+## Verify a version's checksum
+
+**Verify**, beside a checksum, asks infoRouter whether the stored file still matches the checksum recorded when the version was saved. It is beside every checksum in **Version history**, in a version's details, and beside **Latest version checksum** in the document's properties.
+
+- **Intact**: the stored file is exactly as it was saved.
+- **Does not match**: the stored file has changed since it was saved. It may be damaged, or have been changed outside infoRouter; tell your administrator.
+
+If the check cannot be made, the server's reason is shown beside the button, and you can try again.
+
 ## Add or edit a version comment
 
 You can add or change the comment on versions you checked in yourself. Click the pencil beside the version (**Add a version comment** or **Edit your version comment**).
