@@ -67,13 +67,13 @@ Undo checkout releases the document without saving a new version. Any changes yo
 
 ### Release someone else's check-out
 
-An administrator, or a manager of the document's library, can release a check-out someone else holds. Use it when a colleague is away and the document is needed.
+Anyone with full control of the document can release a check-out someone else holds. Administrators and the managers of the document's library always have full control. Use it when a colleague is away and the document is needed.
 
 1. Open the document's menu (☰) and choose **Undo checkout (held by** *name***)**, or select the document and choose **Undo checkout** from the **Edit** menu.
 2. The window names the person who has the document checked out. Their changes that are not checked in are not saved to infoRouter, and they can no longer check the document in.
 3. Click **Undo checkout**.
 
-In search results, only administrators are offered this. Everyone else sees **Undo checkout** greyed out in the **Edit** menu on a document someone else has checked out, with the reason. If infoRouter refuses the release, it says why.
+Without full control, **Undo checkout** is not in the document's menu, and in the **Edit** menu it is greyed out with the reason. If infoRouter refuses the release, it says why.
 
 ## Keyboard shortcuts
 

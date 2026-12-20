@@ -31,7 +31,7 @@ Where an item has a keyboard shortcut, the shortcut is printed beside it. The sh
 | **Delete** | Deletes the item. See [Deleting documents](deleting.md). | Documents and folders |
 | **Check out** | Locks the document so you can work on a new version. See [Checking documents out and in](check-out-and-check-in.md). | Documents nobody has checked out |
 | **Check in** | Uploads your new version and releases the lock. | Documents you have checked out |
-| **Undo checkout** | Releases your lock without adding a version. Administrators and library managers also see **Undo checkout (held by** *name***)** on someone else's check-out. | Documents you have checked out |
+| **Undo checkout** | Releases your lock without adding a version. With full control of a document you also see **Undo checkout (held by** *name***)** on someone else's check-out. | Documents you have checked out |
 | **Edit** | Opens the document for editing. For HTML, text, Markdown, JSON, XML, YAML and log files this is the editor in your browser. For Word, Excel and PowerPoint files it opens the file in that application on your computer, and the hover text names it (for example **Opens in Word on this computer**). See [Editing documents](editing.md) and [Editing in Office](../integrations/editing-in-office.md). | Documents that are not checked out by someone else |
 | **Add comment** | Adds a comment to the document. See [Comments](comments.md). | Documents |
 | **Add to** › **Clipboard** | Puts the item on your clipboard. See [The clipboard](../library/clipboard.md). | Documents and folders |
@@ -59,7 +59,7 @@ Some documents leave items out of the menu altogether:
 - **E-mail messages** (.eml, .msg): their content can't be changed, so there is no **Check out**, **Check in**, **Edit** or **Edit URL**. **Undo checkout** stays, to release an old lock. See [E-mail and attachments](e-mail-and-attachments.md).
 - **Cut-off documents**: no **Rename**, **Move to…**, **Delete**, **Check out**, **Check in**, **Edit** or **Edit URL**. A cut-off folder cannot be renamed, moved or deleted. See [Cut-off](../records/cutoff.md).
 - **Documents in an archive library** cannot be checked out. See [Archive libraries](../records/archive-libraries.md).
-- **Documents checked out by someone else**: no **Edit** or **Check in** for you, and no **Undo checkout** unless you are an administrator or a manager of the library (see [Release someone else's check-out](check-out-and-check-in.md#release-someone-elses-check-out)).
+- **Documents checked out by someone else**: no **Edit** or **Check in** for you, and no **Undo checkout** unless you have full control of it (see [Release someone else's check-out](check-out-and-check-in.md#release-someone-elses-check-out)).
 
 ## Signed in as a guest
 
