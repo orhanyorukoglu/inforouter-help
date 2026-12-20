@@ -23,6 +23,7 @@ The task opens in the side pane. At the top are the document's name, the task's 
 | **Open document** | Opens the task's document. Opening it is what meets a **Read** requirement. |
 | **Change due date** | Moves the due date. Shown as **Change finish date** once the task is completed. Available only if the task allows it; hover over the button to see why it is not. |
 | **Reassign** | Hands the task to someone else. See [Reassigning tasks](reassigning.md). |
+| **Create associated task** | Opens **Create task** on the same document, to ask someone else for related work. When you create the task or cancel, you come back here. See [Creating tasks](creating.md). |
 | **Mark complete** | Completes the task once its requirements are met. |
 | **Drop task** | Drops the task. Only for tasks assigned directly on a document: **Workflow tasks can't be dropped, only ad-hoc tasks.** |
 
