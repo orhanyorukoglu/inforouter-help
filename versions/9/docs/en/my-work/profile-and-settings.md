@@ -22,6 +22,7 @@ The **User properties** window opens. It is named for you and shows your usernam
 - **Library memberships**
 - **User groups**
 - **Task redirection**, when your installation has the Workflow module.
+- **Mapped drives**, when your installation allows editing over WebDAV.
 
 Click the refresh button at the top, beside the help and close buttons, to read your profile from the server again, for example after an administrator has changed it.
 
@@ -113,6 +114,14 @@ If you pick someone else for a redirection that is already set, the tasks alread
 To end your redirection, click **Edit**, then **Remove**, and confirm with **Remove**. Your new tasks come to you again.
 
 If infoRouter refuses a change, for example because the person you picked is redirecting their own tasks in the same period, it says why.
+
+## Mapped drives
+
+**Mapped drives** lists the drives you have mapped in Windows File Explorer to reach your infoRouter documents. Each one shows its address, when it started, when it was last used, when it expires and the network address it was started from. **Fixed date** beside the expiry means the drive was given an end date of its own; otherwise it expires a set number of days after it was last used.
+
+To cut a drive off, for example one mapped on a computer you no longer use, click **End session** and confirm with **End session**. That drive stops working at once. Use the refresh button to read the list again.
+
+You see only your own drives. Documents you open in Office from the document library are not listed here.
 
 ## Settings
 
