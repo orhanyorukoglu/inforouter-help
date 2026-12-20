@@ -36,7 +36,7 @@ Where an item has a keyboard shortcut, the shortcut is printed beside it. The sh
 | **Add comment** | Adds a comment to the document. See [Comments](comments.md). | Documents |
 | **Add to** › **Clipboard** | Puts the item on your clipboard. See [The clipboard](../library/clipboard.md). | Documents and folders |
 | **Add to** › **Favorites** | Adds the item to your favorites. See [Favorites](../my-work/favorites.md). | Documents and folders |
-| **Send to** › **Email…** | Sends the document by e-mail. | Documents |
+| **Send to** › **Email…** | Sends a link to the document by e-mail, with your subject and message. See [Send documents by e-mail](#send-documents-by-e-mail). | Documents |
 | **Send to** › **Workflow…** | Starts a workflow on the document. See [Sending a document to a workflow](../workflows/sending-to-workflow.md). | Documents |
 | **Create task…** | Creates a task for the document. See [Creating tasks](../tasks/creating.md). | Documents |
 | **Go to folder** | Opens the folder the document is in. On a shortcut, opens the folder of the document it points to. | Documents in search results and tasks, and document shortcuts |
@@ -44,6 +44,20 @@ Where an item has a keyboard shortcut, the shortcut is printed beside it. The sh
 | **Review** | Opens this document in the review view. See [The review view](../library/review-view.md). | Documents, in a library folder listing |
 
 **Edit** for Word, Excel and PowerPoint files is offered only when your administrator has left desktop editing switched on.
+
+## Send documents by e-mail
+
+**Send to** › **Email…** mails links to one or more documents. Select several documents first to send them in one message.
+
+1. In **To**, add who gets it:
+    - **Add people** picks people from infoRouter. People without an e-mail address are greyed out.
+    - **Add group** picks a group. Each member gets the message; members whose account is disabled, or who have no e-mail address, are left out.
+    - Type any e-mail address and press **Enter** to add someone outside infoRouter.
+2. Change the **Subject** if you like. It starts as the document's name, or the number of documents.
+3. Write a **Message** (optional). Left empty, the e-mail says the documents have been shared with them.
+4. Click **Send**.
+
+The e-mail carries links to the documents, not the files. Recipients sign in to open them, and see only what they are allowed to. If the server refuses the message, for example because sending e-mail is switched off, its reason is shown in the window and nothing is sent.
 
 ## Items that are greyed out
 

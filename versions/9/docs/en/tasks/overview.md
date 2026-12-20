@@ -99,7 +99,7 @@ Click the ☰ button at the start of a row:
 | **Check out** | Checks out the document. Shown when nobody has it checked out. See [Checking documents out and in](../documents/check-out-and-check-in.md). |
 | **Check in** | Uploads the new version of a document you have checked out. |
 | **Undo checkout** | Releases your check-out without a new version. |
-| **Send to** | E-mails the document. Pick the people in **Send the task to** and click **Send to** *n* **people**. |
+| **Send to** | E-mails a link to the task's document, with a subject and message. See [Send documents by e-mail](../documents/overview.md#send-documents-by-e-mail). |
 | **Go to folder** | Opens the folder that holds the document. |
 | **Reassign task** | Hands the task to someone else. See [Reassigning tasks](reassigning.md). |
 | **Drop task** | Cancels the task. Only for tasks assigned directly on a document. |
