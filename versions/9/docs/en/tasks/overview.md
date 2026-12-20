@@ -32,7 +32,7 @@ The three buttons at the top right switch the list:
 
 - **Assigned to me**: tasks you have to do. The **Assigned by** column shows who gave you each one.
 - **Assigned by me**: tasks you gave to others. The **Assigned to** column shows who holds each one. A task assigned to a group or a role says so.
-- **Supervised by me**: tasks you supervise, whoever gave them and whoever holds them. The **Assigned to** column shows who holds each one.
+- **Supervised by me**: workflow tasks you supervise, whoever holds them. The **Assigned to** column shows who holds each one. You also supervise every task you assign directly; those are under **Assigned by me**.
 
 The choice is kept in the page's address, so a reload or a shared link opens the same list.
 

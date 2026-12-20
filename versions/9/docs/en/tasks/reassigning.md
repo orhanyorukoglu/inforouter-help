@@ -36,7 +36,7 @@ In the side pane, **Reassign** is greyed out for a task that is completed, dropp
 
 ## Change a task's due date
 
-Whether you can move a task's due date depends on the task: its settings decide whether its assignee may change the due date. A workflow supervisor can always change it.
+Whether you can move a task's due date depends on the task: its settings decide whether its assignee may change the due date. The task's supervisor can always change it: the workflow's supervisor for a workflow task, or whoever assigned a task given directly.
 
 **One task.** Open the task in the side pane and click **Change due date**. If the button is greyed out, hover over it to see why.
 
@@ -59,7 +59,7 @@ For a completed task the side pane offers **Change finish date** instead, to cor
 3. In the **Change priority** window, choose **No priority**, **Low**, **Normal**, **High** or **Urgent**.
 4. Click **Save**.
 
-The priority can be changed by the workflow supervisor, and by the assignee when the task allows it. It cannot be changed once the task is completed, dropped or reassigned. If the priority is not a link, hover over it to see why.
+The priority can be changed by the task's supervisor, and by the assignee when the task allows it. It cannot be changed once the task is completed, dropped or reassigned. If the priority is not a link, hover over it to see why.
 
 Priority is changed one task at a time.
 
