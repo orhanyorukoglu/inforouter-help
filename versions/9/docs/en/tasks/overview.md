@@ -26,12 +26,15 @@ The arrow at the top left takes you back to where you came from.
 
 <!-- screenshot: tasks-page | Tasks page with the Filters panel open on the left, Assigned to me selected, about ten tasks of mixed status and priority, one row expanded to show Instructions and Details -->
 
-## Tasks assigned to you, and by you
+## Tasks assigned to you, by you, or supervised by you
 
-The two buttons at the top right switch the list:
+The three buttons at the top right switch the list:
 
 - **Assigned to me**: tasks you have to do. The **Assigned by** column shows who gave you each one.
 - **Assigned by me**: tasks you gave to others. The **Assigned to** column shows who holds each one. A task assigned to a group or a role says so.
+- **Supervised by me**: tasks you supervise, whoever gave them and whoever holds them. The **Assigned to** column shows who holds each one.
+
+The choice is kept in the page's address, so a reload or a shared link opens the same list.
 
 When a task reached someone through another user's task redirection, the name is followed by **(for** *name***)**, the person it was originally for.
 
