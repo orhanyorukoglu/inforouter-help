@@ -61,8 +61,8 @@ The **Highlights** card collects what your roles in infoRouter make yours. Every
 **For you** can show:
 
 - **Your subscriptions**: the documents and folders you subscribe to. See [My subscriptions](subscriptions.md).
-- **Your new tasks go to …**: shown while your tasks are redirected to someone else, with the period.
-- **You're covering for …**: shown while someone else's new tasks come to you. They appear in **My work**.
+- **Your new tasks go to …**: shown while your tasks are redirected to someone else, with the period. Click it to change or remove the redirection in [your profile](profile-and-settings.md#task-redirection).
+- **You're covering for …**: shown while someone else's new tasks come to you. They appear in **My work**. Click it to see the redirections in [your profile](profile-and-settings.md#task-redirection).
 - **You review … documents periodically**: shown when you are the periodic reviewer of documents. Each review arrives in **My work** as a task when it falls due.
 
 The role sections are **Library manager**, **User manager**, **Retention & disposition**, **Audit manager**, **Policy manager**, **Search & categories** and **Administration**. They link to the pages for that role's work in the Control Panel, which opens in its own browser tab. For example:

@@ -21,6 +21,7 @@ The **User properties** window opens. It is named for you and shows your usernam
 - **Global groups**
 - **Library memberships**
 - **User groups**
+- **Task redirection**, when your installation has the Workflow module.
 
 Click the refresh button at the top, beside the help and close buttons, to read your profile from the server again, for example after an administrator has changed it.
 
@@ -93,6 +94,25 @@ These three sections are for reading only. Your administrator manages them.
 - **Global groups**: the global groups you belong to.
 - **Library memberships**: the libraries you have access to, with their count. A library can carry the tags **Archive**, **Hidden** or **Guest access**.
 - **User groups**: the groups you belong to inside a library, each with its library's name under it.
+
+## Task redirection
+
+While you are away, you can send your new tasks to someone else. **Task redirection** is shown when your installation has the Workflow module. You can also open it with the **Task redirection** button on the **Tasks** page, or by clicking the redirection notice on **Home**.
+
+The section shows who your tasks go to now, with the dates and a status (**Scheduled**, **Active** or **Ended**), and, under **Tasks redirected to you**, the people whose tasks come to you.
+
+To set or change your redirection:
+
+1. Click **Set redirection**, or **Edit** when one is set.
+2. Under **Redirect tasks to**, click **Choose** (or **Change**) and pick the person in the user picker.
+3. Enter the **Start date** and the **End date**. The end date is required and must be after the start date.
+4. Click **Save**.
+
+If you pick someone else for a redirection that is already set, the tasks already redirected follow the new person too. When your administrator has turned rerouting off, they stay with the person they went to, and only new tasks go to the new person; the section says so before you save.
+
+To end your redirection, click **Edit**, then **Remove**, and confirm with **Remove**. Your new tasks come to you again.
+
+If infoRouter refuses a change, for example because the person you picked is redirecting their own tasks in the same period, it says why.
 
 ## Settings
 

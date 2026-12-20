@@ -35,6 +35,8 @@ The two buttons at the top right switch the list:
 
 When a task reached someone through another user's task redirection, the name is followed by **(for** *name***)**, the person it was originally for.
 
+Going away? Click **Task redirection** at the top of the page to send your new tasks to someone else. It opens the **Task redirection** section of your profile; see [Your profile and settings](../my-work/profile-and-settings.md#task-redirection).
+
 The number beside the **Tasks** heading is how many tasks match the current filters.
 
 ## The task list
