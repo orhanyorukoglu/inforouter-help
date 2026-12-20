@@ -5,7 +5,7 @@ help_id: my-work.recycle-bin
 
 # My Recycle Bin
 
-When you delete a document or a folder, infoRouter moves it to your recycle bin instead of deleting it for good. You can restore it from there to the folder it was deleted from, until the bin is emptied.
+When you delete a document or a folder, infoRouter moves it to your recycle bin instead of deleting it for good. You can restore it from there, to the folder it was deleted from or to another folder, until the bin is emptied.
 
 Disposing of documents is different: disposal is permanent, and disposed items do not go to the recycle bin.
 
@@ -40,7 +40,7 @@ To read the list again, click the refresh button (**Refresh recycle bin**).
 
 ## Restore an item
 
-Restoring puts a document or folder back in its original location, the folder shown under **Original path**. You cannot choose a different folder.
+**Restore** puts a document or folder back in its original location, the folder shown under **Original path**. **Restore to…** puts it in a folder you choose, for example when the original folder no longer exists.
 
 **One item:**
 
@@ -54,6 +54,14 @@ Restoring puts a document or folder back in its original location, the folder sh
 3. Confirm with **Restore**. The items go back to their original locations.
 
 If an item cannot be restored, infoRouter shows the reason. The other items are still restored, and the ones that failed stay selected.
+
+## Restore to another folder
+
+1. Open the row's menu (☰) and choose **Restore to…**, or select several items and click **Restore to…** on the action bar.
+2. In the folder picker, go to the folder the items should go into. A folder you cannot add to says why, and cannot be chosen: you need the right to create documents (or folders, for a folder) there, and the folder's rules must accept new items.
+3. Click **Restore here**.
+
+infoRouter says how many items were restored. If an item cannot be restored, it shows the reason and restores the rest.
 
 ## Empty your recycle bin
 

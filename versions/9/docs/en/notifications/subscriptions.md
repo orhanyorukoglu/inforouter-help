@@ -5,7 +5,7 @@ help_id: notifications.subscriptions
 
 # Subscriptions
 
-When you subscribe to a document or a folder, infoRouter notifies you when something happens to it. You choose which events reach you. You can also subscribe a whole group, so that every member is notified.
+When you subscribe to a document or a folder, infoRouter notifies you when something happens to it. You choose which events reach you. You can also subscribe other people, or a whole group so that every member is notified.
 
 For how notifications are delivered, see [Notifications](overview.md).
 
@@ -71,6 +71,18 @@ Items you were not subscribed to are left as they are. A subscription you have t
 You can also unsubscribe from one item on its **Subscribers** tab: the button reads **Unsubscribe** while you are subscribed.
 
 To see and remove all your subscriptions in one place, including **Remove all subscriptions**, see [My subscriptions](../my-work/subscriptions.md).
+
+## Subscribe other people
+
+You can subscribe other people to a document or folder from its **Subscribers** tab. Whether you may subscribe someone else is decided by infoRouter: if you are not allowed, it says why.
+
+1. Open the document's or folder's properties and go to the **Subscribers** tab.
+2. Click **Add people**. The user picker opens. People already subscribed are greyed out, marked **Already subscribed**.
+3. Pick one or more people, then click **Subscribe** followed by the number of people.
+
+Each person is subscribed to every event, including **New documents** for a folder. infoRouter says how many people were subscribed, and lists anyone who could not be, with the reason.
+
+To unsubscribe someone, click the unsubscribe button beside their name (**Unsubscribe** followed by their name) and confirm with **Unsubscribe**. Your own row has no such button: use **Unsubscribe** at the top of the tab.
 
 ## Group subscriptions
 
