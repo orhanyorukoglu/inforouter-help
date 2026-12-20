@@ -106,6 +106,12 @@ If nothing matches, the list says **No documents match the current filter.** Not
 
 To see the whole folder again, click **Reset** in the filter bar, **Clear filters** (×) in the toolbar, or **Clear filter** under an empty result.
 
+## Export the list
+
+To keep the list or work on it in a spreadsheet, choose **Export list** from the **Tools** menu. infoRouter saves the page you are looking at as a CSV file named after the folder, or **Search results.csv** for a search.
+
+The file has one row per folder and document, in the order shown, with each item's kind, name, path, size in bytes, creation and modification dates, owner, who has it checked out, and description. It holds only the current page: to export more at once, set **Rows** to **100** first.
+
 ## See also
 
 - [Folders](folders.md)
