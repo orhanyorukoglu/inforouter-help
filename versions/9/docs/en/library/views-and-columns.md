@@ -56,7 +56,7 @@ infoRouter remembers this in your browser, separately for search results and for
 
 ## The thumbnail view
 
-Each tile shows the document's thumbnail, or the icon of its file type when it has none, with the name underneath. Folders show a folder icon.
+Each tile shows the document's thumbnail, or the icon of its file type when it has none, with the name underneath. Folders show a folder icon. You can choose or remove a document's thumbnail in its properties; see [Change a document's thumbnail](../metadata/properties-panel.md#change-a-documents-thumbnail).
 
 - **Click a folder tile** to open the folder.
 - **Click a document tile** to select it.

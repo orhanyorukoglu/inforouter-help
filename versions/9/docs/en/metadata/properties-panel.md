@@ -81,6 +81,7 @@ You edit one card at a time. Save or cancel the card you are editing before you 
 | Card | What it holds |
 |---|---|
 | **Document type** | The document's type. See [Document types and tags](document-types-and-tags.md). |
+| **Thumbnail** | The picture the thumbnail view shows for the document. See [Change a document's thumbnail](#change-a-documents-thumbnail). |
 | **Version history** | Every version of the document. See [Document versions](../documents/versions.md). |
 | **Comments** | Comments on the document. **Add comment** adds one. See [Comments](../documents/comments.md). |
 | **Workflow status** | **Approval status**, **Current workflow**, **Current step number** and **Current step name**. |
@@ -134,6 +135,15 @@ On the **Cutoff date** card:
 - To remove it, click **Remove** and confirm with **Remove**. The document becomes editable again.
 
 See [Cutoff](../records/cutoff.md).
+
+### Change a document's thumbnail
+
+The **Thumbnail** card shows the picture the thumbnail view uses for the document. Images get one of their own when they are uploaded; for any other document you can choose a picture.
+
+- **Change thumbnail…** uploads an image you pick. infoRouter makes the thumbnail from it, so any size will do; a file that is not an image is refused, with the reason.
+- **Remove** takes the thumbnail away, after asking. The thumbnail view shows the file-type icon instead.
+
+You need the right to change the document's properties. Guests see the thumbnail but cannot change it.
 
 ## Associations
 
