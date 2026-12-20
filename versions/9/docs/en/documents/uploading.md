@@ -12,7 +12,8 @@ You can add files to a folder in four ways: the **Upload** window, drag and drop
 1. Open the folder.
 2. Choose **New › Upload** (++shift+u++).
 3. In **Upload documents**, drop your files in the box or click it to choose them. You can add several, and **Add more files** adds others before you start.
-4. Click **Upload**.
+4. To choose how the files are filed, open **Options** (see below).
+5. Click **Upload**.
 
 Files upload one at a time, with progress for each. **Cancel upload** stops the batch: files already uploaded stay, and the rest stay in the list, so clicking **Upload** again carries on where it stopped.
 
@@ -30,6 +31,19 @@ When you upload a single file, the **Document metadata** window opens next. All 
 | **Percent complete** and the completion date | The document's completion status. |
 
 Click **Upload** to save these details, or **Next** first to set the document's security. If you click **Cancel**, the file stays uploaded without them.
+
+### Upload options
+
+**Options**, under the list of files, holds four choices that apply to every file in the batch. Left as they are, the library's defaults apply; closed, **Options** lists whatever you changed.
+
+| Option | What it does |
+|---|---|
+| **Starting version number** | The number the document starts at, as major, minor and revision. Empty, it starts at 1.0.0. Major runs from 1 to 2400, minor and revision from 0 to 999. |
+| **Creation date** | The date the document is recorded as created, for a file older than its upload. Empty, it is today. It cannot be later than today. |
+| **Send mail to subscribers** | On by default: people subscribed to the folder get an e-mail about the new document. Turn it off to file quietly. |
+| **Do not publish** | Keeps the first version unpublished, so only people allowed to see unpublished versions see it. |
+
+These are the same choices the **Check in** window offers for a new version. They are not offered for drag and drop.
 
 ## Drag and drop
 
