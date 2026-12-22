@@ -100,6 +100,15 @@ Without **Register attachments instead of the email**, each email is registered 
 
 With it on, files of a type the folder does not allow are skipped, and an email with a skipped file is not deleted from the mailbox. If the account deletes email after upload, a body over 4,000 characters is shortened and the rest is lost.
 
+#### Emails of the same conversation
+
+When Mailroom registers a reply, it associates it with the earlier emails of the conversation that are already in infoRouter, as **Related**. The association shows on both emails. If the reply is registered first, the association is made once Mailroom registers the earlier email.
+
+- The upload user needs the right to change the properties of the emails it registers, and only emails that user can read are found.
+- Two replies to the same email are each associated with that email, not with each other.
+- Emails that were added in another way than through Mailroom may not be found.
+- Attachments registered instead of the email are not associated.
+
 ### 5. Workflows
 
 When the target folder is chosen, you can send each registered email to a workflow of that library. Click **Show workflows** and choose one. **Remove** takes it off again. See [Workflows](../workflows/overview.md).
