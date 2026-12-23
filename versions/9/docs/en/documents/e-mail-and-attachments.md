@@ -61,6 +61,12 @@ When you open an e-mail in the viewer, its attachments are listed under its head
 - To download one attachment, click it.
 - To file attachments in the library, click **Save to library…**.
 
+## See the other e-mails in a conversation
+
+infoRouter links the e-mails of one conversation as they are saved. To see them, click the arrow at the left of an e-mail's row in the document list. If other e-mails of its conversation are in the library, they are listed under **Other emails in this thread**, oldest first, each with its description, folder and date. Click a name to open that e-mail in the viewer. You stay in the same folder.
+
+To fold the list away, click **3 other emails in this thread** (the button names the number). If nothing is listed, no other e-mail is linked. E-mails saved before infoRouter 9.0.330 are not linked. The links are also under **Associations** in the e-mail's properties: see [Associations](../metadata/properties-panel.md#associations).
+
 ## Save attachments to the library
 
 1. Open the e-mail and click **Save to library…** above its attachments.
