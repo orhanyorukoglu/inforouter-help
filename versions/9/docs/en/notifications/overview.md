@@ -61,6 +61,8 @@ When you create a task, two switches decide who is told:
 - **Send task notice to assignee** (on by default): the people the task is assigned to receive an e-mail about it.
 - **Notify me when completed** (off by default): you receive an e-mail when the task is done.
 
+A task with a **Reminder (hrs)** also sends one reminder email, that many hours before it is due.
+
 See [Creating tasks](../tasks/creating.md).
 
 When you reassign a task, **Send email notification** (on by default) tells the new assignee. See [Reassigning tasks](../tasks/reassigning.md).

@@ -61,7 +61,7 @@ Two switches below the assignee control the e-mail notices:
 - **Priority**: **Low**, **Normal**, **High**, **Urgent** or **None**. The page starts with **Normal**.
 - **Due date**: the date and time the task is due. It starts five working days ahead, at the end of the working day, skipping the weekends and holidays your installation lists. **Today** sets it to the end of today's working day; **+5d** puts it back to five working days ahead.
 - **Start window (hrs)**: how many hours before the due date the task may be started. **0**, the default, places no limit.
-- **Reminder (hrs)**: a number of hours for the task's reminder. **0** to start with.
+- **Reminder (hrs)**: how many hours before the due date a reminder email is sent, once for the task. **0**, the default, sends none.
 
 ## Task requirements
 

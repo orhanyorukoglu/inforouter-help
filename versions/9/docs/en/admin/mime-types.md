@@ -24,7 +24,7 @@ The line under the page title says how many MIME types the server has, for examp
 | **MIME type** | The MIME type infoRouter maps that extension to. |
 | **Description** | A description of the file type, or **-** when there is none. |
 
-The list is for viewing only. The Control Panel cannot add, change or remove a MIME type.
+The list is for viewing only. The Control Panel cannot add, change or remove a MIME type. Your own MIME types go in the file `config\mimetypes.custom.xml` in infoRouter's application folder on the server, as in version 8.
 
 ## Find a MIME type
 

@@ -102,11 +102,10 @@ With it on, files of a type the folder does not allow are skipped, and an email 
 
 #### Emails of the same conversation
 
-When Mailroom registers a reply, it associates it with the earlier emails of the conversation that are already in infoRouter, as **Related**. The association shows on both emails. If the reply is registered first, the association is made once Mailroom registers the earlier email.
+infoRouter associates the emails of a conversation with each other as they are saved, as **Email thread**. It does not matter how an email arrived, in which order, or which folder or library it is in. The association shows on every email of the conversation. See [Associations](../metadata/properties-panel.md#associations).
 
-- The upload user needs the right to change the properties of the emails it registers, and only emails that user can read are found.
-- Two replies to the same email are each associated with that email, not with each other.
-- Emails that were added in another way than through Mailroom may not be found.
+- A new email is associated with the newest 100 emails of its conversation.
+- Emails saved before infoRouter 9.0.330 are not associated this way. Mailroom may have associated them as **Related**.
 - Attachments registered instead of the email are not associated.
 
 ### 5. Workflows

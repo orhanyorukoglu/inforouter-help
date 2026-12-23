@@ -65,17 +65,17 @@ infoRouter says how many items were restored. If an item cannot be restored, it 
 
 ## Empty your recycle bin
 
-Emptying the recycle bin permanently deletes everything in it.
+Emptying the recycle bin moves everything in it to the system recycle bin.
 
 1. Click **Empty My Recycle Bin**. The button is shown only when the bin has something in it.
 2. In the **Empty your recycle bin?** window, click **Empty My Recycle Bin**.
 
-!!! warning "This cannot be undone"
-    Everything in your recycle bin is permanently deleted.
+!!! note
+    You can no longer restore the items yourself. An administrator can, until they are deleted from the system recycle bin.
 
-You cannot permanently delete a single item from the recycle bin. Emptying the bin is the only way to delete items for good.
+You cannot remove a single item from the recycle bin. You can only empty the whole bin.
 
-If infoRouter could not empty the bin, the reason is shown in the window, and the list is read again in case some items were deleted.
+If infoRouter could not empty the bin, the reason is shown in the window, and the list is read again in case some items were moved.
 
 ## See also
 

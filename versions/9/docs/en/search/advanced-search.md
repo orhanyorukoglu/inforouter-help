@@ -57,7 +57,7 @@ Below the query, three fields say where to look:
 
 | Field | Options |
 |---|---|
-| **Search scope** | **Online only**, **All documents**, **Archive only**, **Include hiddens**. See [Archive libraries](../records/archive-libraries.md). |
+| **Search scope** | **Online only**, **All documents**, **Archive only**, **Include hiddens** (also searches hidden libraries). See [Archive libraries](../records/archive-libraries.md). |
 | **Search for** | **Documents or folders**, **Folders only**, **Documents only**. |
 | **Look in** | One folder. Click **Browse**, choose the folder and click **Look here**. **Include subfolders** (on by default) also searches the folders below it. **Clear** removes the folder, so every library is searched. |
 
@@ -128,7 +128,7 @@ Three sections below the query hold the remaining criteria. They start closed. A
 | **Document status** | **Any**, **Not checked out**, **Checked out**, **Checked out by me** |
 | **R&D schedule** | Documents under one retention and disposition schedule, picked from a list. See [Retention](../records/retention.md). |
 | **Classification** | **Any**, **No markings**, **Declassified**, **Confidential**, **Secret**, **Top secret** |
-| **View criteria** | **Any**, **Documents I have not viewed**, **Updated documents**, **Unchanged documents** |
+| **View criteria** | **Any**, **Documents I have not viewed**, **Updated documents** (with a version newer than the one you last viewed), **Unchanged documents** (you have viewed the latest version) |
 | **AI-generated fields** | **Any**, **Has AI-generated fields**, **Has specific AI-generated fields…**, **Has every AI-generated field**, **Has no AI-generated fields**, **Has extracted data to review** |
 
 **Has specific AI-generated fields…** shows a row of buttons, one per kind of field infoRouter Connect can write. Pick the ones you want: the search finds documents that carry every one you picked. See [infoRouter Connect](../integrations/inforouter-connect.md).

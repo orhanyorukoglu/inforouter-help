@@ -27,7 +27,7 @@ Click **Global Groups** in the sidebar. The page lists every global group on the
 | **Type** | **System** for a built-in group, **Custom** for one created here. |
 | **Show members** | An open eye when members can see who else is in the group, a crossed-out eye when they can't. |
 | **Members** | How many users are in the group. An empty group shows **No members**; click it to add some. |
-| **In libraries** | In how many libraries the group is a member. **No library** when it is none: its members reach no library through the group. |
+| **In libraries** | In how many libraries the group is a member. **No library** when it is none: its members reach no library through the group. A role group shows only the number: its role works without a library. |
 
 In the **Members** window, a member whose account is disabled carries a **Disabled** mark.
 

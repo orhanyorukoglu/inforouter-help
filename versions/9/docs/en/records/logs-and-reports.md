@@ -66,7 +66,7 @@ Each row shows who checked the document out or in and when. The dates are shown 
 
 ### Folder and document deletes
 
-This report covers the folder and everything below it. Each row shows the document or folder, its location below this folder, who acted and when, and the action the server recorded: **RECYCLE** (moved to the recycle bin), **PURGE**, **RECYCLE EMPTIED** or **RESTORE**. Items that came back from the recycle bin appear here too. See [Deleting documents](../documents/deleting.md) and [Recycle bin](../my-work/recycle-bin.md).
+This report covers the folder and everything below it. Each row shows the document or folder, its location below this folder, who acted and when, and the action the server recorded: **RECYCLE** (moved to the recycle bin), **RECYCLE EMPTIED** (moved on to the system recycle bin), **PURGE** (removed for good) or **RESTORE**. Items that came back from the recycle bin appear here too. See [Deleting documents](../documents/deleting.md) and [Recycle bin](../my-work/recycle-bin.md).
 
 ### Disposition logs
 

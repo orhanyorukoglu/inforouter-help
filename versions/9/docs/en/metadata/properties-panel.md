@@ -149,6 +149,8 @@ You need the right to change the document's properties. Guests see the thumbnail
 
 The **Associations** tab lists the folders and documents linked to this document. Click **Add association** to link another one. To remove a link, remove it from the list and confirm with **Remove**. Removing an association cannot be undone.
 
+The emails of one conversation are linked to each other by infoRouter as they are saved, as **Email thread**. You do not have to link them yourself.
+
 Each link shows its type as your installation names it. A link that points at this document from another one shows the other side of the relationship. Under a linked document's name, a line gives its file type, **Owner** and, when someone has it, **Checked out by**.
 
 ## E-mail messages

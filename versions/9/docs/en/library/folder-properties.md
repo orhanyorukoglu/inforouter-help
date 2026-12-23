@@ -141,7 +141,7 @@ The folder's access list: who may do what in it. If you are not allowed to see t
 
 ## Statistics
 
-Counts for the folder: **Subfolders**, **Total documents**, **Checked out**, **Total size**, and the documents registered in the last 30, 60 and 90 days (**Registered (30 days)**, **Registered (60 days)**, **Registered (90 days)**). They are counted when you open the tab; click the card's refresh button to count again.
+Counts for the folder: **Subfolders**, **Total documents**, **Checked out**, **Total size**, and the documents under the folder that were registered in the last 30, 60 and 90 days (**Registered (30 days)**, **Registered (60 days)**, **Registered (90 days)**). They are counted when you open the tab; click the card's refresh button to count again.
 
 ## Subscribers
 

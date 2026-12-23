@@ -92,7 +92,7 @@ Select a block to see its settings on the **Block Settings** tab. Which settings
 When a choice block is bound to a property that has its own list of values, **Use the options from this property's list** copies those values into the block.
 
 !!! warning "Checkboxes and properties"
-    Checkboxes post one value per tick. Bind a checkboxes block to a property only where a single choice is expected: how infoRouter copies several values into one property has not been confirmed.
+    Checkboxes post one value per tick. Bind a checkboxes block to a property only where a single choice is expected: infoRouter has no format for several values in one property.
 
 ### Text that appears in only one place
 

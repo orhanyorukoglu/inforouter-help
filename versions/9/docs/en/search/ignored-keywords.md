@@ -65,7 +65,7 @@ The following words are ignored by default:
 
 ## Changing the list
 
-To add words to the list or remove them, contact your system administrator.
+The list is kept in text files on the server, in the folder `config\Noise` of infoRouter's application folder. To add words or remove them, contact your system administrator. No screen in infoRouter changes the list.
 
 ## See also
 

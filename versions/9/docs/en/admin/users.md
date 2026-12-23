@@ -34,7 +34,7 @@ Click **Users** in the sidebar. The page lists every user, a page at a time, wit
 
 Click a column heading to sort by it, and again to reverse the order. The list remembers the sort in this browser.
 
-Narrow the list with the boxes above it: **Username**, **First name**, **Last name**, **Email**, **Sign-in source**, and the status list (**All statuses**, **Enabled**, **Disabled**). The clear button (**Clear filters**) empties them all.
+Narrow the list with the boxes above it: **Username**, **First name**, **Last name**, **Email**, **Sign-in source**, the library list (**All libraries**, **In no library**), and the status list (**All statuses**, **Enabled**, **Disabled**). **In no library** shows the users who belong to no library, neither themselves nor through a group: they can sign in but reach nothing. The role groups do not count. The clear button (**Clear filters**) empties them all.
 
 Choose how many rows to show at the foot of the list, and move between pages there.
 

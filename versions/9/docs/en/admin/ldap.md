@@ -31,7 +31,7 @@ The **Accounts** card also shows:
 
 | Row | What it shows |
 |---|---|
-| **Trusted LDAP account** | The trusted LDAP account set on the server, or **—** when none is set. |
+| **Trusted LDAP account** | An account that can get a session for a named user without that user's password, from an accepted address. **—** when none is set. |
 | **Trusted LDAP account accepted from** | The addresses that account is accepted from. **Only from the server itself** when no address is listed. |
 
 ### Add or change an authority

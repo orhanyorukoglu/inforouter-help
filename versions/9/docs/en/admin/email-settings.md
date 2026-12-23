@@ -73,7 +73,7 @@ If the settings file on the server can't be read, the page says **The SMTP setti
 | Setting | What it does |
 |---|---|
 | **Subscription notifications** | Send email alerts when subscribed documents change. See [Subscriptions](../notifications/subscriptions.md). |
-| **Notify on drag & drop** | Send notifications when documents are moved by drag and drop. |
+| **Notify on drag & drop** | Send notifications when documents are saved through a mapped network drive (WebDAV). |
 | **Timezone** | The time zone of the times shown in notification emails: **GMT / UTC** or **Server local time**. |
 
 ### Email attachments
@@ -82,7 +82,7 @@ If the settings file on the server can't be read, the page says **The SMTP setti
 |---|---|
 | **Allow email attachments** | Permit file attachments in outbound emails. |
 | **Attachment size limit** | The maximum size of an email attachment, in bytes. 0 means unlimited. |
-| **Allow partial uploads** | Accept chunked or partial email file uploads. |
+| **Allow partial uploads** | Used by the Outlook add-in only. |
 | **Truncate long email fields** | Trim oversized email header fields automatically. |
 
 ### Send to email
@@ -101,7 +101,7 @@ These settings control how users email documents from infoRouter.
 
 | Setting | What it does |
 |---|---|
-| **Fax queue path** | Optional. The server path of the fax output queue. |
+| **Fax queue path** | Kept from earlier versions. infoRouter does not use it. |
 
 When you save, the page confirms with **Email settings saved**.
 
