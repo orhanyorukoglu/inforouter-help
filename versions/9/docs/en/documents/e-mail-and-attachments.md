@@ -54,6 +54,9 @@ An e-mail dragged from a mail program is usually named after its subject, so two
 !!! note "Outlook for Mac"
     Some browsers on a Mac cannot receive e-mails dragged from Outlook for Mac. infoRouter then shows **Can't drop this here**. Use Safari, or drag the e-mails to your desktop first and drop the saved files into the list.
 
+!!! warning "Apple Mail"
+    Do not drag e-mails straight from Apple Mail into infoRouter. In Safari, a fault in the browser can close the page and the e-mail may not be filed. Drag the e-mails to your desktop first, then drop the saved files into the list.
+
 ## Open an e-mail and its attachments
 
 When you open an e-mail in the viewer, its attachments are listed under its headers, with a count such as **3 attachments**. Images that are part of the message itself are not listed.
