@@ -32,6 +32,8 @@ A folder can have infoRouter Connect process every document uploaded, checked in
 3. Choose the operations, the property set to extract into, whether to **Scrub personal data**, and whether to **Apply to subfolders**.
 4. Click **Save**.
 
+For **Scrub personal data**, **Server default** follows your server's own setting and shows whether that is on or off. **Yes** always masks personal data before the text reaches the AI provider. **No** never does: documents are then sent as they are, and PDFs and scans as the original file. A choice of **Yes** or **No** applies whatever the server's setting is.
+
 Only an administrator or a manager of the library can change these settings. Other signed-in users can see them but not change them.
 
 A folder that is set up shows **infoRouter Connect ON** at the right of its path. Point at it to see what it does, and click it to open the folder's **Connect** tab. When the list is narrow, for example with a document open beside it, it shows only the Connect icon, and the folder names in the path are shortened with **…**. Point at a name to see it in full.
