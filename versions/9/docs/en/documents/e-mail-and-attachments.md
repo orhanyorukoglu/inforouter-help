@@ -68,7 +68,7 @@ When you open an e-mail in the viewer, its attachments are listed under its head
 3. Tick the attachments you want. All are ticked to start with. The checkbox above the list ticks or clears them all.
 4. Click **Save attachment**, or **Save 3 attachments** when you chose several.
 
-Each chosen attachment becomes a document of its own in that folder. The e-mail itself is not changed.
+Each chosen attachment becomes a document of its own in that folder, linked to the e-mail as **Related**. Both list the link under **Associations** in their properties, so you can go from one to the other. The content of the e-mail is not changed.
 
 <!-- screenshot: save-attachments | The "Save attachments" window from an open .msg e-mail, Save to showing a folder path, two of three attachments ticked -->
 
@@ -86,7 +86,7 @@ If the folder already has a document with an attachment's name, the **This name 
 
 If any attachment fails, the window stays open. Each failed row shows the reason. Attachments already saved stay ticked and locked, so clicking the save button again tries only the ones that failed or were not reached.
 
-When everything went through, the window closes and a message says how many attachments were saved and where.
+When everything went through, the window closes and a message says how many attachments were saved and where. If an attachment was saved but could not be linked to the e-mail, the message says so and gives the reason. You can add the link yourself: see [Associations](../metadata/properties-panel.md#associations).
 
 ## Changing a filed e-mail
 
