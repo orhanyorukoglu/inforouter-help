@@ -19,6 +19,8 @@ infoRouter Connect is licensed separately and has its own documentation. This pa
 
 The work runs in the background, and you are told when it is ready. For an image, **OCR text** is the only choice until its text has been recognized. File types infoRouter Connect cannot read are left out of the request.
 
+Where infoRouter Connect is available for emails, the window offers only **Summary**, **Description** and **Abstract** for an email, written from the email and its attachments together. infoRouter fills in an email's properties when it arrives. If you select emails together with other documents, every choice stays available, and the emails get only these three.
+
 When **Markdown** or **Redacted text** is ready, it opens in its own **infoRouter Connect** window, where you can copy it.
 
 ## Set up a folder
