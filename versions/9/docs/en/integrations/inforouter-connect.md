@@ -25,6 +25,29 @@ Where infoRouter Connect is available for emails, the window offers only **Summa
 
 When **Markdown** or **Redacted text** is ready, it opens in its own **infoRouter Connect** window, where you can copy it.
 
+## Compare a document's text with its redacted text
+
+infoRouter Connect can show a document's text beside the same text with personal data replaced by **[REDACTED]**.
+
+1. Open the document's row menu (☰) and choose **Compare text and redacted text**.
+2. Wait while infoRouter Connect reads the document. Most files take a few seconds; a long scan can take minutes. You can close the window meanwhile: the work goes on, and opening it again shows the result.
+3. Use **Side by side**, **Document text** and **Redacted text** to choose what to see. **Copy** copies the text it stands beside.
+
+The newest version is read, whether or not it is published. Where a document already has document text, that text is used.
+
+To keep one of the texts as a document of its own:
+
+1. Click **Save as new document**.
+2. Under **Text to save**, choose **Redacted text** or **Document text**.
+3. Change the **Name of the new document** if you want to, and click **Save document**.
+
+The new document is a plain text file (.txt) in the same folder. The original is not changed.
+
+!!! warning "Read the redacted text before you share it"
+    Redaction is automatic and may miss something.
+
+**Compare text and redacted text** is not offered for emails, for file types infoRouter Connect cannot read, on a phone, or when you are signed in as a guest. **No text in this document** means infoRouter Connect found nothing to show, which happens with pictures.
+
 ## Set up a folder
 
 A folder can have infoRouter Connect process every document uploaded, checked in, imported, copied or moved into it. Documents already in the folder are not processed: enhance those from their own menu.
