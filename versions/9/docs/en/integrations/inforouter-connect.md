@@ -35,6 +35,8 @@ infoRouter Connect can show a document's text beside the same text with personal
 
 The newest version is read, whether or not it is published. Where a document already has document text, that text is used.
 
+To have the file itself read from the start, click **Read again** and confirm. Both texts are replaced, including any correction made by hand to the document text. This can be done once for each version; after that the button is greyed out. A new version is read afresh.
+
 To keep one of the texts as a document of its own:
 
 1. Click **Save as new document**.
