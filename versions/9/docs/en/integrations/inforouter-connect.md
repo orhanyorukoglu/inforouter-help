@@ -17,7 +17,9 @@ infoRouter Connect is licensed separately and has its own documentation. This pa
 4. Under **Settings**, choose the **Version** to read (for several documents, each is read at its latest published version), whether to **Scrub personal data**, the **Maximum keywords**, and whether to **Force refresh** answers that are already stored.
 5. Click **Submit**.
 
-The work runs in the background, and you are told when it is ready. For an image, **OCR text** is the only choice until its text has been recognized. File types infoRouter Connect cannot read are left out of the request.
+The work runs in the background, and you are told when it is ready. For an image, **OCR text** is the only choice. A TIFF scan offers every choice, unless your server is set up without TIFF among the file types infoRouter Connect can read. File types infoRouter Connect cannot read are left out of the request.
+
+infoRouter Connect accepts files of up to 50 MB, unless your administrator set another limit. An email counts with its attachments, which take up about a third more room when they are sent. A larger file is not processed.
 
 Where infoRouter Connect is available for emails, the window offers only **Summary**, **Description** and **Abstract** for an email, written from the email and its attachments together. infoRouter fills in an email's properties when it arrives. If you select emails together with other documents, every choice stays available, and the emails get only these three.
 
