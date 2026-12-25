@@ -135,7 +135,7 @@ Three sections below the query hold the remaining criteria. They start closed. A
 
 ## Search screens
 
-The **Search screens** list on the left offers ready-made forms. **Advanced Search** is the full form. Each search screen below it shows only some fields, and may come with values already filled in. Click one to use it, fill in or change its fields, and click **Search**. **Reset** goes back to **Advanced Search**.
+The **Search screens** list on the left (above the form in a narrow window) offers ready-made forms. **Advanced Search** is the full form. Each search screen below it shows only some fields, and may come with values already filled in. Click one to use it, fill in or change its fields, and click **Search**. **Reset** goes back to **Advanced Search**.
 
 Search administrators create, edit and delete search screens. See [Search screens](search-screens.md).
 

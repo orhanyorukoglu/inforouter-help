@@ -14,7 +14,7 @@ In earlier versions of infoRouter, search screens and shared saved searches were
 ## Use a search screen
 
 1. Open **Advanced search** (see [Advanced search](advanced-search.md)).
-2. In the **Search screens** list on the left, click the screen you want. **Advanced Search**, at the top, is the full form. The screens follow in alphabetical order.
+2. In the **Search screens** list on the left (above the form in a narrow window), click the screen you want. **Advanced Search**, at the top, is the full form. The screens follow in alphabetical order.
 3. Fill in or change the fields on the screen.
 4. Click **Search**.
 
