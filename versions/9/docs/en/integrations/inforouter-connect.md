@@ -17,7 +17,7 @@ infoRouter Connect is licensed separately and has its own documentation. This pa
 4. Under **Settings**, choose the **Version** to read (for several documents, each is read at its latest published version), whether to **Scrub personal data**, the **Maximum keywords**, and whether to **Force refresh** answers that are already stored.
 5. Click **Submit**.
 
-The work runs in the background, and you are told when it is ready. For an image, **OCR text** is the only choice. A TIFF scan offers every choice, unless your server is set up without TIFF among the file types infoRouter Connect can read. File types infoRouter Connect cannot read are left out of the request.
+The work runs in the background, and you are told when it is ready. JPEG, PNG and TIFF images are read like any other document: infoRouter Connect recognizes the text on them first. File types infoRouter Connect cannot read, other images among them, are not offered, and are left out when you select them together with other documents.
 
 infoRouter Connect accepts files of up to 50 MB, unless your administrator set another limit. An email counts with its attachments, which take up about a third more room when they are sent. A larger file is not processed.
 
@@ -35,7 +35,7 @@ infoRouter Connect can show a document's text beside the same text with personal
 
 The newest version is read, whether or not it is published. Where a document already has document text, that text is used.
 
-To have the file itself read from the start, click **Read again** and confirm. Both texts are replaced, including any correction made by hand to the document text. This can be done once for each version; after that the button is greyed out. A new version is read afresh.
+To have the file itself read from the start, click **Read again** and confirm. Both texts are replaced, including any correction made by hand to the document text.
 
 To keep one of the texts as a document of its own:
 
