@@ -33,7 +33,7 @@ The icons on the right:
 
 Tooltips show the keyboard shortcut where an icon has one.
 
-Your name and initials, at the far right, open your menu:
+Your name and initials, at the far right, open your menu (in a narrow window, only your initials are shown):
 
 - **My profile**: see [Profile and settings](../my-work/profile-and-settings.md).
 - **Settings**: shown only when your installation offers it.
