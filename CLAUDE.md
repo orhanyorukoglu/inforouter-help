@@ -108,6 +108,7 @@ Superseded by `versions/9/manifest.yml`, which has the source paths per page. Ke
    V9 images go in `versions/9/docs/images/v9/`. Capture rules (1440×900, light theme,
    demo data only, no annotations) follow doclib's `SCREENSHOT-AND-VIDEO-PLAN.md`.
 10. **No `shortcut:` comments in the code** (Orhan, 2026-12-27). Ponytail asks for them to mark a deliberate shortcut; say it in the reply instead.
+11. **Attack the premise** (Orhan, 2026-12-27). When two fixes for the same problem have failed, don't write a third yet. Write down the one assumption both relied on, then test it with an observation that would come out differently if it were false. If it is false, look for what the failures have in common that it didn't predict.
 
 ## Doing a page
 
